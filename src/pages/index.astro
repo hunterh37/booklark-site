@@ -1,0 +1,114 @@
+---
+import Base from "../layouts/Base.astro";
+import Intro from "../components/Intro.astro";
+import Feature from "../components/Feature.astro";
+import ReadDemo from "../components/ReadDemo.astro";
+import MarkDemo from "../components/MarkDemo.astro";
+import Devices from "../components/Devices.astro";
+import { site } from "../site";
+import macShot from "../assets/mac-2-reader.jpg";
+import ipadShot from "../assets/ipad-0-home.jpg";
+import tutor from "../assets/iphone-4-tutor.jpg";
+import Everywhere from "../components/Everywhere.astro";
+import Formats from "../components/Formats.astro";
+import review from "../assets/iphone-5-review.jpg";
+import { quotes } from "../data/proof";
+const live = quotes.filter(q => q.ok);
+const faq = [
+ [
+  "What is Booklark?",
+  "Booklark is a PDF and EPUB reader for iPhone, iPad and Mac. It saves your place, lets you highlight and annotate, and quizzes you on what you read with spaced repetition review cards."
+ ],
+ [
+  "Which file types does Booklark open?",
+  "PDF, EPUB, Word (DOCX), OpenDocument (ODT), FictionBook (FB2), comic archives (CBZ), Markdown, plain text, RTF, HTML and images. Scanned pages are read with on-device text recognition."
+ ],
+ [
+  "How does the Booklark tutor work?",
+  "After a section, the lark, the tutor, asks a few questions. Missed answers become spaced review cards. The tutor runs on device with Apple Intelligence or a local model you download."
+ ],
+ [
+  "Does Booklark send my documents to a server?",
+  "No. Documents, highlights, notes and review history stay on your device and in your own iCloud Drive. Premium read-aloud voices send the page text being read to generate audio."
+ ],
+ [
+  "Can Booklark read aloud?",
+  "Yes. Reader mode reads text aloud with premium or on-device voices. Playback shows on the Lock Screen and in the Dynamic Island, and AirPods controls skip by sentence."
+ ],
+ [
+  "Does Booklark sync between devices?",
+  "Yes. The library syncs through your iCloud Drive across iPhone, iPad and Mac, and to nearby devices."
+ ],
+ [
+  "Can I export flashcards to Anki?",
+  "Yes. Review cards export to Anki."
+ ],
+ [
+  "Do I need an account?",
+  "No account is needed to read, highlight or study. An account is used for premium voices and purchases."
+ ]
+];
+const jsonld = [
+  { "@type": "MobileApplication", name: "Booklark", alternateName: "Booklark: PDF & Ebook Reader", applicationCategory: "EducationalApplication", applicationSubCategory: "Reader", operatingSystem: "iOS 18, iPadOS 18, macOS", description: site.description, url: Astro.site?.href, downloadUrl: site.appStore, installUrl: site.appStore, image: new URL("/og.jpg", Astro.site).href, screenshot: [new URL("/og.jpg", Astro.site).href], publisher: { "@id": `${Astro.site}#org` }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, featureList: ["PDF reader","EPUB reader","DOCX, ODT, FB2 and CBZ import","Scanned page text recognition","Five highlight types with notes","Side by side documents","On-device AI tutor quizzes","Spaced repetition review cards","Anki export","Read aloud","iCloud Drive sync","Home Screen and Lock Screen widgets","Live Activity and Dynamic Island","Control Center controls","Siri answers from your library","Apple Watch Smart Stack"] },
+  { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+];
+---
+<Base jsonld={jsonld}>
+  <Intro />
+
+  {live.length > 0 && <section id="testers" class="wrap said reveal">
+    <p class="caps">Early testers</p>
+    <h2 class="display">What readers are saying</h2>
+    <div class="quotes">{live.map(q => <figure><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>{q.text}</blockquote><figcaption><b>{q.name}</b>{q.role}</figcaption></figure>)}</div>
+  </section>}
+
+  <Feature label="Read" title="Delightful reading experience">
+    <ReadDemo slot="screen" />
+    PDFs, EPUBs, Word files, comics and scanned pages. Pick up on the exact line you left, or switch to reader mode and have it read aloud.
+    <Formats slot="after" />
+  </Feature>
+  <Feature flip label="Mark" title="Powerful highlighting for power readers">
+    <MarkDemo slot="screen" />
+    Five highlight types: Key, Method, Result, Ask and Cite. Notes stay beside the page.
+  </Feature>
+  <Feature label="Remember" title="Your personal AI Tutor" shot={tutor}>
+    The lark asks a few questions after each section. Missed answers come back as spaced review cards. Export to Anki.
+  </Feature>
+  <Everywhere />
+  <section id="devices" class="wrap private reveal">
+    <p class="caps">Private</p>
+    <h2 class="display">Stay in sync.</h2>
+    <p class="body">Your library syncs through your own iCloud Drive to Mac, iPad and iPhone. The tutor runs on device. No account needed.</p>
+    <Devices mac={macShot} ipad={ipadShot} iphone={review} />
+  </section>
+
+  <section id="faq" class="wrap faq reveal">
+    <p class="caps">FAQ</p>
+    <h2 class="display">Questions</h2>
+    {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+  </section>
+
+  <section class="wrap cta reveal">
+    <p class="caps">iPhone · iPad · Mac</p>
+    <h2 class="display">Get the most out of what you read</h2>
+    <a class="pill" href={site.appStore}>Download on the App Store</a>
+  </section>
+</Base>
+<style>
+.said{padding-top:14vh}.said h2{font-size:clamp(32px,4vw,52px);margin:14px 0 40px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.quotes figure{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--bezel)}
+.quotes .stars{color:#f5c542;letter-spacing:2px;font-size:14px}
+.quotes blockquote{font-size:18px;line-height:1.5;margin:12px 0 18px}
+.quotes figcaption{font-size:13px;color:var(--dim)}.quotes figcaption b{display:block;color:var(--soft);font-weight:600}
+.private{text-align:center;padding-top:14vh;padding-bottom:10vh}
+.private h2{font-size:clamp(32px,4vw,52px);margin:14px 0 18px}
+.private .body{color:var(--soft);max-width:30em;margin:0 auto 64px}
+.cta{text-align:center;padding-top:16vh;padding-bottom:18vh}
+.cta h2{font-size:clamp(40px,5vw,72px);margin:16px 0 36px}
+.faq{max-width:760px;padding-top:12vh}
+.faq h2{font-size:clamp(32px,4vw,52px);margin:14px 0 28px}
+.faq details{border-top:1px solid #1c1c1c;padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{color:var(--soft);margin-top:10px}
+</style>

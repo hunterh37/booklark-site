@@ -1,0 +1,147 @@
+---
+// Read section demo: resume on the exact line, then the Aa panel restyles the page.
+const lines = [
+  "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+  "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.",
+  "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”",
+  "Mr. Bennet replied that he had not.",
+  "“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”",
+  "Mr. Bennet made no answer.",
+  "“Do you not want to know who has taken it?” cried his wife impatiently.",
+  "“You want to tell me, and I have no objection to hearing it.”",
+];
+const RESUME = 4;
+const themes = [
+  { id: "night", name: "Night" },
+  { id: "sepia", name: "Sepia" },
+  { id: "paper", name: "Paper" },
+];
+---
+<div class="rd" data-rd data-theme="night">
+  <div class="top">
+    <span class="back">‹ Library</span>
+    <span class="caps sm">Chapter 1 · 12%</span>
+    <button class="aa" data-aa aria-label="Text settings">Aa</button>
+  </div>
+  <div class="page" data-page>
+    <p class="doc-caps">Jane Austen</p>
+    <h3>Pride and Prejudice</h3>
+    {lines.map((l, i) => <p class:list={["ln", { resume: i === RESUME }]} data-resume={i === RESUME ? "" : undefined}>{l}</p>)}
+  </div>
+  <div class="pill" data-pill>Picked up where you left off</div>
+  <div class="sheet" data-sheet>
+    <div class="row sizes">
+      <button data-size="-1" aria-label="Smaller text">A</button>
+      <span class="dots" data-dots><i></i><i></i><i></i><i></i></span>
+      <button data-size="1" aria-label="Larger text" class="big">A</button>
+    </div>
+    <div class="row themes">
+      {themes.map((t) => <button class={`sw ${t.id}`} data-set={t.id} aria-label={t.name}><b>Aa</b><span>{t.name}</span></button>)}
+    </div>
+  </div>
+</div>
+<style>
+.rd{--bg:#0b0b0b;--ink:#ececec;--soft:#8a8a8a;--line:#ffffff14;--glow:#fae07338;--panel:#161616;
+  position:absolute;inset:0;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;
+  font:400 12px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;transition:background .6s,color .6s}
+.rd[data-theme=sepia]{--bg:#f4ecd8;--ink:#3b2f22;--soft:#8b7a62;--line:#3b2f2214;--glow:#e8b85a40;--panel:#ebe1c8}
+.rd[data-theme=paper]{--bg:#fbfbf8;--ink:#1a1a1a;--soft:#8a8a8a;--line:#00000012;--glow:#fae07366;--panel:#efefea}
+.top{display:flex;justify-content:space-between;align-items:center;padding:13% 7% 3%;color:var(--soft);transition:color .6s}
+.sm{font-size:8.5px;letter-spacing:.18em}
+.aa{border:0;background:none;color:var(--ink);font:600 13px "New York",Georgia,serif;cursor:pointer;padding:2px 4px;border-radius:6px;transition:background .3s,color .6s}
+.aa.on{background:var(--line)}
+.page{--fs:13.5px;flex:1;overflow:hidden;padding:2% 8% 40%;mask:linear-gradient(#000 78%,#0000)}
+.doc-caps{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+h3{font:400 19px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 16px}
+.ln{font:400 var(--fs)/1.7 "New York","Iowan Old Style",Georgia,serif;margin:0 0 .85em;text-indent:1.2em;
+  transition:font-size .5s,color .6s,opacity .6s,background .8s,box-shadow .8s;border-radius:6px}
+.ln:first-of-type{text-indent:0}
+.rd.dim .ln:not(.resume){opacity:.38}
+.ln.resume.lit{background:var(--glow);box-shadow:0 0 0 5px var(--glow)}
+.pill{position:absolute;left:50%;top:21%;transform:translate(-50%,-6px);padding:6px 12px;border-radius:99px;background:var(--panel);
+  color:var(--ink);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px #0004;font-size:10.5px;white-space:nowrap;opacity:0;transition:opacity .4s,transform .4s}
+.pill.on{opacity:1;transform:translate(-50%,0)}
+.sheet{position:absolute;left:4%;right:4%;bottom:4%;padding:14px 14px 16px;border-radius:22px;background:var(--panel);
+  box-shadow:inset 0 0 0 1px var(--line),0 -10px 40px #0005;transform:translateY(120%);transition:transform .55s cubic-bezier(.2,.8,.2,1),background .6s}
+.sheet.on{transform:none}
+.row{display:flex;align-items:center;gap:8px}
+.sizes{justify-content:space-between;padding:0 6px 12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.sizes button{border:0;background:none;color:var(--ink);font:400 12px "New York",Georgia,serif;cursor:pointer;padding:4px 8px}
+.sizes .big{font-size:19px}
+.dots{display:flex;gap:6px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--line);transition:background .3s}
+.dots i.on{background:var(--ink)}
+.themes{justify-content:space-between}
+.sw{flex:1;border:0;border-radius:12px;padding:8px 0 6px;cursor:pointer;display:grid;gap:2px;justify-items:center;
+  box-shadow:inset 0 0 0 1px #8884;transition:box-shadow .3s}
+.sw b{font:500 15px "New York",Georgia,serif}
+.sw span{font-size:8.5px;opacity:.7}
+.sw.night{background:#0b0b0b;color:#ececec}
+.sw.sepia{background:#f4ecd8;color:#3b2f22}
+.sw.paper{background:#fbfbf8;color:#1a1a1a}
+.sw.on{box-shadow:inset 0 0 0 2px #e8b85a}
+</style>
+<script>
+const root = document.querySelector<HTMLElement>("[data-rd]")!;
+const page = root.querySelector<HTMLElement>("[data-page]")!;
+const line = root.querySelector<HTMLElement>("[data-resume]")!;
+const pill = root.querySelector<HTMLElement>("[data-pill]")!;
+const sheet = root.querySelector<HTMLElement>("[data-sheet]")!;
+const aa = root.querySelector<HTMLElement>("[data-aa]")!;
+const dots = [...root.querySelectorAll<HTMLElement>("[data-dots] i")];
+const sws = [...root.querySelectorAll<HTMLButtonElement>("[data-set]")];
+const SIZES = [12, 13.5, 15, 16.5];
+let size = 1, timers: number[] = [], user = false, visible = false;
+
+function setSize(n: number) {
+  size = Math.max(0, Math.min(SIZES.length - 1, n));
+  page.style.setProperty("--fs", `${SIZES[size]}px`);
+  dots.forEach((d, i) => d.classList.toggle("on", i <= size));
+  requestAnimationFrame(() => setTimeout(center, 520));
+}
+function setTheme(id: string) {
+  root.dataset.theme = id;
+  sws.forEach((s) => s.classList.toggle("on", s.dataset.set === id));
+}
+function center() { page.scrollTop = Math.max(0, line.offsetTop - page.clientHeight * 0.3); }
+function openSheet(on: boolean) { sheet.classList.toggle("on", on); aa.classList.toggle("on", on); }
+
+function clear() { timers.forEach(clearTimeout); timers = []; }
+function at(ms: number, f: () => void) { timers.push(window.setTimeout(f, ms)); }
+
+function loop() {
+  clear();
+  if (user || !visible) return;
+  setTheme("night"); setSize(1); openSheet(false);
+  page.scrollTop = 0;
+  line.classList.remove("lit"); root.classList.remove("dim"); pill.classList.remove("on");
+  at(700, () => { page.style.scrollBehavior = "smooth"; center(); });
+  at(1500, () => { line.classList.add("lit"); root.classList.add("dim"); pill.classList.add("on"); });
+  at(3600, () => { pill.classList.remove("on"); root.classList.remove("dim"); });
+  at(4400, () => openSheet(true));
+  at(5300, () => setSize(2));
+  at(6300, () => setTheme("sepia"));
+  at(7900, () => setTheme("paper"));
+  at(9400, () => setSize(1));
+  at(10200, () => openSheet(false));
+  at(11400, () => line.classList.remove("lit"));
+  at(12800, loop);
+}
+
+// Taps stop the tour and hand over the controls.
+function take() { if (!user) { user = true; clear(); pill.classList.remove("on"); root.classList.remove("dim"); } }
+aa.onclick = () => { take(); openSheet(!sheet.classList.contains("on")); };
+sws.forEach((s) => (s.onclick = () => { take(); setTheme(s.dataset.set!); }));
+root.querySelectorAll<HTMLButtonElement>("[data-size]").forEach((b) => (b.onclick = () => { take(); setSize(size + Number(b.dataset.size)); }));
+
+setTheme("night"); setSize(1);
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  user = true; center(); line.classList.add("lit"); setTheme("sepia");
+} else {
+  new IntersectionObserver(([e]) => {
+    const v = e.intersectionRatio >= 0.4;
+    if (v && !visible) { visible = true; loop(); }
+    else if (!v && visible) { visible = false; clear(); }
+  }, { threshold: [0, 0.4] }).observe(root);
+}
+</script>

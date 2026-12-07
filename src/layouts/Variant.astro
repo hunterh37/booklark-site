@@ -1,0 +1,41 @@
+---
+// Shell for the alternate landing pages. Not indexed; canonical stays on the home page.
+import { site } from "../site";
+interface Props { name: string; theme: string; scheme?: "light" | "dark" }
+const { name, theme, scheme = "light" } = Astro.props;
+const title = `${site.name}: ${site.tagline}`;
+const og = new URL("/og.jpg", Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="color-scheme" content={scheme} />
+<meta name="theme-color" content={theme} />
+<title>{title}</title>
+<meta name="description" content={site.description} />
+<meta name="robots" content="noindex,follow" />
+<link rel="canonical" href={new URL("/", Astro.site)} />
+<link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+<link rel="icon" type="image/png" href="/favicon.png?v=3" />
+<link rel="apple-touch-icon" href="/icon-180.png?v=3" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={site.description} />
+<meta property="og:image" content={og} />
+<meta name="apple-itunes-app" content="app-id=6841687093" />
+<script is:inline>document.documentElement.classList.add("js")</script>
+</head>
+<body class={name}>
+<slot />
+</body>
+</html>
+<style is:global>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.rd .caps,.reader .caps{font-weight:600;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>

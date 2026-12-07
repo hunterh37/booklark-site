@@ -1,0 +1,140 @@
+---
+// Lock Screen, Dynamic Island, widgets, Control Center and Watch previews, drawn in HTML.
+import Lark from "./Lark.astro";
+const days = [3,4,4,2,0,4,4,3,4,4,1,4,4,4,2,4,3,4,4,4,4,0,3,4,4,4,4,4,];
+---
+<section id="everywhere" class="wrap ev reveal">
+  <p class="caps">Everywhere</p>
+  <h2 class="display">Your reading, one glance away</h2>
+  <p class="lede">Read aloud from the Lock Screen. Watch the sentence in the Dynamic Island. Start a quiz from Control Center. Keep your streak on the Home Screen and your Watch.</p>
+
+  <div class="stage">
+    <div class="lock" aria-label="Lock Screen with Booklark reading aloud">
+      <div class="clock"><span>Friday, December 4</span><b>9:41</b></div>
+      <div class="island"><span class="pil"><Lark /></span><span class="ring sm"></span></div>
+      <div class="la card">
+        <div class="la-top"><span class="ring"></span><span class="lk"><Lark /></span><div><b>3.2 Attention Is All You Need</b><small>p. 14 / 32</small></div></div>
+        <p class="sent">The encoder maps an input sequence of symbol representations to a sequence of <mark>continuous representations</mark>.</p>
+        <div class="btns"><span>Ask</span><span class="play">❚❚</span></div>
+      </div>
+      <div class="np card">
+        <div class="art"></div>
+        <div class="np-t"><b>Attention Is All You Need</b><small>Vaswani et al. · Methods</small></div>
+        <div class="bar"><i style="width:44%"></i></div>
+        <div class="ctl"><span>⏮</span><span class="big">❚❚</span><span>⏭</span></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <figure class="w med" aria-label="Reading List widget">
+        <p class="wt">Reading</p>
+        <div class="row"><b>Attention Is All You Need</b><span class="pb"><i style="width:44%"></i></span><em>44%</em></div>
+        <div class="row"><b>Thinking, Fast and Slow</b><span class="pb"><i style="width:71%"></i></span><em>71%</em></div>
+        <div class="row"><b>Deep Learning, ch. 6</b><span class="pb"><i style="width:18%"></i></span><em>18%</em></div>
+        <figcaption>Reading List</figcaption>
+      </figure>
+      <figure class="w sml" aria-label="Reading Streak widget">
+        <p class="num">27</p><p class="unit">days</p>
+        <div class="dots">{days.map(d => <i style={`opacity:${0.12 + d * 0.22}`}></i>)}</div>
+        <figcaption>Streak</figcaption>
+      </figure>
+      <figure class="w sml" aria-label="Review widget">
+        <p class="num">12</p><p class="unit">cards due</p>
+        <p class="q">What does the decoder attend to in layer 2?</p>
+        <figcaption>Review</figcaption>
+      </figure>
+      <figure class="cc" aria-label="Control Center controls">
+        <div class="tile on"><span>▶︎</span><small>Resume<br/>reading</small></div>
+        <div class="tile"><span>?</span><small>Quiz me</small></div>
+        <figcaption>Control Center · Action button</figcaption>
+      </figure>
+      <figure class="watch" aria-label="Apple Watch Smart Stack">
+        <div class="case"><div class="face">
+          <p class="t">10:09</p>
+          <div class="ss"><span class="ring sm"></span><div><b>Review</b><small>8 cards due</small></div></div>
+          <div class="ss"><span class="ring sm"></span><div><b>Reading</b><small>44% · p. 14</small></div></div>
+        </div></div>
+        <figcaption>Smart Stack</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <ul class="facts">
+    <li><b>Now Playing</b>Lock Screen, AirPods squeeze, skip by sentence.</li>
+    <li><b>Live Activity</b>The current sentence and your question, live in the Dynamic Island.</li>
+    <li><b>Widgets</b>Reading List, Streak and Review on Home and Lock Screen.</li>
+    <li><b>Controls</b>Resume and Quiz me from Control Center or the Action button.</li>
+    <li><b>Siri</b>Ask about a paper and Siri answers from your library.</li>
+    <li><b>Watch</b>Review cards surface in the Smart Stack when they are due.</li>
+  </ul>
+</section>
+<style>
+.ev{padding-top:14vh;padding-bottom:12vh;text-align:center}
+.ev h2{font-size:clamp(32px,4vw,52px);margin:14px 0 18px}
+.lede{color:var(--soft);max-width:34em;margin:0 auto 64px}
+.stage{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:center;text-align:left}
+.card{background:#ffffff14;backdrop-filter:blur(20px);border:1px solid #ffffff1a;border-radius:22px;padding:14px}
+.lock{position:relative;width:340px;height:700px;border-radius:54px;border:10px solid var(--bezel);padding:64px 14px 0;overflow:hidden;
+  background:radial-gradient(120% 70% at 50% 0%,#2b2b2b,#000 70%);box-shadow:0 40px 120px #ffffff0d}
+.island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:150px;height:34px;border-radius:20px;background:#000;
+  display:flex;justify-content:space-between;align-items:center;padding:0 12px;animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{width:170px}}
+.pil{width:20px;display:flex}
+.clock{text-align:center;margin-bottom:22px}
+.clock span{font-size:14px;color:var(--soft)}
+.clock b{display:block;font-size:76px;font-weight:200;line-height:1;letter-spacing:-.03em}
+.ring{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-style:normal;
+  background:conic-gradient(#fff 0 44%,#ffffff2e 44%);-webkit-mask:radial-gradient(circle,#0000 0 12px,#000 12.5px);mask:radial-gradient(circle,#0000 0 12px,#000 12.5px)}
+.ring.sm{width:18px;height:18px;-webkit-mask:radial-gradient(circle,#0000 0 6px,#000 6.5px);mask:radial-gradient(circle,#0000 0 6px,#000 6.5px)}
+.la-top{display:flex;gap:10px;align-items:center;position:relative}
+.la-top .ring i{display:none}
+.lk{position:absolute;left:9px;top:50%;width:18px;transform:translateY(-50%);display:flex}
+.lk svg,.pil svg{width:100%;height:auto}
+.la b,.np b{display:block;font-size:13px;font-weight:600}
+small{display:block;font-size:11px;color:var(--dim);font-family:ui-monospace,SFMono-Regular,monospace}
+.sent{font-size:13.5px;line-height:1.45;margin:10px 0}
+mark{background:#fff;color:#000;border-radius:3px;padding:0 2px;animation:read 3s steps(1) infinite}
+@keyframes read{50%{background:#ffffff40;color:#fff}}
+.btns{display:flex;gap:8px;justify-content:flex-end}
+.btns span{font-size:12px;padding:6px 14px;border-radius:99px;background:#ffffff1f}
+.btns .play{background:#fff;color:#000}
+.np{margin-top:10px;display:grid;grid-template-columns:44px 1fr;gap:4px 10px;align-items:center}
+.art{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#eee,#777);grid-row:span 1}
+.np .bar{grid-column:1/-1;height:4px;border-radius:2px;background:#ffffff26;margin-top:8px}
+.np .bar i,.pb i{display:block;height:100%;border-radius:inherit;background:#fff}
+.ctl{grid-column:1/-1;display:flex;justify-content:center;gap:34px;font-size:18px;margin-top:6px}
+.ctl .big{font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+figure{position:relative;margin:0 0 26px}
+figcaption{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.w{background:#121212;border:1px solid #222;border-radius:26px;padding:18px;aspect-ratio:1;box-shadow:0 20px 60px #0008}
+.w.med{grid-column:span 2;aspect-ratio:auto}
+.wt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.row{display:grid;grid-template-columns:1fr 90px 38px;gap:10px;align-items:center;padding:7px 0;border-top:1px solid #1e1e1e;font-size:13px}
+.row b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row em{font-style:normal;font-family:ui-monospace,monospace;font-size:11px;color:var(--soft);text-align:right}
+.pb{height:4px;border-radius:2px;background:#ffffff1f}
+.num{font-size:54px;font-weight:200;line-height:1;letter-spacing:-.03em}
+.unit{font-family:ui-monospace,monospace;font-size:11px;color:var(--dim)}
+.dots{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:12px}
+.dots i{aspect-ratio:1;border-radius:3px;background:#fff}
+.q{font-size:12.5px;color:var(--soft);margin-top:12px;line-height:1.4}
+.cc{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px;padding:16px;border-radius:30px;background:#ffffff0d;border:1px solid #ffffff14}
+.tile{min-width:0;min-height:0;border-radius:22px;background:#ffffff1a;display:flex;flex-direction:column;justify-content:space-between;padding:14px}
+.tile span{width:34px;height:34px;border-radius:50%;background:#ffffff26;display:grid;place-items:center;font-size:15px}
+.tile.on{background:#fff;color:#000}
+.tile.on span{background:#000;color:#fff}
+.tile small{color:inherit;font-family:inherit;font-size:12px;font-weight:600;line-height:1.25}
+.watch{display:grid;place-items:center}
+.case{width:150px;height:180px;border-radius:44px;background:#1a1a1a;padding:9px;box-shadow:0 20px 60px #0008}
+.face{height:100%;border-radius:36px;background:#000;padding:16px 10px;display:flex;flex-direction:column;gap:6px}
+.face .t{text-align:right;font-size:13px;font-weight:600;padding-right:6px}
+.ss{display:flex;gap:8px;align-items:center;background:#1c1c1e;border-radius:14px;padding:8px}
+.ss b{display:block;font-size:11px}
+.ss small{font-size:9px}
+.facts{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-top:80px;text-align:left}
+.facts li{color:var(--soft);font-size:15px}
+.facts b{display:block;color:var(--light);font-weight:600;margin-bottom:4px}
+@media(max-width:960px){.stage{grid-template-columns:1fr;justify-items:center}.grid{width:100%}.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr}.w.med,.cc{grid-column:1/-1}.watch{grid-column:1/-1}.facts{grid-template-columns:1fr}.lock{transform:scale(.9)}}
+</style>

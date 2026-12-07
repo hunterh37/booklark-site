@@ -1,0 +1,162 @@
+---
+import { site } from "../site";
+import ReaderDemo from "./ReaderDemo.astro";
+import { quotes } from "../data/proof";
+const live = quotes.filter(q => q.ok);
+---
+<section class="intro" data-intro>
+  <div class="stage" data-stage>
+    <canvas data-canvas aria-hidden="true"></canvas>
+    <div class="title" data-title>
+      <h1 class="display">{site.name}</h1>
+      <p class="caps">{site.tagline}</p>
+    </div>
+    <div class="wrap grid">
+      <div class="copy" data-copy>
+        <p class="caps">PDF and EPUB reader</p>
+        <h2 class="display">{site.tagline}</h2>
+        <p class="lede">Booklark reads your papers and books aloud on your device, lights each word as it plays and quizzes you after. Try it on the Declaration of Independence.</p>
+        <div class="acts">
+          <a class="pill store" href={site.appStore}>Download on the App Store</a>
+          <button class="ghost" data-listen>Hear it read</button>
+        </div>
+        {live.length > 0 && <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> Loved by {live.length} early testers</p>}
+      </div>
+      <figure class="phone" data-phone>
+        <div class="screen" data-screen><ReaderDemo /></div>
+      </figure>
+    </div>
+    <p class="caps hint" data-hint>Scroll</p>
+  </div>
+</section>
+<style>
+.intro{height:280vh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.title{position:absolute;left:0;right:0;bottom:0;padding:9vh 0 11vh;background:linear-gradient(#0000,#000 28%);text-align:center;opacity:0;pointer-events:none}
+.title h1{font-size:clamp(44px,6vw,80px);margin:0 0 10px}
+.grid{position:relative;height:100%;display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center;padding-top:70px}
+h2{font-size:clamp(44px,6vw,84px);margin:18px 0 0}
+.lede{color:var(--soft);font-size:19px;max-width:27em;margin:24px 0 34px}
+.acts{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+button.pill{border:0;cursor:pointer;font-family:inherit}
+.ghost{color:var(--soft);font-size:15px;text-decoration:none;border:0;border-bottom:1px solid #555;background:none;cursor:pointer;font-family:inherit;padding:0}
+.proof{margin-top:22px;color:var(--soft);font-size:14px}.stars{color:#f5c542;letter-spacing:2px;margin-right:6px}
+.copy{opacity:0;visibility:hidden}
+.phone{position:relative;width:min(340px,76vw,calc((100svh - 130px) * 0.46));aspect-ratio:1320/2868;margin:auto;padding:11px;border-radius:17%/8%;box-shadow:0 60px 120px -30px #ffffff22;opacity:0;will-change:opacity,transform}
+.phone::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:11px;background:linear-gradient(160deg,#3a3a3a,#0d0d0d 30%,#1c1c1c 70%,#050505);box-shadow:inset 0 0 0 1px #ffffff1f;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:1;pointer-events:none}
+.phone::after{content:"";position:absolute;top:3.4%;left:50%;width:30%;height:3.6%;transform:translateX(-50%);background:#000;border-radius:99px;z-index:2;pointer-events:none}
+.screen{position:relative;height:100%;border-radius:14%/6.6%;overflow:hidden}
+.screen > :global(*){opacity:0}
+.hint{position:absolute;left:0;right:0;bottom:22px;text-align:center;margin:0;opacity:0;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+@media(max-width:820px){
+  .intro{height:300vh}
+  .grid{grid-template-columns:1fr;text-align:center;align-content:center;gap:22px;padding-top:64px}
+  h2{font-size:clamp(30px,8vw,44px);margin-top:8px}.lede{display:none}.acts{justify-content:center}
+  .phone{width:min(300px,70vw,calc((100svh - 260px) * 0.46))}
+}
+</style>
+<script>
+import { draw, TOTAL, LANDING, ease } from "../scripts/linocut";
+
+const root = document.querySelector<HTMLElement>("[data-intro]")!;
+const stage = root.querySelector<HTMLElement>("[data-stage]")!;
+const canvas = root.querySelector<HTMLCanvasElement>("[data-canvas]")!;
+const phone = root.querySelector<HTMLElement>("[data-phone]")!;
+const screen = root.querySelector<HTMLElement>("[data-screen]")!;
+const demo = screen.firstElementChild as HTMLElement;
+const copy = root.querySelector<HTMLElement>("[data-copy]")!;
+const title = root.querySelector<HTMLElement>("[data-title]")!;
+const hint = root.querySelector<HTMLElement>("[data-hint]")!;
+const ctx = canvas.getContext("2d")!;
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Flight plays on its own; scroll carries the camera onto the book, then the phone forms around it.
+const ARRIVE = LANDING + 0.2;
+const t0 = performance.now();
+let slot = { x: 0, y: 0, w: 1, h: 1 };
+let lastKey = "";
+
+const clamp = (v: number) => Math.min(1, Math.max(0, v));
+const span = (s: number, a: number, b: number) => clamp((s - a) / (b - a));
+
+function measure() {
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  canvas.width = Math.round(stage.clientWidth * dpr);
+  canvas.height = Math.round(stage.clientHeight * dpr);
+  phone.style.transform = "none";
+  const r = screen.getBoundingClientRect(), st = stage.getBoundingClientRect();
+  const side = r.width * 0.62;
+  slot = { x: r.left - st.left + r.width / 2 - side / 2, y: r.top - st.top + r.height * 0.24, w: side, h: side };
+  lastKey = "";
+}
+
+function progress() {
+  const r = root.getBoundingClientRect();
+  return clamp(-r.top / (r.height - innerHeight));
+}
+
+function frame(now: number) {
+  const s = still ? 1 : progress();
+  const clock = (now - t0) / 1000;
+  const auto = still ? TOTAL : Math.min(ARRIVE, clock);
+  const scrolled = ARRIVE + (TOTAL - ARRIVE) * ease(span(s, 0.02, 0.4));
+  let t = Math.max(auto, s > 0.02 ? scrolled : auto);
+  if (t >= TOTAL && !still) t = TOTAL + clock;
+
+  // 12 frames a second with edges re-cut 4 times a second, as in the app.
+  const key = `${Math.floor(clock * 12)}|${Math.round(t * 60)}`;
+  if (key !== lastKey && canvas.style.opacity !== "0") {
+    lastKey = key;
+    const dpr = canvas.width / Math.max(1, stage.clientWidth);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw(ctx, stage.clientWidth, stage.clientHeight, t, 0, slot, still ? 0 : Math.floor(clock * 4));
+  }
+
+  const landed = ramp(clock, LANDING - 0.2, LANDING + 0.8);
+  title.style.opacity = String(still ? 0 : landed * (1 - span(s, 0.02, 0.14)));
+  hint.style.opacity = String(still ? 0 : ramp(clock, LANDING + 0.6, LANDING + 1.4) * (1 - span(s, 0, 0.06)));
+
+  const f = ease(span(s, 0.36, 0.6));
+  phone.style.opacity = String(f);
+  phone.style.transform = `scale(${1.06 - 0.06 * f})`;
+  const d = span(s, 0.6, 0.78);
+  demo.style.opacity = String(d);
+  canvas.style.opacity = d >= 1 ? "0" : "1";
+  const c = ease(span(s, 0.55, 0.85));
+  copy.style.opacity = String(c);
+  copy.style.visibility = c > 0 ? "visible" : "hidden";
+  copy.style.transform = `translateY(${(1 - c) * 26}px)`;
+  requestAnimationFrame(frame);
+}
+
+function ramp(t: number, a: number, b: number) { const u = clamp((t - a) / (b - a)); return u * u * (3 - 2 * u); }
+
+// "Hear it read" scrolls to the finished layout first.
+root.querySelectorAll<HTMLElement>("[data-listen]").forEach(b => b.addEventListener("click", () => {
+  const end = root.offsetTop + root.offsetHeight - innerHeight;
+  if (scrollY < end - 4) scrollTo({ top: end, behavior: "smooth" });
+}));
+
+// On launch the flight plays, then the page glides down to the finished hero. Any user input cancels.
+let gliding = true;
+const stop = () => { gliding = false; };
+["wheel", "touchstart", "keydown", "mousedown"].forEach(e => addEventListener(e, stop, { passive: true, once: true }));
+if (!still && scrollY < 4) setTimeout(() => {
+  if (!gliding || scrollY > 4) return;
+  const from = scrollY, to = root.offsetTop + root.offsetHeight - innerHeight, ms = 2600, at = performance.now();
+  document.documentElement.style.scrollBehavior = "auto";
+  const step = (now: number) => {
+    if (!gliding) { document.documentElement.style.scrollBehavior = ""; return; }
+    const u = Math.min(1, (now - at) / ms);
+    scrollTo(0, from + (to - from) * (u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2));
+    if (u < 1) requestAnimationFrame(step); else document.documentElement.style.scrollBehavior = "";
+  };
+  requestAnimationFrame(step);
+}, (ARRIVE + 0.6) * 1000);
+
+measure();
+addEventListener("resize", measure);
+requestAnimationFrame(frame);
+</script>

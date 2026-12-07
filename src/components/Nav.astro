@@ -1,0 +1,12 @@
+---
+import { site } from "../site";
+---
+<header>
+  <a class="brand" href="/"><img src="/favicon.png?v=3" alt="" width="28" height="28" />{site.name}</a>
+  <a class="pill sm" href={site.appStore}>Download</a>
+</header>
+<style>
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#000 45%,#0000)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:500;text-decoration:none}
+img{border-radius:7px}
+</style>

@@ -1,0 +1,10 @@
+---
+import { lark } from "../scripts/lark";
+interface Props { lift?: number; cut?: string }
+const { lift = 36, cut = "transparent" } = Astro.props;
+const { shapes, cuts } = lark(lift);
+---
+<svg class="lark-mark" viewBox="-1 -0.86 2 1.56" aria-hidden="true">
+  {shapes.map((s) => <path d={s} fill="currentColor" />)}
+  <path d={cuts} fill="none" stroke={cut} stroke-width="0.014" stroke-linecap="round" />
+</svg>

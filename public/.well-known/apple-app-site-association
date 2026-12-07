@@ -1,0 +1,27 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "NWR2UZ4V67.org.dicyaninlabs.vellum"
+        ],
+        "components": [
+          {
+            "/": "/r/*",
+            "comment": "Reading position: /r/<doc-id>?p=<page>&w=<word>"
+          }
+        ]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "NWR2UZ4V67.org.dicyaninlabs.vellum"
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "NWR2UZ4V67.org.dicyaninlabs.vellum"
+    ]
+  }
+}

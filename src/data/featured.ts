@@ -1,0 +1,8 @@
+// Directory badges required for free listings (notes/marketing/market/backlinks-acadictive.md).
+export const featured: { name: string; href: string; img?: string }[] = [
+  { name: "Twelve Tools", href: "https://twelve.tools", img: "https://twelve.tools/badge0-white.svg" },
+  { name: "Launchtory", href: "https://launchtory.com/projects/booklark-app" },
+  { name: "ShowMySites", href: "https://showmysites.com" },
+  { name: "Yo Directory", href: "https://yo.directory" },
+  { name: "Launchpadly", href: "https://launchpadly.co" },
+];

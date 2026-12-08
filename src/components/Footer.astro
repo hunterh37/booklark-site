@@ -1,11 +1,20 @@
 ---
 import { site } from "../site";
+import { featured } from "../data/featured";
 ---
 <footer class="wrap">
   <span>© {new Date().getFullYear()} {site.company}</span>
-  <nav><a href="/compare">Compare</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+  <nav><a href="/compare">Compare</a><a href="/blog">Blog</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+  <div class="feat">
+    <span>Featured on</span>
+    {featured.map((f) => f.img
+      ? <a href={f.href} target="_blank" rel="noopener"><img src={f.img} alt={`Featured on ${f.name}`} height="28" loading="lazy" /></a>
+      : <a href={f.href} target="_blank" rel="noopener">{f.name}</a>)}
+  </div>
 </footer>
 <style>
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:40px;padding-bottom:48px;color:var(--dim);font-size:13px;border-top:1px solid #161616}
 nav{display:flex;gap:22px;flex-wrap:wrap}a{text-decoration:none}a:hover{color:var(--light)}
+.feat{flex-basis:100%;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:12px;opacity:.75}
+.feat img{height:28px;width:auto;display:block}
 </style>

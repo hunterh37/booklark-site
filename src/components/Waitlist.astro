@@ -17,8 +17,7 @@ const api = "https://vellum-api-gnx5.onrender.com/api/waitlist";
       const body = JSON.stringify({ email, source: sessionStorage.getItem("ref") ?? "direct", referrer: document.referrer.slice(0, 400) });
       try {
         const r = await fetch(f.dataset.api!, { method: "POST", headers: { "Content-Type": "text/plain" }, body });
-        const j = await r.json();
-        msg.textContent = r.ok ? `You're #${j.position} on the list.` : "That email didn't go through.";
+        msg.textContent = r.ok ? "You're on the list. Check your inbox." : "That email didn't go through.";
         if (r.ok) f.reset();
       } catch { msg.textContent = "Network error. Try again."; }
     });

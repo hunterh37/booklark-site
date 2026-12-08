@@ -5,4 +5,6 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "ShowMySites", href: "https://showmysites.com" },
   { name: "Yo Directory", href: "https://yo.directory" },
   { name: "Launchpadly", href: "https://launchpadly.co" },
+  { name: "SaaS Cubes", href: "https://saascubes.com" },
+  { name: "SaaSLineup", href: "https://saaslineup.com/product/booklark?ref=badge" },
 ];

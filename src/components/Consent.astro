@@ -1,0 +1,20 @@
+---
+const id = import.meta.env.PUBLIC_GA_ID || "G-KGJV21YEDY";
+---
+{id && <div class="ck" data-ga={id} hidden role="dialog" aria-label="Cookie consent">
+  <p>Booklark uses cookies to measure site traffic. <a href="/privacy#cookies">Privacy</a></p>
+  <div><button data-ck="0">Decline</button><button data-ck="1" class="on">Accept</button></div>
+</div>}
+<script>
+import { initAnalytics } from "../scripts/analytics";
+initAnalytics();
+</script>
+<style>
+.ck{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:18px;width:min(640px,calc(100vw - 32px));padding:12px 14px 12px 18px;border:1px solid var(--line);border-radius:14px;background:#0d0d0dee;backdrop-filter:blur(12px);font-size:13px;color:var(--soft)}
+.ck p{margin:0;flex:1}
+.ck a{color:inherit;text-decoration:underline}
+.ck div{display:flex;gap:8px}
+.ck button{height:32px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:none;color:inherit;font-size:13px;cursor:pointer}
+.ck button.on{background:#fff;color:#000;border-color:#fff}
+@media (max-width:520px){.ck{flex-direction:column;align-items:stretch;gap:10px}.ck div{justify-content:flex-end}}
+</style>

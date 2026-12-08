@@ -34,7 +34,7 @@ const faq = [
  ],
  [
   "Can Booklark read aloud?",
-  "Yes. Reader mode reads text aloud with premium or on-device voices. Playback shows on the Lock Screen and in the Dynamic Island, and AirPods controls skip by sentence."
+  "Yes. Booklark turns any document into an audiobook. Reader mode reads text aloud with premium or on-device voices, and on-device voices work offline with no Wi-Fi. Playback shows on the Lock Screen and in the Dynamic Island, and AirPods controls skip by sentence."
  ],
  [
   "Does Booklark sync between devices?",
@@ -50,7 +50,7 @@ const faq = [
  ]
 ];
 const jsonld = [
-  { "@type": "MobileApplication", name: "Booklark", alternateName: "Booklark: PDF & Ebook Reader", applicationCategory: "EducationalApplication", applicationSubCategory: "Reader", operatingSystem: "iOS 18, iPadOS 18, macOS", description: site.description, url: Astro.site?.href, downloadUrl: site.appStore, installUrl: site.appStore, image: new URL("/og.jpg", Astro.site).href, screenshot: [new URL("/og.jpg", Astro.site).href], publisher: { "@id": `${Astro.site}#org` }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, featureList: ["PDF reader","EPUB reader","DOCX, ODT, FB2 and CBZ import","Scanned page text recognition","Five highlight types with notes","Side by side documents","AI tutor quizzes","Spaced repetition review cards","Anki export","Read aloud","iCloud Drive sync","Home Screen and Lock Screen widgets","Live Activity and Dynamic Island","Control Center controls","Siri answers from your library","Apple Watch Smart Stack"] },
+  { "@type": "MobileApplication", name: "Booklark", alternateName: "Booklark: PDF & Ebook Reader", applicationCategory: "EducationalApplication", applicationSubCategory: "Reader", operatingSystem: "iOS 18, iPadOS 18, macOS", description: site.description, url: Astro.site?.href, downloadUrl: site.appStore, installUrl: site.appStore, image: new URL("/og.jpg", Astro.site).href, screenshot: [new URL("/og.jpg", Astro.site).href], publisher: { "@id": `${Astro.site}#org` }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, featureList: ["PDF reader","EPUB reader","DOCX, ODT, FB2 and CBZ import","Scanned page text recognition","Five highlight types with notes","Side by side documents","AI tutor quizzes","Spaced repetition review cards","Anki export","Read aloud","Turn any PDF into an audiobook","Offline text to speech","iCloud Drive sync","Home Screen and Lock Screen widgets","Live Activity and Dynamic Island","Control Center controls","Siri answers from your library","Apple Watch Smart Stack"] },
   { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
 ];
 ---
@@ -65,7 +65,7 @@ const jsonld = [
 
   <Feature label="Read" title="Delightful reading experience">
     <ReadDemo slot="screen" />
-    PDFs, EPUBs, Word files, comics and scanned pages. Pick up on the exact line you left, or switch to reader mode and have it read aloud.
+    PDFs, EPUBs, Word files, comics and scanned pages. Pick up on the exact line you left, or press play and listen like an audiobook, on a walk, in the car or on a plane with no signal.
     <Formats slot="after" />
   </Feature>
   <Feature flip label="Mark" title="Powerful highlighting for power readers">
@@ -79,7 +79,7 @@ const jsonld = [
   <section id="devices" class="wrap private reveal">
     <p class="caps">Private</p>
     <h2 class="display">Stay in sync.</h2>
-    <p class="body">Your library syncs through your own iCloud Drive to Mac, iPad and iPhone. Confidential mode keeps everything on device.</p>
+    <p class="body">Your library syncs through your own iCloud Drive to Mac, iPad and iPhone. Confidential mode keeps everything on device and works offline.</p>
     <Devices mac={macShot} ipad={ipadShot} iphone={review} />
   </section>
 

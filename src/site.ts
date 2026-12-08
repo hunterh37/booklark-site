@@ -1,10 +1,10 @@
 // Edit copy, links and store URL here.
 export const site = {
   name: "Booklark",
-  tagline: "Your papers, read aloud",
-  description: "Hear any PDF, EPUB or article read aloud with words lit as they play, then get quizzed on it. iPhone, iPad and Mac.",
+  tagline: "Turn any PDF into an audiobook",
+  description: "Turn any PDF, EPUB, scan or article into an audiobook. Natural voices, words lit as they play, works offline with no Wi-Fi. Then get quizzed on it. iPhone, iPad and Mac.",
   appStore: "https://apps.apple.com/app/id6841687093",
   email: "hello@booklark.app",
   company: "Dicyanin Labs",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };

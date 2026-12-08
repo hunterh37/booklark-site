@@ -8,6 +8,7 @@ const { align = "center" } = Astro.props as { align?: "center" | "start" };
   <p class="wl-msg" role="status"></p>
 </form>
 <script>
+  import { track } from "../scripts/analytics";
   const ref = new URLSearchParams(location.search).get("ref");
   if (ref) sessionStorage.setItem("ref", ref);
   for (const f of document.querySelectorAll<HTMLFormElement>("form.wl")) {
@@ -19,8 +20,9 @@ const { align = "center" } = Astro.props as { align?: "center" | "start" };
       try {
         const r = await fetch(f.dataset.api!, { method: "POST", headers: { "Content-Type": "text/plain" }, body });
         msg.textContent = r.ok ? "You're on the list. Check your inbox." : "That email didn't go through.";
-        if (r.ok) f.reset();
-      } catch { msg.textContent = "Network error. Try again."; }
+        track(r.ok ? "sign_up" : "waitlist_error", { method: "waitlist", ref: sessionStorage.getItem("ref") ?? "direct", status: r.status });
+        if (r.ok) { localStorage.setItem("wl", "1"); f.reset(); }
+      } catch { track("waitlist_error", { method: "waitlist", status: 0 }); msg.textContent = "Network error. Try again."; }
     });
   }
 </script>

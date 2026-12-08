@@ -1,0 +1,31 @@
+---
+const api = "https://vellum-api-gnx5.onrender.com/api/waitlist";
+---
+<form class="wl" data-api={api}>
+  <input type="email" name="email" required placeholder="you@university.edu" autocomplete="email" aria-label="Email" />
+  <button class="pill" type="submit">Join the waitlist</button>
+  <p class="wl-msg" role="status"></p>
+</form>
+<script>
+  const ref = new URLSearchParams(location.search).get("ref");
+  if (ref) sessionStorage.setItem("ref", ref);
+  for (const f of document.querySelectorAll<HTMLFormElement>("form.wl")) {
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = f.querySelector(".wl-msg")!;
+      const email = (f.elements.namedItem("email") as HTMLInputElement).value;
+      const body = JSON.stringify({ email, source: sessionStorage.getItem("ref") ?? "direct", referrer: document.referrer.slice(0, 400) });
+      try {
+        const r = await fetch(f.dataset.api!, { method: "POST", headers: { "Content-Type": "text/plain" }, body });
+        const j = await r.json();
+        msg.textContent = r.ok ? `You're #${j.position} on the list.` : "That email didn't go through.";
+        if (r.ok) f.reset();
+      } catch { msg.textContent = "Network error. Try again."; }
+    });
+  }
+</script>
+<style>
+.wl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.wl input{height:50px;min-width:260px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:var(--bezel);color:inherit;font-size:15px}
+.wl-msg{flex-basis:100%;font-size:14px;color:var(--soft);min-height:1.2em;margin:4px 0 0}
+</style>

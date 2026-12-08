@@ -27,8 +27,8 @@ export const quiz = [
 export const faq = [
   ["What is Booklark?", "Booklark is a PDF and EPUB reader for iPhone, iPad and Mac. It saves your place, lets you highlight and annotate, and quizzes you on what you read with spaced repetition review cards."],
   ["Which file types does Booklark open?", "PDF, EPUB, Word (DOCX), OpenDocument (ODT), FictionBook (FB2), comic archives (CBZ), Markdown, plain text, RTF, HTML and images. Scanned pages are read with on-device text recognition."],
-  ["How does the Booklark tutor work?", "After a section, the lark, the tutor, asks a few questions. Missed answers become spaced review cards. The tutor runs on device with Apple Intelligence or a local model you download."],
-  ["Does Booklark send my documents to a server?", "No. Documents, highlights, notes and review history stay on your device and in your own iCloud Drive. Premium read-aloud voices send the page text being read to generate audio."],
+  ["How does the Booklark tutor work?", "After a section, the lark, the tutor, asks a few questions. Missed answers become spaced review cards. The tutor can run on our servers or, in Confidential mode, fully on your device."],
+  ["Does Booklark send my text to a server?", "Your library stays on your device and in your iCloud Drive. Premium voices and the cloud tutor send the text being read or asked about to our servers. Turn on Confidential mode and nothing leaves your device."],
   ["Can Booklark read aloud?", "Yes. Reader mode reads text aloud with premium or on-device voices. Playback shows on the Lock Screen and in the Dynamic Island, and AirPods controls skip by sentence."],
   ["Does Booklark sync between devices?", "Yes. The library syncs through your iCloud Drive across iPhone, iPad and Mac, and to nearby devices."],
   ["Can I export flashcards to Anki?", "Yes. Review cards export to Anki."],

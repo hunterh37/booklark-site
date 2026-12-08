@@ -1,5 +1,9 @@
 ---
 import paras from "../data/declaration.json";
+import timings from "../data/voice-timings.json";
+// Pre-recorded with the app's on-device Kokoro voices (Tools/voice-eval site-demo), rendered at 1x.
+const voices = [["af_heart", "Heart"], ["af_bella", "Bella"], ["af_nicole", "Nicole"], ["af_sarah", "Sarah"], ["am_michael", "Michael"], ["am_fenrir", "Fenrir"], ["bf_emma", "Emma"], ["bm_george", "George"]];
+const speeds = [0.75, 1, 1.25, 1.5, 2];
 // Marks the tutor lays down while reading: [paragraph, phrase, tag].
 const marks: [number, string, string][] = [
   [0, "a decent respect to the opinions of mankind requires that they should declare the causes", "key"],
@@ -23,10 +27,21 @@ const quiz = [
   { q: "Where do Governments derive their just powers?", a: ["The Laws of Nature", "The separate and equal station", "The consent of the governed"], ok: 2 },
 ];
 ---
-<div class="reader" data-reader data-ranges={JSON.stringify(ranges)} data-labels={JSON.stringify(labels)} data-quiz={JSON.stringify(quiz)} data-paras={JSON.stringify(paras.map((p) => ({ audio: p.audio, t: p.words.map((w) => w[1]) })))}>
+<div class="reader" data-reader data-ranges={JSON.stringify(ranges)} data-labels={JSON.stringify(labels)} data-quiz={JSON.stringify(quiz)} data-timings={JSON.stringify(timings)}>
   <div class="top">
     <span class="back">‹ Library</span>
-    <span class="caps sm">Page 1 of 4</span>
+    <button class="caps sm voicebtn" data-voice-toggle aria-expanded="false"><span data-voice-name>Heart</span> · <span data-speed-name>1×</span></button>
+  </div>
+  <div class="settings" data-settings hidden>
+    <p class="set-h">Voice</p>
+    <div class="chips" data-voices>{voices.map(([id, name], i) => <button class:list={["chip", { on: i === 0 }]} data-v={id}>{name}</button>)}</div>
+    <p class="set-h">Speed</p>
+    <div class="chips" data-speeds>{speeds.map((sp) => <button class:list={["chip", { on: sp === 1 }]} data-s={sp}>{sp}×</button>)}</div>
+    <p class="set-h">Settings</p>
+    <label class="tog"><input type="checkbox" data-opt-follow checked /> Follow along</label>
+    <label class="tog"><input type="checkbox" data-opt-marks checked /> Tutor marks</label>
+    <label class="tog"><input type="checkbox" data-opt-quiz checked /> Quiz at the end</label>
+    <p class="set-note">On-device voice, recorded from the app</p>
   </div>
   <div class="page" data-page>
     <p class="doc-caps">In Congress, July 4, 1776</p>
@@ -55,6 +70,16 @@ const quiz = [
 .reader{position:absolute;inset:0;background:#0b0b0b;color:#fff;display:flex;flex-direction:column;font:400 12px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
 .top{display:flex;justify-content:space-between;align-items:center;padding:13% 7% 3%;color:#9a9a9a}
 .sm{font-size:8.5px;letter-spacing:.18em}
+.voicebtn{border:0;background:#ffffff14;color:#cfcfcf;border-radius:99px;padding:5px 9px;cursor:pointer;text-transform:uppercase}
+.settings{position:absolute;left:5%;right:5%;top:20%;z-index:3;background:#161616f2;backdrop-filter:blur(10px);border-radius:14px;box-shadow:inset 0 0 0 1px #ffffff1a;padding:12px 12px 10px;animation:fade .25s both}
+.settings[hidden]{display:none}
+.set-h{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a8a8a;margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 11px}
+.chip{border:0;border-radius:99px;background:#222;color:#ddd;font:500 10.5px system-ui;padding:5px 9px;cursor:pointer}
+.chip.on{background:#fff;color:#000}
+.tog{display:flex;align-items:center;gap:7px;font-size:11px;color:#ddd;margin:0 0 6px;cursor:pointer}
+.tog input{accent-color:#fff;margin:0}
+.set-note{font-size:9.5px;color:#6f6f6f;margin:6px 0 0}
 .page{flex:1;overflow:hidden;padding:2% 7% 30%;scroll-behavior:smooth;mask:linear-gradient(#000 82%,#0000)}
 .doc-caps{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:#7a7a7a;margin:0 0 6px}
 h3{font:400 17px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 14px}
@@ -104,7 +129,9 @@ const root = document.querySelector<HTMLElement>("[data-reader]")!;
 const ranges: Range[] = JSON.parse(root.dataset.ranges!);
 const labels: Record<string, string> = JSON.parse(root.dataset.labels!);
 const quiz: { q: string; a: string[]; ok: number }[] = JSON.parse(root.dataset.quiz!);
-const paras: { audio: string; t: number[] }[] = JSON.parse(root.dataset.paras!);
+const timings: Record<string, number[][]> = JSON.parse(root.dataset.timings!);
+let voice = "af_heart", speed = 1, optFollow = true, optMarks = true, optQuiz = true;
+const paras = () => timings[voice].map((t, i) => ({ audio: `/demo/${voice}/p${i + 1}.mp3`, t }));
 const page = root.querySelector<HTMLElement>("[data-page]")!;
 const fill = root.querySelector<HTMLElement>("[data-fill]")!;
 const icon = root.querySelector<SVGPathElement>("[data-icon]")!;
@@ -114,7 +141,7 @@ const gen = root.querySelector<HTMLElement>("[data-gen]")!;
 const genSub = root.querySelector<HTMLElement>("[data-gen-sub]")!;
 const cards = root.querySelector<HTMLElement>("[data-cards]")!;
 const spans = [...root.querySelectorAll<HTMLElement>("[data-para]")].map((p) => [...p.querySelectorAll<HTMLElement>("[data-w]")]);
-const total = paras.reduce((n, p) => n + p.t.length, 0);
+const total = paras().reduce((n, p) => n + p.t.length, 0);
 const COLORS: Record<string, string> = { key: "#fae073", method: "#8cbfff", result: "#8ceaad", question: "#ff99ad" };
 
 const audio = new Audio();
@@ -126,7 +153,7 @@ let toastTimer = 0;
 function setIcon() { icon.setAttribute("d", playing ? "M7 5h4v14H7zM13 5h4v14h-4z" : "M8 5v14l11-7z"); }
 
 function mark(i: number, quiet = false) {
-  if (marked.has(i)) return;
+  if (!optMarks || marked.has(i)) return;
   marked.add(i);
   const r = ranges[i];
   for (let w = r.from; w <= r.to; w++) spans[r.p][w].classList.add(r.tag);
@@ -138,6 +165,7 @@ function mark(i: number, quiet = false) {
 }
 
 function follow(el: HTMLElement) {
+  if (!optFollow) return;
   const top = el.offsetTop - page.clientHeight * 0.38;
   if (Math.abs(page.scrollTop - top) > 24) page.scrollTop = Math.max(0, top);
 }
@@ -145,7 +173,7 @@ function follow(el: HTMLElement) {
 function tick() {
   if (!playing) return;
   const t = audio.currentTime;
-  const ts = paras[para].t;
+  const ts = paras()[para].t;
   let i = 0;
   while (i + 1 < ts.length && ts[i + 1] <= t) i++;
   if (i !== last) {
@@ -154,14 +182,15 @@ function tick() {
     follow(spans[para][i]);
     ranges.forEach((r, ri) => { if (r.p === para && i > r.to) mark(ri); });
   }
-  const before = paras.slice(0, para).reduce((n, p) => n + p.t.length, 0);
+  const before = paras().slice(0, para).reduce((n, p) => n + p.t.length, 0);
   fill.style.width = `${((before + i + 1) / total) * 100}%`;
   requestAnimationFrame(tick);
 }
 
 function load(p: number) {
   para = p; last = -1;
-  audio.src = paras[p].audio;
+  audio.src = paras()[p].audio;
+  audio.playbackRate = speed;
 }
 
 function play() {
@@ -176,7 +205,7 @@ function pause() { playing = false; audio.pause(); setIcon(); }
 audio.addEventListener("ended", () => {
   spans[para].forEach((s) => { s.classList.add("read"); s.classList.remove("now"); });
   ranges.forEach((r, ri) => { if (r.p === para) mark(ri); });
-  if (para + 1 < paras.length) { load(para + 1); audio.play(); requestAnimationFrame(tick); }
+  if (para + 1 < paras().length) { load(para + 1); audio.play(); requestAnimationFrame(tick); }
   else finish();
 });
 
@@ -186,13 +215,14 @@ function finish() {
   spans.flat().forEach((s) => { s.classList.add("read"); s.classList.remove("now"); });
   ranges.forEach((_, ri) => mark(ri, true));
   fill.style.width = "100%";
-  setTimeout(startQuiz, 500);
+  if (optQuiz) setTimeout(startQuiz, 500);
 }
 
 function startQuiz() {
   layer.hidden = false; gen.hidden = false; cards.hidden = true;
-  const voice = new Audio("/demo/quiz.mp3");
-  voice.play().catch(() => {});
+  const line = new Audio(`/demo/${voice}/quiz.mp3`);
+  line.playbackRate = speed;
+  line.play().catch(() => {});
   const steps = [`${marked.size} marks across 3 paragraphs`, "Checking the text for answers", "Writing distractors"];
   steps.forEach((s, i) => setTimeout(() => (genSub.textContent = s), i * 900));
   setTimeout(() => { gen.hidden = true; cards.hidden = false; showCard(0, 0); }, 2900);
@@ -225,6 +255,26 @@ function reset() {
 // Off screen or hidden tab: pause.
 new IntersectionObserver(([e]) => { if (e.intersectionRatio < 0.35 && playing) pause(); }, { threshold: [0, 0.35] }).observe(root);
 document.addEventListener("visibilitychange", () => { if (document.hidden && playing) pause(); });
+
+// Voice, speed and settings. A new voice restarts the current paragraph; speed applies live.
+const sheet = root.querySelector<HTMLElement>("[data-settings]")!;
+const toggleBtn = root.querySelector<HTMLButtonElement>("[data-voice-toggle]")!;
+toggleBtn.onclick = () => { sheet.hidden = !sheet.hidden; toggleBtn.setAttribute("aria-expanded", String(!sheet.hidden)); };
+function pick(group: string, el: HTMLElement) { root.querySelectorAll(`${group} .chip`).forEach((c) => c.classList.toggle("on", c === el)); }
+root.querySelectorAll<HTMLButtonElement>("[data-v]").forEach((b) => (b.onclick = () => {
+  voice = b.dataset.v!; pick("[data-voices]", b);
+  root.querySelector("[data-voice-name]")!.textContent = b.textContent;
+  new Audio(`/demo/${voice}/p1.mp3`).preload = "auto";
+  if (audio.src && !finished) { const was = playing; load(para); spans[para].forEach((s) => s.classList.remove("read", "now")); if (was) play(); }
+}));
+root.querySelectorAll<HTMLButtonElement>("[data-s]").forEach((b) => (b.onclick = () => {
+  speed = Number(b.dataset.s); pick("[data-speeds]", b);
+  root.querySelector("[data-speed-name]")!.textContent = `${speed}×`;
+  audio.playbackRate = speed;
+}));
+root.querySelector<HTMLInputElement>("[data-opt-follow]")!.onchange = (e) => (optFollow = (e.target as HTMLInputElement).checked);
+root.querySelector<HTMLInputElement>("[data-opt-marks]")!.onchange = (e) => (optMarks = (e.target as HTMLInputElement).checked);
+root.querySelector<HTMLInputElement>("[data-opt-quiz]")!.onchange = (e) => (optQuiz = (e.target as HTMLInputElement).checked);
 
 root.querySelector<HTMLButtonElement>("[data-play]")!.onclick = () => (playing ? pause() : play());
 root.querySelector<HTMLButtonElement>("[data-skip]")!.onclick = finish;

@@ -11,6 +11,7 @@ import ipadShot from "../assets/ipad-0-home.jpg";
 import tutor from "../assets/iphone-4-tutor.jpg";
 import Everywhere from "../components/Everywhere.astro";
 import Formats from "../components/Formats.astro";
+import Waitlist from "../components/Waitlist.astro";
 import review from "../assets/iphone-5-review.jpg";
 import { quotes } from "../data/proof";
 const live = quotes.filter(q => q.ok);
@@ -25,11 +26,11 @@ const faq = [
  ],
  [
   "How does the Booklark tutor work?",
-  "After a section, the lark, the tutor, asks a few questions. Missed answers become spaced review cards. The tutor runs on device with Apple Intelligence or a local model you download."
+  "After a section, the lark, the tutor, asks a few questions. Missed answers become spaced review cards. The tutor can run on our servers or, in Confidential mode, fully on your device."
  ],
  [
-  "Does Booklark send my documents to a server?",
-  "No. Documents, highlights, notes and review history stay on your device and in your own iCloud Drive. Premium read-aloud voices send the page text being read to generate audio."
+  "Does Booklark send my text to a server?",
+  "Your library stays on your device and in your iCloud Drive. Premium voices and the cloud tutor send the text being read or asked about to our servers. Turn on Confidential mode and nothing leaves your device."
  ],
  [
   "Can Booklark read aloud?",
@@ -49,7 +50,7 @@ const faq = [
  ]
 ];
 const jsonld = [
-  { "@type": "MobileApplication", name: "Booklark", alternateName: "Booklark: PDF & Ebook Reader", applicationCategory: "EducationalApplication", applicationSubCategory: "Reader", operatingSystem: "iOS 18, iPadOS 18, macOS", description: site.description, url: Astro.site?.href, downloadUrl: site.appStore, installUrl: site.appStore, image: new URL("/og.jpg", Astro.site).href, screenshot: [new URL("/og.jpg", Astro.site).href], publisher: { "@id": `${Astro.site}#org` }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, featureList: ["PDF reader","EPUB reader","DOCX, ODT, FB2 and CBZ import","Scanned page text recognition","Five highlight types with notes","Side by side documents","On-device AI tutor quizzes","Spaced repetition review cards","Anki export","Read aloud","iCloud Drive sync","Home Screen and Lock Screen widgets","Live Activity and Dynamic Island","Control Center controls","Siri answers from your library","Apple Watch Smart Stack"] },
+  { "@type": "MobileApplication", name: "Booklark", alternateName: "Booklark: PDF & Ebook Reader", applicationCategory: "EducationalApplication", applicationSubCategory: "Reader", operatingSystem: "iOS 18, iPadOS 18, macOS", description: site.description, url: Astro.site?.href, downloadUrl: site.appStore, installUrl: site.appStore, image: new URL("/og.jpg", Astro.site).href, screenshot: [new URL("/og.jpg", Astro.site).href], publisher: { "@id": `${Astro.site}#org` }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, featureList: ["PDF reader","EPUB reader","DOCX, ODT, FB2 and CBZ import","Scanned page text recognition","Five highlight types with notes","Side by side documents","AI tutor quizzes","Spaced repetition review cards","Anki export","Read aloud","iCloud Drive sync","Home Screen and Lock Screen widgets","Live Activity and Dynamic Island","Control Center controls","Siri answers from your library","Apple Watch Smart Stack"] },
   { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
 ];
 ---
@@ -78,7 +79,7 @@ const jsonld = [
   <section id="devices" class="wrap private reveal">
     <p class="caps">Private</p>
     <h2 class="display">Stay in sync.</h2>
-    <p class="body">Your library syncs through your own iCloud Drive to Mac, iPad and iPhone. The tutor runs on device. No account needed.</p>
+    <p class="body">Your library syncs through your own iCloud Drive to Mac, iPad and iPhone. Confidential mode keeps everything on device.</p>
     <Devices mac={macShot} ipad={ipadShot} iphone={review} />
   </section>
 
@@ -88,10 +89,11 @@ const jsonld = [
     {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
   </section>
 
-  <section class="wrap cta reveal">
+  <section id="join" class="wrap cta reveal">
     <p class="caps">iPhone · iPad · Mac</p>
     <h2 class="display">Get the most out of what you read</h2>
     <a class="pill" href={site.appStore}>Download on the App Store</a>
+    <Waitlist />
   </section>
 </Base>
 <style>

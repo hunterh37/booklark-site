@@ -10,7 +10,7 @@ const full = title ? `${title} · ${site.name}` : `${site.name}: ${site.tagline}
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const og = new URL("/og.jpg", Astro.site).href;
 const graph = [
-  { "@type": "Organization", "@id": `${Astro.site}#org`, name: site.company, url: Astro.site?.href, email: site.email, logo: new URL("/icon-512.png", Astro.site).href },
+  { "@type": "Organization", "@id": `${Astro.site}#org`, name: site.company, url: site.companyUrl, sameAs: [site.companyUrl], email: site.email, logo: new URL("/icon-512.png", Astro.site).href },
   { "@type": "WebSite", "@id": `${Astro.site}#site`, name: site.name, url: Astro.site?.href, publisher: { "@id": `${Astro.site}#org` }, inLanguage: "en" },
   { "@type": "WebPage", "@id": canonical, url: canonical, name: full, description, isPartOf: { "@id": `${Astro.site}#site` }, primaryImageOfPage: og },
   ...jsonld,

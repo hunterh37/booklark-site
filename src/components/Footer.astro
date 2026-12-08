@@ -3,7 +3,7 @@ import { site } from "../site";
 import { featured } from "../data/featured";
 ---
 <footer class="wrap">
-  <span>© {new Date().getFullYear()} {site.company}</span>
+  <span>© {new Date().getFullYear()} <a href={site.companyUrl} title="Dicyanin Labs, app studio">{site.company}</a></span>
   <nav><a href="/compare">Compare</a><a href="/listen">Listen to papers</a><a href="/blog">Blog</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
   <div class="feat">
     <span>Featured on</span>

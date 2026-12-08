@@ -7,4 +7,7 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "Launchpadly", href: "https://launchpadly.co" },
   { name: "SaaS Cubes", href: "https://saascubes.com" },
   { name: "SaaSLineup", href: "https://saaslineup.com/product/booklark?ref=badge" },
+  { name: "WeekHack", href: "https://www.weekhack.com/launches/booklark", img: "https://www.weekhack.com/api/badge/booklark" },
+  { name: "MakerHunt", href: "https://makerhunt.io/project/booklark", img: "https://makerhunt.io/badges/makerhunt-badge-light.svg" },
+  { name: "EarlyHunt", href: "https://earlyhunt.com/project/booklark" },
 ];

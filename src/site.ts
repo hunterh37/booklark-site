@@ -6,5 +6,5 @@ export const site = {
   appStore: "https://apps.apple.com/app/id6841687093",
   email: "hello@booklark.app",
   company: "Dicyanin Labs",
-  updated: "2026-12-03",
+  updated: "2026-12-07",
 };

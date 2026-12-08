@@ -1,4 +1,5 @@
 import { site } from "../site";
+import { rows, faq } from "../data/answers";
 export function GET({ site: base }: { site: URL }) {
   const u = (p: string) => new URL(p, base).href;
   return new Response(`# ${site.name}
@@ -9,9 +10,16 @@ Booklark (App Store name "Booklark: PDF & Ebook Reader") is a reader and study a
 
 Privacy: documents, highlights, notes and review history stay on device and in the user's iCloud Drive. Premium voices and the cloud tutor send the text in use to Booklark servers; Confidential mode keeps everything on device. No account needed to read or study.
 
+## Questions and answers
+${faq.map(([q, a]) => `### ${q}\n${a}`).join("\n\n")}
+
+## Comparison (Booklark | typical text-to-speech app | typical PDF reader)
+${rows.map(([f, b, t, p]) => `- ${f}: ${b} | ${t} | ${p}`).join("\n")}
+
 ## Links
 - [Home](${u("/")}): features and FAQ
 - [App Store](${site.appStore}): download
+- [Compare](${u("/compare")}): feature table and FAQ
 - [Support](${u("/support")}): help, contact ${site.email}
 - [Privacy](${u("/privacy")}): what is stored and where
 - [Terms](${u("/terms")})

@@ -1,0 +1,38 @@
+---
+import Base from "../../layouts/Base.astro";
+import ReadDemo from "../../components/ReadDemo.astro";
+import Waitlist from "../../components/Waitlist.astro";
+import { listen } from "../../data/listen";
+export function getStaticPaths() { return listen.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props;
+const answer = `${p.steps.join(" ")} Booklark runs on iPhone, iPad and Mac.`;
+const jsonld = [
+  { "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: p.q, acceptedAnswer: { "@type": "Answer", text: answer } }] },
+  { "@type": "HowTo", name: p.h1, step: p.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, text: s })) },
+];
+const others = listen.filter((o) => o.slug !== p.slug).slice(0, 6);
+---
+<Base title={p.h1} description={`${p.q} ${p.steps[0]} Word highlight, offline voices, quizzes. iPhone, iPad and Mac.`} jsonld={jsonld}>
+  <article class="wrap ls">
+    <p class="caps">Booklark</p>
+    <h1 class="display">{p.h1}</h1>
+    <p class="lede">{p.who}</p>
+    <div class="demo"><ReadDemo /></div>
+    <h2 class="display">{p.q}</h2>
+    <ol>{p.steps.map((s) => <li>{s}</li>)}</ol>
+    <ul>{p.why.map((w) => <li>{w}</li>)}</ul>
+    <section id="join" class="cta"><h2 class="display">Join the waitlist</h2><Waitlist /></section>
+    <nav class="more">{others.map((o) => <a href={`/listen/${o.slug}`}>{o.h1}</a>)}<a href="/compare">Compare</a></nav>
+  </article>
+</Base>
+<style>
+.ls{max-width:820px;padding-top:150px;padding-bottom:120px}
+.ls h1{font-size:clamp(34px,4.5vw,56px);margin:14px 0 20px}
+.lede{color:var(--soft);max-width:36em;margin-bottom:48px}
+.demo{margin-bottom:56px}
+.ls h2{font-size:clamp(26px,3.2vw,40px);margin:56px 0 20px}
+ol,ul{color:var(--soft);padding-left:1.2em;display:grid;gap:10px;margin-bottom:28px}
+.cta{text-align:center}
+.more{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:72px;font-size:15px}
+.more a{color:var(--soft)}
+</style>

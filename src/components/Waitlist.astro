@@ -1,7 +1,8 @@
 ---
 const api = "https://vellum-api-gnx5.onrender.com/api/waitlist";
+const { align = "center" } = Astro.props as { align?: "center" | "start" };
 ---
-<form class="wl" data-api={api}>
+<form class="wl" data-api={api} style={`justify-content:${align === "start" ? "flex-start" : "center"}`}>
   <input type="email" name="email" required placeholder="you@university.edu" autocomplete="email" aria-label="Email" />
   <button class="pill" type="submit">Join the waitlist</button>
   <p class="wl-msg" role="status"></p>

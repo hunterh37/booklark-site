@@ -34,7 +34,7 @@ const arrow = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 
   <header class="mn" data-nav>
     <a class="mn-brand" href="/marker"><Lark /><span>{site.name}</span></a>
     <nav class="mn-links"><a href="#inks">Mark</a><a href="#read">Read</a><a href="#listen">Listen</a><a href="#tutor">Tutor</a><a href="#faq">FAQ</a></nav>
-    <a class="mn-get" href={site.appStore}>Download</a>
+    <a class="mn-get" href="/#join">Join the waitlist</a>
   </header>
 
   <main>
@@ -45,7 +45,7 @@ const arrow = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 
         <h1 class="mega" data-split><span class="hl" style={`--c:${Y};--hd:.55s`}>Remember</span><br />what you<br /><span class="hl" style={`--c:${P};--hd:.85s`}>read</span></h1>
         <p class="lede" data-rv style="--d:350">Booklark reads with you, marks what matters and quizzes you after.</p>
         <div class="acts" data-rv style="--d:480">
-          <a class="mb" data-magnet href={site.appStore}><span>Download on the App Store</span><i set:html={arrow}></i></a>
+          <a class="mb" data-magnet href="/#join"><span>Join the waitlist</span><i set:html={arrow}></i></a>
           <span class="plat">iPhone · iPad · Mac</span>
         </div>
       </div>
@@ -165,7 +165,7 @@ const arrow = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 
     <section class="mcta" data-bg={Y}>
       <p class="chip dark" data-rv="pop">iPhone · iPad · Mac</p>
       <h2 class="mega" data-split>Get the <span class="hl" style="--c:#fff;--hd:.6s">most</span> out of what you read</h2>
-      <div data-rv style="--d:300"><a class="mb big" data-magnet href={site.appStore}><span>Download on the App Store</span><i set:html={arrow}></i></a></div>
+      <div data-rv style="--d:300"><a class="mb big" data-magnet href="/#join"><span>Join the waitlist</span><i set:html={arrow}></i></a></div>
       <div class="outro" data-marquee="-1.4" aria-hidden="true"><div class="outro-track">{[0, 1, 2, 3].map((i) => <span class={i % 2 ? "fill" : ""}>{site.name}<Fragment set:html={star} /></span>)}</div></div>
     </section>
   </main>

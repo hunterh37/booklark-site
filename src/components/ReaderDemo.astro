@@ -45,7 +45,7 @@ const quiz = [
   </div>
   <div class="page" data-page>
     <p class="doc-caps">In Congress, July 4, 1776</p>
-    <h3>The unanimous Declaration of the thirteen united States of America</h3>
+    <p class="doc-title">The unanimous Declaration of the thirteen united States of America</p>
     {paras.map((p, pi) => (
       <p class="para" data-para={pi}>{p.words.map((w, wi) => <><span data-w={wi}>{w[0]}</span>{" "}</>)}</p>
     ))}
@@ -82,7 +82,7 @@ const quiz = [
 .set-note{font-size:9.5px;color:#6f6f6f;margin:6px 0 0}
 .page{flex:1;overflow:hidden;padding:2% 7% 30%;scroll-behavior:smooth;mask:linear-gradient(#000 82%,#0000)}
 .doc-caps{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:#7a7a7a;margin:0 0 6px}
-h3{font:400 17px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 14px}
+.doc-title{font:400 17px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 14px}
 .para{font:400 13px/1.62 "New York","Iowan Old Style",Georgia,serif;color:#7d7d7d;margin:0 0 12px;transition:color .4s}
 .para span{border-radius:3px;transition:color .25s,background .5s,box-shadow .25s}
 .para span.read{color:#f2f2f2}

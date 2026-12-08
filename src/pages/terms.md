@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/Legal.astro
-title: Terms
-description: "Terms of use for the Booklark reader app by Dicyanin Labs."
+title: Terms of use
+description: "Terms of use for Booklark, the iPhone, iPad and Mac reader by Dicyanin Labs: licence, subscriptions and your content."
 ---
 Booklark is licensed under Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 

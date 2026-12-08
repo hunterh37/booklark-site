@@ -55,7 +55,7 @@ const shown = paras.slice(0, 3);
         <g data-marks filter="url(#mk-rough)"></g>
       </svg>
       <p class="doc-caps">In Congress, July 4, 1776</p>
-      <h3>The unanimous Declaration of the thirteen united States of America</h3>
+      <p class="doc-title">The unanimous Declaration of the thirteen united States of America</p>
       {shown.map((p, pi) => (
         <p class="para" data-para={pi}>{p.words.map((w, wi) => <><span data-w={wi}>{w[0]}</span>{" "}</>)}</p>
       ))}
@@ -82,7 +82,7 @@ const shown = paras.slice(0, 3);
 .sheet{position:relative}
 .ink{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .doc-caps{position:relative;font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:#7a7a7a;margin:0 0 6px}
-h3{position:relative;font:400 17px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 14px}
+.doc-title{position:relative;font:400 17px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 14px}
 .para{position:relative;font:400 13px/1.62 "New York","Iowan Old Style",Georgia,serif;color:#e8e8e8;margin:0 0 12px}
 .cursor{position:absolute;left:0;top:0;width:16px;height:48px;pointer-events:none;opacity:0;transform-origin:50% 0;transition:opacity .25s;z-index:3}
 .cursor.on{opacity:1}

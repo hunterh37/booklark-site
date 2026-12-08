@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/Legal.astro
-title: Privacy
+title: Privacy policy
 description: "What Booklark stores, where, and why. Documents and notes stay on device and in your iCloud Drive."
 ---
 Booklark is made by Dicyanin Labs. This page lists what the app stores, where, and why.

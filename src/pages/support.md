@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/Legal.astro
-title: Support
+title: Booklark support and help
 description: "Booklark support: contact, restore purchases, iCloud sync and import help."
 ---
 Email [hello@booklark.app](mailto:hello@booklark.app). Replies within two working days.

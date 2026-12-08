@@ -4,7 +4,7 @@ import { posts } from "../../data/posts";
 const description = "Articles from the Booklark team on reading papers, listening, and remembering what you read.";
 const jsonld = [{ "@type": "Blog", name: "Booklark blog", author: { "@type": "Organization", name: "The Booklark Team" }, blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `/blog/${p.slug}`, datePublished: p.date })) }];
 ---
-<Base title="Blog" description={description} jsonld={jsonld}>
+<Base title="Blog on reading, papers and memory" description={description} jsonld={jsonld}>
   <section class="wrap blog">
     <p class="caps">Blog</p>
     <h1 class="display">Notes on reading</h1>

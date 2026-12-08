@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/Legal.astro
 title: Delete account
-description: "How to delete your Booklark account and its data."
+description: "How to delete your Booklark account and its server data, in the app or by email, and what stays on your devices."
 ---
 ## In the app
 Settings, Account, Delete account. Your account, purchases record and voice usage are removed from our servers within 30 days.

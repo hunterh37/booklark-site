@@ -25,7 +25,7 @@ const themes = [
   </div>
   <div class="page" data-page>
     <p class="doc-caps">Jane Austen</p>
-    <h3>Pride and Prejudice</h3>
+    <p class="doc-title">Pride and Prejudice</p>
     {lines.map((l, i) => <p class:list={["ln", { resume: i === RESUME }]} data-resume={i === RESUME ? "" : undefined}>{l}</p>)}
   </div>
   <div class="pill" data-pill>Picked up where you left off</div>
@@ -52,7 +52,7 @@ const themes = [
 .aa.on{background:var(--line)}
 .page{--fs:13.5px;flex:1;overflow:hidden;padding:2% 8% 40%;mask:linear-gradient(#000 78%,#0000)}
 .doc-caps{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
-h3{font:400 19px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 16px}
+.doc-title{font:400 19px/1.2 "New York","Iowan Old Style",Georgia,serif;margin:0 0 16px}
 .ln{font:400 var(--fs)/1.7 "New York","Iowan Old Style",Georgia,serif;margin:0 0 .85em;text-indent:1.2em;
   transition:font-size .5s,color .6s,opacity .6s,background .8s,box-shadow .8s;border-radius:6px}
 .ln:first-of-type{text-indent:0}

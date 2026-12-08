@@ -3,7 +3,7 @@ layout: ../layouts/Legal.astro
 title: Support
 description: "Booklark support: contact, restore purchases, iCloud sync and import help."
 ---
-Email [support@dicyaninlabs.org](mailto:support@dicyaninlabs.org). Replies within two working days.
+Email [hello@booklark.app](mailto:hello@booklark.app). Replies within two working days.
 
 ## Restore purchases
 Settings, Account, Restore purchases.

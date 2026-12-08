@@ -15,4 +15,4 @@ You keep all rights to the documents you open. Use Booklark only with documents 
 Premium voices have a monthly allowance shown in the app. Unused allowance does not carry over.
 
 ## Contact
-[support@dicyaninlabs.org](mailto:support@dicyaninlabs.org)
+[hello@booklark.app](mailto:hello@booklark.app)

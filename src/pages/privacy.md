@@ -30,4 +30,4 @@ No ads, no tracking across apps, no analytics SDKs, no sale of data.
 Delete your account in the app under Settings, Account, Delete account, or see [Delete account](/delete-account). Account data is removed from our servers within 30 days.
 
 ## Contact
-[support@dicyaninlabs.org](mailto:support@dicyaninlabs.org)
+[hello@booklark.app](mailto:hello@booklark.app)

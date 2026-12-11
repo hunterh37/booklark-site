@@ -1,7 +1,7 @@
 ---
+import { site } from "../site";
 import Base from "../layouts/Base.astro";
 import ReadDemo from "../components/ReadDemo.astro";
-import Waitlist from "../components/Waitlist.astro";
 import { rows, faq } from "../data/answers";
 const title = "Booklark compared with text-to-speech apps and PDF readers";
 const description = "Feature table: Booklark against typical text-to-speech apps and PDF readers. Offline neural voices, word highlight, quizzes, Anki export.";
@@ -22,7 +22,7 @@ const jsonld = [
     </table></div>
     <h2 class="display">Questions</h2>
     {faq.map(([q, a]) => <details open><summary>{q}</summary><p>{a}</p></details>)}
-    <section id="join" class="cta"><h2 class="display">Join the waitlist</h2><Waitlist /></section>
+    <section id="join" class="cta"><h2 class="display">Get Booklark</h2><a class="pill" href={site.appStore}>Download on the App Store</a></section>
   </article>
 </Base>
 <style>

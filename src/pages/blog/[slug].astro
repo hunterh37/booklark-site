@@ -1,6 +1,6 @@
 ---
+import { site } from "../../site";
 import Base from "../../layouts/Base.astro";
-import Waitlist from "../../components/Waitlist.astro";
 import { posts, type Post } from "../../data/posts";
 export function getStaticPaths() { return posts.map((post) => ({ params: { slug: post.slug }, props: { post } })); }
 const { post } = Astro.props as { post: Post };
@@ -13,7 +13,7 @@ const date = new Date(post.date + "T12:00:00Z").toLocaleDateString("en-US", { ye
     <h1 class="display">{post.title}</h1>
     <p class="by">By The Booklark Team · {date} · {post.minutes} min read</p>
     <div class="body" set:html={post.body} />
-    <section id="join" class="cta"><h2 class="display">Join the Booklark waitlist</h2><p>Booklark reads papers, books and articles aloud, highlights each word and quizzes you after each section. iPhone, iPad and Mac.</p><Waitlist /></section>
+    <section id="join" class="cta"><h2 class="display">Get Booklark</h2><p>Booklark reads papers, books and articles aloud, highlights each word and quizzes you after each section. iPhone, iPad and Mac.</p><a class="pill" href={site.appStore}>Download on the App Store</a></section>
   </article>
 </Base>
 <style>

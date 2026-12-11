@@ -37,7 +37,7 @@ Turn either one off any time in Settings, Privacy. Confidential mode blocks both
 No ads, no tracking across apps, no analytics SDKs in the app, no sale of data.
 
 ## Cookies
-The booklark.app website uses Google Analytics to count visits and actions such as waitlist sign-ups, only after you accept the cookie banner. IP addresses are anonymized and no ad cookies are set. Decline and no analytics cookies are stored; clear site data to change your choice.
+The booklark.app website uses Google Analytics to count visits and actions such as App Store clicks, only after you accept the cookie banner. IP addresses are anonymized and no ad cookies are set. Decline and no analytics cookies are stored; clear site data to change your choice.
 
 ## Deleting your data
 Delete your account in the app under Settings, Account, Delete account, or see [Delete account](/delete-account). Account data is removed from our servers within 30 days.

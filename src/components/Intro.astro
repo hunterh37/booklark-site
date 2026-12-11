@@ -1,7 +1,6 @@
 ---
 import { site } from "../site";
 import ReaderDemo from "./ReaderDemo.astro";
-import Waitlist from "./Waitlist.astro";
 import { quotes } from "../data/proof";
 const live = quotes.filter(q => q.ok);
 ---
@@ -17,7 +16,7 @@ const live = quotes.filter(q => q.ok);
         <p class="caps">Listen to anything</p>
         <h2 class="display">{site.tagline}</h2>
         <p class="lede">Papers, textbooks, ebooks and scanned pages, read aloud in natural voices with each word lit as it plays. Runs on your device, offline, no Wi-Fi needed. Listen faster at up to 3x, then get quizzed on it. Try it on the Declaration of Independence.</p>
-        <Waitlist align="start" />
+        <a class="pill store" href={site.appStore}>Download on the App Store</a>
         <div class="acts">
           <button class="ghost" data-listen>Hear it read</button>
         </div>

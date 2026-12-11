@@ -1,7 +1,7 @@
 ---
+import { site } from "../../site";
 import Base from "../../layouts/Base.astro";
 import ReadDemo from "../../components/ReadDemo.astro";
-import Waitlist from "../../components/Waitlist.astro";
 import { listen } from "../../data/listen";
 export function getStaticPaths() { return listen.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props;
@@ -23,7 +23,7 @@ const others = listen.filter((o) => o.slug !== p.slug).slice(0, 6);
     <h2 class="display">{p.q}</h2>
     <ol>{p.steps.map((s) => <li>{s}</li>)}</ol>
     <ul>{p.why.map((w) => <li>{w}</li>)}</ul>
-    <section id="join" class="cta"><h2 class="display">Join the waitlist</h2><Waitlist /></section>
+    <section id="join" class="cta"><h2 class="display">Get Booklark</h2><a class="pill" href={site.appStore}>Download on the App Store</a></section>
     <nav class="more">{others.map((o) => <a href={`/listen/${o.slug}`}>{o.h1}</a>)}<a href="/compare">Compare</a></nav>
   </article>
 </Base>

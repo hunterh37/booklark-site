@@ -54,7 +54,6 @@ function load(id: string) {
     first_landing: ft.landing_page || "",
     first_seen: ft.at || "",
     visit_count: visits,
-    waitlisted: localStorage.getItem("wl") ? "yes" : "no",
   };
   const s = document.createElement("script");
   s.async = true;
@@ -118,7 +117,6 @@ function wire() {
     }
     const href = el.getAttribute("href") || "";
     if (href.includes("apps.apple.com")) return track("app_store_click", { label, section: where });
-    if (href.includes("#join")) return track("cta_click", { cta: "waitlist", label, section: where });
     if (href.startsWith("mailto:")) return track("email_click", { label, section: where });
     if (/^https?:/.test(href) && !href.includes(location.host)) return track("outbound_click", { link_url: href.slice(0, 200), label, section: where });
     if (href.startsWith("/")) return track("internal_click", { link_url: href, label, section: where });
@@ -130,12 +128,6 @@ function wire() {
     if ((e.target as Element).closest?.("[data-pen]") || !(e.target as Element).closest?.(".mark, [data-demo='mark']")) return;
     if (++marks === 1 || marks === 5) track("demo_interact", { demo: "mark", action: "stroke", value: marks });
   }, true);
-
-  // Waitlist field focus = form start.
-  document.addEventListener("focusin", (e) => {
-    const f = (e.target as Element).closest("form.wl");
-    if (f && !(f as HTMLElement).dataset.started) { (f as HTMLElement).dataset.started = "1"; track("waitlist_start", { section: section(f) }); }
-  });
 
   // Audio: start, 25/50/75 progress, complete.
   const name = (m: HTMLMediaElement) => (m.currentSrc || m.src).split("/").pop()?.split("?")[0] || "audio";

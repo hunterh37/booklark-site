@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../site";
+---
+<Base title="A flashcard deck was shared with you" description="Someone shared a Booklark flashcard deck. Get Booklark free to import the cards and review them with spaced repetition.">
+  <article class="wrap deck">
+    <p class="caps">Booklark decks</p>
+    <h1>A flashcard deck was shared with you</h1>
+    <p class="lede">The cards travel inside this link &mdash; questions, answers and page references from a book or paper. Install Booklark and open the link again: the deck imports straight into your review queue, no account needed.</p>
+    <p class="cta-row"><a class="store" href={site.appStore}>Get Booklark on the App Store</a></p>
+    <p class="note">Already have Booklark? This link opens the app and imports the deck. Booklark reads any PDF or EPUB aloud with natural on-device voices, then quizzes you on it.</p>
+    <p class="home"><a href="/">booklark.app</a></p>
+  </article>
+</Base>
+<style>
+.deck{max-width:720px;padding-top:150px;padding-bottom:120px}
+.deck h1{font-size:clamp(32px,4.5vw,54px);margin:14px 0 20px}
+.lede{color:var(--soft);max-width:36em;margin-bottom:28px}
+.cta-row{margin:0 0 28px}
+.store{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:600}
+.note{color:var(--soft);max-width:36em}
+.home{margin-top:48px;font-size:15px}
+.home a{color:var(--soft)}
+</style>

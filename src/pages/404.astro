@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../site";
+---
+<Base title="Page not found" description="That Booklark link needs the app. Get Booklark free on the App Store.">
+  <article class="wrap nf">
+    <p class="caps">Booklark</p>
+    <h1 id="nf-title">Page not found</h1>
+    <p class="lede" id="nf-lede">This page does not exist. <a href="/">Head home</a> or join the waitlist for Booklark.</p>
+    <p class="cta-row" id="nf-cta" hidden><a class="store" href={site.appStore}>Get Booklark on the App Store</a></p>
+    <p class="note" id="nf-note" hidden>Reading-position links (<code>/r/&hellip;</code>) open in the Booklark app at the exact page and word. Install Booklark, then open the link again.</p>
+  </article>
+</Base>
+<script is:inline>
+  // /r/<doc-id>?p=<page>&w=<word>: with the app installed, iOS opens Booklark directly (AASA).
+  // Without it, GitHub Pages serves this 404 — turn it into the app-install landing.
+  if (location.pathname.startsWith("/r/")) {
+    document.getElementById("nf-title").textContent = "Someone shared where they are reading";
+    document.getElementById("nf-lede").textContent = "This link opens a book at the exact page and word in Booklark.";
+    document.getElementById("nf-cta").hidden = false;
+    document.getElementById("nf-note").hidden = false;
+  }
+</script>
+<style>
+.nf{max-width:720px;padding-top:150px;padding-bottom:120px}
+.nf h1{font-size:clamp(32px,4.5vw,54px);margin:14px 0 20px}
+.lede{color:var(--soft);max-width:36em;margin-bottom:28px}
+.cta-row{margin:0 0 28px}
+.store{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:600}
+.note{color:var(--soft);max-width:36em}
+</style>

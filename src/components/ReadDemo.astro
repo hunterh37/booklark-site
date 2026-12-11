@@ -82,6 +82,7 @@ const themes = [
 .sw.on{box-shadow:inset 0 0 0 2px #e8b85a}
 </style>
 <script>
+import { buzz } from "../scripts/haptics";
 const root = document.querySelector<HTMLElement>("[data-rd]")!;
 const page = root.querySelector<HTMLElement>("[data-page]")!;
 const line = root.querySelector<HTMLElement>("[data-resume]")!;
@@ -116,20 +117,20 @@ function loop() {
   page.scrollTop = 0;
   line.classList.remove("lit"); root.classList.remove("dim"); pill.classList.remove("on");
   at(700, () => { page.style.scrollBehavior = "smooth"; center(); });
-  at(1500, () => { line.classList.add("lit"); root.classList.add("dim"); pill.classList.add("on"); });
+  at(1500, () => { buzz("medium"); line.classList.add("lit"); root.classList.add("dim"); pill.classList.add("on"); });
   at(3600, () => { pill.classList.remove("on"); root.classList.remove("dim"); });
-  at(4400, () => openSheet(true));
-  at(5300, () => setSize(2));
-  at(6300, () => setTheme("sepia"));
-  at(7900, () => setTheme("paper"));
-  at(9400, () => setSize(1));
-  at(10200, () => openSheet(false));
+  at(4400, () => { buzz("light"); openSheet(true); });
+  at(5300, () => { buzz("tick"); setSize(2); });
+  at(6300, () => { buzz("tick"); setTheme("sepia"); });
+  at(7900, () => { buzz("tick"); setTheme("paper"); });
+  at(9400, () => { buzz("tick"); setSize(1); });
+  at(10200, () => { buzz("light"); openSheet(false); });
   at(11400, () => line.classList.remove("lit"));
   at(12800, loop);
 }
 
 // Taps stop the tour and hand over the controls.
-function take() { if (!user) { user = true; clear(); pill.classList.remove("on"); root.classList.remove("dim"); } }
+function take() { buzz("tick", true); if (!user) { user = true; clear(); pill.classList.remove("on"); root.classList.remove("dim"); } }
 aa.onclick = () => { take(); openSheet(!sheet.classList.contains("on")); };
 sws.forEach((s) => (s.onclick = () => { take(); setTheme(s.dataset.set!); }));
 root.querySelectorAll<HTMLButtonElement>("[data-size]").forEach((b) => (b.onclick = () => { take(); setSize(size + Number(b.dataset.size)); }));

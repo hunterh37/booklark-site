@@ -60,6 +60,7 @@ button.pill{border:0;cursor:pointer;font-family:inherit}
 </style>
 <script>
 import { draw, TOTAL, LANDING, ease } from "../scripts/linocut";
+import { buzz } from "../scripts/haptics";
 
 const root = document.querySelector<HTMLElement>("[data-intro]")!;
 const stage = root.querySelector<HTMLElement>("[data-stage]")!;
@@ -129,8 +130,11 @@ function frame(now: number) {
   copy.style.opacity = String(c);
   copy.style.visibility = c > 0 ? "visible" : "hidden";
   copy.style.transform = `translateY(${(1 - c) * 26}px)`;
+  if (!landedBuzz && !still && clock >= LANDING) { landedBuzz = true; buzz("heavy"); }
+  if (!litBuzz && d >= 1) { litBuzz = true; buzz("success"); }
   requestAnimationFrame(frame);
 }
+let landedBuzz = false, litBuzz = false;
 
 function ramp(t: number, a: number, b: number) { const u = clamp((t - a) / (b - a)); return u * u * (3 - 2 * u); }
 

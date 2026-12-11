@@ -103,6 +103,7 @@ const shown = paras.slice(0, 3);
 .slot.sel .art{transform:translateY(-6px);filter:drop-shadow(0 -6px 6px color-mix(in srgb,var(--ink) 55%,transparent))}
 </style>
 <script>
+import { buzz } from "../scripts/haptics";
 type Range = { p: number; from: number; to: number; tag: string };
 type Tag = { id: string; short: string; title: string; ink: string };
 type Mark = { p: number; from: number; to: number; tag: string; seed: number; el?: SVGGElement };
@@ -260,6 +261,7 @@ document.querySelectorAll<HTMLElement>("[data-mark]").forEach((root) => {
       return !hit;
     });
     marks.push(live);
+    buzz("success");
     show(`${ink(live.tag).title} marked`, ink(live.tag).ink);
     live = null; anchor = null;
     park();
@@ -273,6 +275,7 @@ document.querySelectorAll<HTMLElement>("[data-mark]").forEach((root) => {
     stopAuto();
     if (!tool) pick("key");
     if (!begin(e.clientX, e.clientY)) return;
+    buzz("medium", true);
     page.setPointerCapture(e.pointerId);
     const l = toLocal(e); place(l.x, l.y, true);
   });
@@ -284,7 +287,7 @@ document.querySelectorAll<HTMLElement>("[data-mark]").forEach((root) => {
   const up = () => { if (writing) commit(); };
   page.addEventListener("pointerup", up);
   page.addEventListener("pointercancel", up);
-  slots.forEach((s) => (s.onclick = () => { stopAuto(); pick(tool === s.dataset.pen ? null : s.dataset.pen!); }));
+  slots.forEach((s) => (s.onclick = () => { stopAuto(); buzz("light", true); pick(tool === s.dataset.pen ? null : s.dataset.pen!); }));
   new ResizeObserver(() => { marks.forEach(paint); if (!writing && tool) park(); }).observe(sheet);
 
   // Idle demo: picks each pen and sweeps it across a phrase, the same path a finger takes.
@@ -298,6 +301,7 @@ document.querySelectorAll<HTMLElement>("[data-mark]").forEach((root) => {
       for (const r of script) {
         if (!running || !visible) break;
         pick(r.tag);
+        buzz("light");
         await wait(700);
         if (!running) return;
         const first = spans[r.p][r.from].getBoundingClientRect();
@@ -306,8 +310,10 @@ document.querySelectorAll<HTMLElement>("[data-mark]").forEach((root) => {
         await wait(450);
         if (!running) return;
         begin(first.left + 2, first.top + first.height / 2);
+        buzz("medium");
         for (let w = r.from; w <= r.to && running; w++) {
           const b = spans[r.p][w].getBoundingClientRect();
+          if (w > r.from) buzz("tick");
           const steps = 4;
           for (let i = 1; i <= steps && running; i++) {
             const cx = b.left + (b.width * i) / steps, cy = b.top + b.height * 0.55;

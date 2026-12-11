@@ -9,6 +9,10 @@
           {
             "/": "/r/*",
             "comment": "Reading position: /r/<doc-id>?p=<page>&w=<word>"
+          },
+          {
+            "/": "/deck",
+            "comment": "Flashcard deck import: /deck?d=<payload>"
           }
         ]
       }

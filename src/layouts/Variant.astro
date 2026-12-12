@@ -4,7 +4,7 @@ import { site } from "../site";
 interface Props { name: string; theme: string; scheme?: "light" | "dark" }
 const { name, theme, scheme = "light" } = Astro.props;
 const title = `${site.name}: ${site.tagline}`;
-const og = new URL("/og.jpg", Astro.site).href;
+const og = new URL("/og.jpg?v=2", Astro.site).href;
 ---
 <!doctype html>
 <html lang="en">

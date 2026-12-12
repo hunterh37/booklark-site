@@ -8,7 +8,7 @@ interface Props { title?: string; description?: string; jsonld?: object[] }
 const { title, description = site.description, jsonld = [] } = Astro.props;
 const full = title ? `${title} · ${site.name}` : `${site.name}: ${site.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const og = new URL("/og.jpg", Astro.site).href;
+const og = new URL("/og.jpg?v=2", Astro.site).href;
 const graph = [
   { "@type": "Organization", "@id": `${Astro.site}#org`, name: site.company, url: site.companyUrl, sameAs: [site.companyUrl], email: site.email, logo: new URL("/icon-512.png", Astro.site).href },
   { "@type": "WebSite", "@id": `${Astro.site}#site`, name: site.name, url: Astro.site?.href, publisher: { "@id": `${Astro.site}#org` }, inLanguage: "en" },
@@ -50,7 +50,7 @@ if (parts.length) graph.push({ "@type": "BreadcrumbList", itemListElement: [
 <meta property="og:image" content={og} />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Booklark reader on Mac with highlights" />
+<meta property="og:image:alt" content="Booklark — Turn any PDF into an audiobook, with the Booklark lark-book mark" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={full} />
 <meta name="twitter:description" content={description} />

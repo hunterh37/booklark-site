@@ -10,4 +10,6 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "WeekHack", href: "https://www.weekhack.com/launches/booklark", img: "https://www.weekhack.com/api/badge/booklark" },
   { name: "MakerHunt", href: "https://makerhunt.io/project/booklark", img: "https://makerhunt.io/badges/makerhunt-badge-light.svg" },
   { name: "EarlyHunt", href: "https://earlyhunt.com/project/booklark" },
+  { name: "SellWithBoost", href: "https://sellwithboost.com" },
+  { name: "Gets Tools", href: "https://gets.tools" },
 ];

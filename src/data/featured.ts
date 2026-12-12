@@ -15,4 +15,5 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "Fazier", href: "https://fazier.com" },
   { name: "ScrollLaunch", href: "https://www.scrolllaunch.com" },
   { name: "TrueLaunch", href: "https://truelaunch.app/apps/booklark-pdf-and-ebook-reader", img: "https://truelaunch.app/api/badges/booklark-pdf-and-ebook-reader.svg" },
+  { name: "DeepLaunch", href: "https://deeplaunch.io" },
 ];

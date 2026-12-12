@@ -12,4 +12,6 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "EarlyHunt", href: "https://earlyhunt.com/project/booklark" },
   { name: "SellWithBoost", href: "https://sellwithboost.com" },
   { name: "Gets Tools", href: "https://gets.tools" },
+  { name: "Fazier", href: "https://fazier.com" },
+  { name: "ScrollLaunch", href: "https://www.scrolllaunch.com" },
 ];

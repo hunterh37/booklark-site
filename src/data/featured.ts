@@ -20,5 +20,4 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "AI Toolz Dir", href: "https://www.aitoolzdir.com" },
   { name: "DodoDirectory", href: "https://dododirectory.com", img: "https://dododirectory.com/badge-dark.png" },
   { name: "Postmake", href: "https://postmake.io" },
-  { name: "SaaS.fyi", href: "https://saas.fyi", img: "https://saas.fyi/assets/brand/badge.svg" },
 ];

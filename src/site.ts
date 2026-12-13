@@ -7,5 +7,5 @@ export const site = {
   email: "hello@booklark.app",
   company: "Dicyanin Labs",
   companyUrl: "https://dicyaninlabs.com",
-  updated: "2026-12-08",
+  updated: "2026-12-13",
 };

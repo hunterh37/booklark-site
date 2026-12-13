@@ -6,6 +6,7 @@ import ReadDemo from "../components/ReadDemo.astro";
 import MarkDemo from "../components/MarkDemo.astro";
 import Devices from "../components/Devices.astro";
 import { site } from "../site";
+import { guides } from "../data/guides";
 import macShot from "../assets/mac-2-reader.jpg";
 import ipadShot from "../assets/ipad-0-home.jpg";
 import tutor from "../assets/iphone-4-tutor.jpg";
@@ -86,6 +87,7 @@ const jsonld = [
     <p class="caps">FAQ</p>
     <h2 class="display">Questions</h2>
     {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    <nav class="guides">{guides.map((g) => <a href={`/${g.slug}`}>{g.h1}</a>)}</nav>
   </section>
 
   <section id="join" class="wrap cta reveal">
@@ -110,5 +112,6 @@ const jsonld = [
 .faq h2{font-size:clamp(32px,4vw,52px);margin:14px 0 28px}
 .faq details{border-top:1px solid #1c1c1c;padding:18px 0}
 .faq summary{cursor:pointer;font-weight:600}
+.guides{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:40px;font-size:15px}.guides a{color:var(--soft)}
 .faq details p{color:var(--soft);margin-top:10px}
 </style>

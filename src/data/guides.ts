@@ -1017,4 +1017,154 @@ export const guides: Guide[] = [
       ["Is Booklark free?", "It is free to download, with 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
+  {
+    slug: "read-pdf-aloud-on-ipad",
+    title: "Read a PDF aloud on iPad: page view, side by side, and offline voices",
+    h1: "Read a PDF aloud on iPad",
+    description: "Reading a PDF aloud on iPad: start with the free built-in Speak Screen, or use Booklark for page view reading, a second document side by side, markup, and offline narration that resumes at the exact word.",
+    kicker: "Guide · iPad",
+    lede: "An iPad is where a PDF stops feeling cramped: the page is big enough to follow, rotate, and keep beside another document. The question is which reader does the reading aloud. Start with the free built-in, then see whether you need a library, offline voices and a remembered place at the word.",
+    ref: "om2-a-w212",
+    sections: [
+      {
+        h: "Full disclosure, and the free route first",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. Where a built-in tool does the job, I will say so.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "On iPad, try Speak Screen first for a one-off page: Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen. It is free, built in, and fine for a form or a short handout. Booklark earns its place on the longer work an iPad is actually used for: whole textbooks and papers, a second document open beside the first, markup as you listen, and narration that works offline and resumes at the exact word.",
+        ],
+      },
+      {
+        h: "Getting the PDF into the reader",
+        p: [
+          "Booklark imports PDF and EPUB through the file picker, by dropping a file on Home, with Cmd-O, or by opening the file in place. The empty-library guide points to Files, AirDrop, the share sheet, Calibre and catalogs for getting books in. Files shared to Booklark through the share sheet open the book import flow, and links and text clips go to Read later.",
+        ],
+        steps: [
+          "Put the PDF where the file picker can reach it, then import it from the picker, a drop on Home, or Cmd-O.",
+          "Open it and choose page view to keep the original layout, or reader mode to reflow the PDF into clean text blocks.",
+          "Press Play in the listen deck, pick a voice and a speed, and follow the highlighted word or lock the iPad and keep listening.",
+        ],
+      },
+      {
+        h: "Why the big screen changes the read",
+        list: [
+          "Page view keeps the layout: pinch to zoom, position is restored, rotation keeps your page, night pages invert, and keep-awake holds the screen while you work.",
+          "Reader mode reflows the PDF to text blocks with inline figure crops, and streamed pages keep a long paper moving. Reader settings cover 11 typefaces, size, bold, spacing, tracking, margins, width, alignment and 7 themes.",
+          "A line focus ruler dims the page outside one to five lines and is draggable, so a dense page has one lit band to follow.",
+          "Panels for Notes, Contents, Search and a Pages grid sit beside the page, with Cmd-F, Cmd-N, Cmd-M and Cmd-T shortcuts in the reader menu.",
+          "Dynamic Type support and VoiceOver labels carry through the listen deck and its sheets.",
+        ],
+      },
+      {
+        h: "A second document, side by side",
+        p: [
+          "On iPad and Mac, Booklark opens a second document side by side, and the book menu offers open side by side. That suits the way a big screen gets used: the paper on one side, the textbook, notes or article it cites on the other, both in the same library instead of two apps fighting over the screen.",
+          "Narration keeps playing after you close the reader, and the Home Listening card plays or pauses it and reopens at the spoken word. Handoff by page and word carries your place between iPhone, iPad and Mac, so a session started on the phone continues on the iPad at the same word.",
+        ],
+      },
+      {
+        h: "Marking the page while it reads",
+        p: [
+          "The pen tray carries five tag highlighters (Key, Method, Result, Question, Cite), a fineliner underline, a fountain pen and a pencil quote tool, with a drag-to-mark pen mode and per-line quads. Notes attach to a selection, and the notes panel exports as Markdown. From the Lock Screen, the Now Playing bookmark command highlights the sentence being spoken as a key claim, so a passage heard while the iPad is face-down is still marked where you heard it.",
+          "Scanned and image-only PDFs go through on-device text recognition before they are read, and the built-in scanner turns paper pages into searchable PDFs. For papers, narration skips references, footnotes and equations and leaves out citation numbers like [19] by default.",
+        ],
+      },
+      {
+        h: "Offline on iPad, and what it costs",
+        p: [
+          "Eight Kokoro neural voices are bundled in the app and run on the device, so narration works offline from the first play. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a scrubber, a sleep timer, Now Playing controls with background audio, and AirPlay. The Follow voice toggle stops auto-scroll while narrating, so you can scroll the page yourself while the voice continues. Word-exact resume picks narration up at the word where it stopped, even across launches.",
+          "Booklark is free to download, with 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans. Your library syncs through your own iCloud Drive container, with nearby peer sync over MultipeerConnectivity as the local alternative.",
+        ],
+      },
+      {
+        h: "Where Booklark is the wrong fit on iPad",
+        p: [
+          "Booklark runs on iPhone, iPad, Mac and Apple Watch. If you also read on Windows or Android, or want a browser extension, this is the wrong shelf. The voice roster is the bundled Kokoro voices plus downloadable models, not a large cast of synthetic voices. And if all you need is an occasional page read today, the free Speak Screen already on your iPad does that without importing anything.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is the free way to read a PDF aloud on iPad?", "Speak Screen, under Settings > Accessibility > Read & Speak, reads what is on screen. Booklark is also free to download for whole PDFs, with a library, offline voices and exact-word resume."],
+      ["Can Booklark open two PDFs side by side on iPad?", "Yes. Booklark supports a second document side by side on iPad and Mac, and the book menu offers open side by side."],
+      ["Can I mark up a PDF while it reads aloud?", "Yes. The pen tray offers five tagged highlighters, underline and pen tools, drag-to-mark pen mode, and notes on a selection."],
+      ["Does Booklark work offline on iPad?", "Yes. Eight Kokoro voices are bundled and run on the device, so narration works offline from the first play."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "audiobook-app-for-your-own-books",
+    title: "An audiobook-style reader for books you already own",
+    h1: "Listen to books you already own",
+    description: "A reader for your own books: import PDF, EPUB and other files you already have, hear them read aloud offline on iPhone, iPad or Mac, and follow the words. How that differs from a subscription audiobook catalogue.",
+    kicker: "Guide",
+    lede: "A subscription audiobook library sells you listening inside its catalogue. A different problem has no catalogue at all: the book you need is already a file on your device, and nobody recorded it. That is the gap a read-aloud reader for your own files fills.",
+    ref: "om2-a-w212",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. If you want a performed recording of a title you do not own as a file, a subscription audiobook library is a reasonable place to look. This page covers the opposite case.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Bring a PDF, EPUB or other file you already have, and Booklark voices it on the device, offline, with the text in front of you. It is free to download. The one optional plan, Booklark Plus, is $9.99 a month.",
+        ],
+      },
+      {
+        h: "Your files become the audiobook",
+        p: [
+          "Booklark opens PDF, EPUB, DOCX, ODT, FB2 and XHTML, DRM-free MOBI, AZW and AZW3 files, CBZ comics, Markdown and HTML. It also reads web articles by URL, pasted text, and paper pages scanned with the camera, and scanned or image-only PDFs go through on-device text recognition. EPUBs are typeset to PDF books at import, and EPUB and MOBI books open in reader mode, which reflows a PDF into clean text blocks.",
+          "There is an honest limit: DRM files are rejected with a message. If your copy is locked by digital rights management, Booklark will not strip that lock, so check the file type before you rely on it.",
+        ],
+      },
+      {
+        h: "Your own library versus a subscription catalogue",
+        table: {
+          head: ["", "A subscription audiobook library", "Booklark with your own files"],
+          rows: [
+            ["Where the book comes from", "The service's catalogue, as a recorded production", "A file you already have: PDF, EPUB, article, scan or pasted text"],
+            ["What you hear", "A recorded narration produced for that title", "On-device neural voices reading your text"],
+            ["Text to follow", "Depends on the service and title", "The page itself, with each word highlighted as it is spoken"],
+            ["Material with no recording", "Only if the catalogue carries it", "Papers, textbooks, scans and articles read as readily as books"],
+            ["Your marks", "Depends on the service", "Highlighters, notes and bookmarks live in your library, and sync through your own iCloud Drive"],
+          ],
+        },
+        note: "The middle column describes subscription audiobook libraries in general, not any one service. Booklark details are from the app itself.",
+      },
+      {
+        h: "Listening offline, at your pace",
+        list: [
+          "Eight Kokoro neural voices ship inside the app and run on the device, so playback works offline from the first play. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Read it tonight renders a whole book to cached speech in the current voice and speed, so a book prepared in advance plays from the cache. Cached speech size is shown per item, and you can delete it per item or all at once.",
+          "Speed runs from 1x to 3x, with sentence skip, 30-second skip, Lock Screen chapter skip, a scrubber with a time estimate, and a sleep timer at 15, 30 or 60 minutes or the end of the chapter.",
+          "Word-exact resume picks up at the word where you stopped, even across launches, and handoff carries the same word between iPhone, iPad and Mac.",
+          "Up Next queues several books or articles to play back to back, and a finished document can continue with the next unread item on the same shelf.",
+        ],
+      },
+      {
+        h: "Listening that leaves something behind",
+        p: [
+          "Because the text is your own, listening can keep working after the chapter ends. Selections take notes and five kinds of tagged highlighter, missed quiz questions become review cards that export to Anki, and a pronunciation dictionary fixes names and terms for one book or all of them. Reader mode offers 11 typefaces, including Atkinson Hyperlegible and OpenDyslexic, adjustable size and spacing, 7 themes, and a line focus ruler.",
+          "If you do not yet own the file, Booklark can add one: OPDS catalogs include Gutenberg, Standard Ebooks and Calibre content servers, and Explore searches sources including Gutenberg, Standard Ebooks, Open Library and the Internet Archive, with add-to-library from the results.",
+        ],
+      },
+      {
+        h: "Where this is the wrong fit",
+        p: [
+          "A synthetic on-device voice is not a performed recording, and Booklark's roster is eight bundled Kokoro voices plus downloadable models. If a cast performance of a bestseller is what you want, and you do not hold the text as a file, a subscription audiobook library fits better. Booklark also runs only on iPhone, iPad, Mac and Apple Watch, and it rejects DRM-locked files rather than unlocking them.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans, and no catalogue subscription is involved either way.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is an audiobook app for your own books?", "A reader that voices files you already own, such as PDF, EPUB and articles, instead of streaming recordings from a catalogue. The narration is generated on your device, and the original text stays in front of you."],
+      ["Can Booklark turn a PDF into an audiobook?", "It reads the PDF aloud with an on-device voice and word highlighting, and can render a whole book to cached speech in advance. It does not hand you a separate audio file to keep."],
+      ["Does it work offline?", "Yes. Eight Kokoro voices are bundled in the app and run on the device, so narration works offline from the first play."],
+      ["Will it open a DRM-locked ebook?", "No. DRM-free MOBI, AZW and AZW3 files open, and DRM files are rejected with a message."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
 ];

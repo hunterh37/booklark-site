@@ -402,4 +402,441 @@ export const guides: Guide[] = [
       ["Does it work offline?", "Yes. OCR and the eight bundled Kokoro voices run on the device, so scanned pages read aloud without a connection."],
     ],
   },
+  {
+    slug: "text-to-speech-for-adhd",
+    title: "Text to speech for ADHD: how to actually finish the reading",
+    h1: "Text to speech for ADHD",
+    description: "How readers with ADHD use text to speech on iPhone, iPad and Mac to stay with a page: follow-along highlighting, speed, a focus ruler, quizzes and exact resume. Free options first.",
+    kicker: "Accessibility",
+    lede: "With ADHD, the problem is rarely understanding the page. It is staying on it. You read the same paragraph three times, drift off, and lose your place. Text to speech gives your attention something to hold onto. Here is how to set it up so it helps, starting with what is free.",
+    sections: [
+      {
+        h: "Why listening can help you stay on the page",
+        p: [
+          "Silent reading asks you to supply all the momentum yourself. A voice sets the pace for you. The next word arrives whether or not your mind was about to wander. Many people with ADHD find that listening while following the highlighted word on screen keeps them in the text much longer than reading alone.",
+          "It is not a treatment and it does not work the same for everyone. Some people focus better with the audio alone, on a walk or while doing something with their hands. Others need to see the words too. The setup below covers both, and most of it is free to try.",
+        ],
+      },
+      {
+        h: "What to look for",
+        list: [
+          "Follow-along highlighting, so your eyes have one moving target instead of a whole page.",
+          "Speed control. A slightly fast voice often holds attention better than a slow one, because there is less room to drift.",
+          "A way to cut clutter on the page, such as a ruler that dims everything except the current lines.",
+          "Exact resume. If you stop mid-sentence and come back two days later, it should start at that word, not at the top of the chapter.",
+          "Something that checks you are still with it, like a short quiz every few pages.",
+          "Background playback with the screen locked, so you can move around while you listen.",
+        ],
+      },
+      {
+        h: "Start free: Speak Screen",
+        p: [
+          "Every iPhone and iPad has Speak Screen. Turn it on under Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen. It reads what is on screen, and you can customize how spoken text is highlighted. It is a good way to find out whether listening helps you at all before installing anything.",
+          "Its limits show up on long reading. It reads only what is on screen, it reads page numbers and headers along with the text, and if you get pulled away, finding your place again is up to you. That last part matters with ADHD, because a lost place is often where a reading session ends.",
+        ],
+      },
+      {
+        h: "How Booklark is set up for focus",
+        p: [
+          "Booklark is a PDF and ebook reader for iPhone, iPad and Mac that reads aloud. These are the parts that help most when attention wanders:",
+        ],
+        list: [
+          "Word-follow highlight: each word lights up as it is spoken, in page view or in reader mode, so there is always one place to look.",
+          "Speed from 1x to 3x, sentence skip, 30-second skip and a scrubber with a time estimate, so you can see how long is left.",
+          "Line focus ruler: dims the page outside 1 to 5 lines. Drag it where you want it.",
+          "Reader mode reflows a PDF into clean text, with 11 typefaces, adjustable size and spacing, and 7 color themes.",
+          "Word-exact resume across launches, a resume banner on open, and a yellow marker on the last spoken word.",
+          "Quiz every few pages, 1 to 5 questions, checked against the text. Missed questions come back later as review cards.",
+          "Soundscapes under the voice: 10 music styles and 10 field-recorded surroundings, each with its own level, for people who focus better with background sound.",
+          "Pace timer with a countdown and words per minute, for a timed reading sprint.",
+          "Daily goal from 15 to 180 minutes, a streak, and a lark stamp when you reach the goal.",
+        ],
+      },
+      {
+        h: "A routine for a reading you keep putting off",
+        steps: [
+          "Import the PDF, ebook or article. Open it in reader mode so the page is just text.",
+          "Turn on the line focus ruler at two or three lines.",
+          "Set the pace timer for 15 minutes. Short sprints are easier to start than open-ended reading.",
+          "Press Play at a speed a little faster than feels comfortable, around 1.2x to 1.4x, and follow the highlight.",
+          "Add a soundscape at a low level if silence makes your mind wander.",
+          "Let the quiz interrupt every few pages. If you miss a question, you know exactly where you drifted.",
+          "Stop whenever you need to. Next time, narration picks up at the word where it stopped.",
+        ],
+      },
+      {
+        h: "Listening away from the screen",
+        p: [
+          "Some days, sitting still with a page is the hard part. Booklark keeps reading with the phone locked, with Lock Screen and Now Playing controls, 30-second skip and AirPlay, so you can listen while walking, cleaning or commuting. The sleep timer stops at 15, 30 or 60 minutes or the end of the chapter.",
+          "If a sentence lands while your hands are busy, the Lock Screen bookmark command highlights the sentence being spoken as a key line, so you can find it later. Eight Kokoro neural voices ship inside the app and run on the device, so this works offline too.",
+        ],
+      },
+      {
+        h: "Making it stick",
+        p: [
+          "Getting through the reading is half of it. The quiz questions you miss turn into spaced-repetition cards, and a daily review session brings them back at the right time. You can export the cards to Anki. Highlights come in five tagged colors with notes, and Define and Explain work on any selected word or passage.",
+          "If you are a student, this pairs well with our guide to listening to textbooks, which covers course packs and scanned chapters.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. The reader, focus ruler, typefaces and themes work without a subscription. If you listen most days, Booklark Plus is $9.99 a month and raises read-aloud to 1,200 minutes a week. It is the only plan.",
+        ],
+      },
+    ],
+    faq: [
+      ["Does text to speech help with ADHD?", "Many people with ADHD find it easier to stay with a text when a voice sets the pace and the current word is highlighted. It is a support, not a treatment, and it helps some people more than others. Speak Screen on iPhone is a free way to try it."],
+      ["What is the best way to use text to speech with ADHD?", "Follow the highlighted word while listening, at a slightly fast speed, in short timed sessions. A focus ruler that dims the rest of the page and a quiz every few pages help catch drifting early."],
+      ["Can Booklark play background sound while it reads?", "Yes. Soundscapes add one of 10 music styles and one of 10 field-recorded surroundings under the voice, each with its own volume."],
+      ["What happens if I stop in the middle of a page?", "Booklark resumes at the exact word where narration stopped, even after you close the app, and shows a banner with where you left off."],
+      ["Is Booklark free?", "It is free to download, and the free plan includes 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "voice-dream-reader-alternative",
+    title: "Voice Dream Reader alternatives for iPhone, iPad and Mac (2026)",
+    h1: "Voice Dream Reader alternatives",
+    description: "Looking for a Voice Dream Reader alternative? A fair comparison of Booklark, NaturalReader, Speechify and Apple's free Speak Screen: offline voices, formats, OCR and free options.",
+    kicker: "Compare",
+    lede: "Voice Dream Reader has been a favorite iOS reading app for years, especially with blind, low-vision and dyslexic readers. If it no longer fits how you read or what you want to pay, here are the alternatives worth a look, with competitor facts taken from each maker's own pages.",
+    sections: [
+      {
+        h: "What Voice Dream Reader offers",
+        p: [
+          "According to its App Store listing (checked December 2026), Voice Dream Reader reads PDF, plain text, Word, PowerPoint, RTF, Google Docs, web articles, Bookshare books and DRM-free EPUB, plus DAISY books and MP3 audiobooks. All voices work offline and keep playing with the screen locked. The spoken word is highlighted. It can recognize text in scanned PDFs, and its built-in scanner runs on the device for Latin-alphabet languages.",
+          "It connects to Dropbox, Google Drive, iCloud Drive, Pocket and Instapaper, and it is optimized for VoiceOver, Braille and switch control. The listing says a subscription is required to use the app, with a free trial for new users, and it shows several subscription options plus premium voices sold separately. Check the listing for current prices.",
+          "If you depend on Braille output, DAISY books or Bookshare, Voice Dream may still be the right tool. The alternatives below make sense when you want a different price model, newer neural voices, or extra study tools.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Voice Dream Reader", "NaturalReader", "Speak Screen (iOS)"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Apple Watch, Vision Pro", "iOS, Android, web, Chrome extension", "Built into iPhone and iPad"],
+            ["Offline voices", "Yes, 8 Kokoro neural voices bundled", "Yes, all voices", "Offline mode in mobile app", "Yes, system voices"],
+            ["Word highlight", "Yes", "Yes", "Focus mode with highlighted text", "Customizable highlight"],
+            ["Formats", "PDF, EPUB, DOCX, ODT, FB2, DRM-free MOBI/AZW, CBZ, Markdown, HTML, web articles", "PDF, Word, PowerPoint, RTF, Google Docs, DRM-free EPUB, DAISY, web articles", "PDF, Word, ePub, web pages", "Whatever is on screen"],
+            ["Scanned pages (OCR)", "Yes, on device", "Yes, scanned PDFs and camera scanner", "OCR camera scanner", "No"],
+            ["Free option", "Free download, 60 min read-aloud a week", "Subscription required, free trial", "Free forever plan", "Free"],
+          ],
+        },
+        note: "Competitor details as stated on each maker's website or App Store page, December 2026. Check their pages for current plans and prices.",
+      },
+      {
+        h: "Booklark",
+        p: [
+          "Booklark is a PDF and ebook reader that reads aloud, on iPhone, iPad and Mac. Eight Kokoro neural voices ship inside the app and run on the device, so the first play works in airplane mode. English is bundled. Spanish, French, Japanese and Mandarin voices download on first use. Larger on-device voice models can be downloaded in Voice settings.",
+          "Each word lights up as it is spoken. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a sleep timer, Lock Screen controls, AirPlay and word-exact resume across launches. A pronunciation dictionary fixes names and terms, for one book or all of them. Reader mode reflows PDFs into restyleable text with 11 typefaces, including Atkinson Hyperlegible and OpenDyslexic, and a line focus ruler that VoiceOver can adjust. The listening controls support Dynamic Type and VoiceOver labels.",
+          "It opens PDF, EPUB, DOCX, ODT, FB2, DRM-free MOBI and AZW, CBZ, Markdown and HTML, and reads web articles by URL. Scanned PDFs go through on-device text recognition, and the camera scanner makes searchable PDFs from paper. For study it skips references, footnotes and equations, can quiz you every few pages, and turns missed questions into review cards you can export to Anki.",
+          "Pricing: free to download, with 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month for 1,200 minutes a week. Booklark does not open DAISY books or connect to Bookshare, so readers who rely on those should keep that in mind.",
+        ],
+      },
+      {
+        h: "NaturalReader",
+        p: [
+          "NaturalReader runs in any browser, as iOS and Android apps, and as a Chrome extension that reads web pages from the toolbar. Its site lists a free forever plan and says the mobile app has an offline mode, an OCR camera scanner, support for PDFs, Word, ePub and web pages, and MP3 export. Its Immersive Reader adds a focus mode with highlighted text. Education licenses add features such as a dyslexia font. It suits people who switch between a computer and a phone.",
+        ],
+      },
+      {
+        h: "Speechify",
+        p: [
+          "Speechify is the best-known name in the category, with apps on iPhone, iPad, Android, Mac, Windows, the web and browser extensions. Its pricing page lists a free plan with standard voices and a Premium plan with many more AI voices and languages. If you need one service across Windows, Android and Apple devices, it is a strong option. Our Speechify alternatives page compares it in more detail.",
+        ],
+      },
+      {
+        h: "Apple Speak Screen",
+        p: [
+          "Free and built in. Turn it on under Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen. It reads what is visible, with a customizable highlight. It does not manage a library, skip footnotes or remember your place in a book, but for occasional pages it costs nothing.",
+        ],
+      },
+      {
+        h: "Moving your library",
+        steps: [
+          "Collect the files you want to keep. DRM-free EPUBs and PDFs move between apps. Books locked to a store do not.",
+          "Install Booklark and import from Files, AirDrop or the share sheet. On Mac, drop files on Home.",
+          "If you use Calibre, point Booklark at your Calibre content server and pull books straight over.",
+          "Add names your old voice handled well to the pronunciation dictionary.",
+          "If you highlighted books in Kindle, Booklark can import My Clippings.txt and match highlights by title.",
+        ],
+      },
+      {
+        h: "How to choose",
+        list: [
+          "You rely on DAISY books, Bookshare or Braille-focused workflows: stay with Voice Dream Reader.",
+          "You read on a browser and Android as well as iPhone: NaturalReader or Speechify.",
+          "You read PDFs, textbooks and ebooks on Apple devices and want offline neural voices, OCR, quizzes and a free tier: try Booklark.",
+          "You only need a page read now and then: Speak Screen.",
+        ],
+        p: ["The fastest test is to load the same document into two apps and listen to the same page in each."],
+      },
+    ],
+    faq: [
+      ["What is a good alternative to Voice Dream Reader?", "It depends on what you need. Booklark offers offline neural voices, OCR and study tools on iPhone, iPad and Mac with a free tier. NaturalReader covers browser, iOS and Android. Speak Screen is free and built in."],
+      ["Is there a free Voice Dream Reader alternative?", "Apple's Speak Screen is free. Booklark is free to download, with 60 minutes of read-aloud a week. NaturalReader lists a free forever plan on its website."],
+      ["Does Booklark work offline like Voice Dream?", "Yes. Eight Kokoro voices are bundled and run on the device, so playback works without a connection from the first play."],
+      ["Can Booklark read scanned PDFs?", "Yes. Image-only pages go through on-device text recognition, and the camera scanner turns paper into searchable PDFs."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "listen-to-textbooks",
+    title: "How to listen to your textbooks on iPhone, iPad and Mac",
+    h1: "How to listen to your textbooks",
+    description: "Turn textbook PDFs, course packs and scanned chapters into audio on iPhone, iPad and Mac, with word highlighting, footnotes skipped, quizzes and review cards.",
+    kicker: "Study",
+    lede: "Assigned reading piles up fast, and most textbooks have no audio edition. If you have the chapter as a PDF, an ebook or even on paper, your phone can read it to you. Here is how to listen to textbooks so the material actually sticks, not just passes by.",
+    sections: [
+      {
+        h: "What you need first",
+        p: [
+          "To be read aloud, a textbook has to reach your device as text or as page images. Common sources are a PDF from your course site or library, a DRM-free EPUB, a scanned course pack, or the printed book itself. Digital textbooks rented through some platforms stay locked inside their own app, and a separate reader cannot open them. Use that platform's own read-aloud feature if it has one.",
+          "Scanned course packs are the trickiest case. They look like text but are often just photos of pages. A reader needs OCR, text recognition, before it can speak them. Our guide to reading scanned PDFs aloud covers that in detail.",
+        ],
+      },
+      {
+        h: "The free option for a few pages",
+        p: [
+          "On iPhone and iPad, Speak Screen reads whatever is on screen. Turn it on under Settings > Accessibility > Read & Speak and swipe down with two fingers from the top of the screen. It is fine for a page or two. On a real textbook it reads running headers, page numbers, figure labels and footnote markers aloud, it needs the screen on, and it will not tell you where you stopped.",
+        ],
+      },
+      {
+        h: "Listen to a textbook with Booklark",
+        steps: [
+          "Download Booklark from the App Store. It is free to download.",
+          "Import the chapter from Files, Mail, AirDrop or the share sheet. On Mac, drop it on Home or press Cmd-O. For paper, scan the pages with the camera.",
+          "Booklark prepares the book, running on-device text recognition on any image-only pages.",
+          "Open it and press Play. Pick a voice and a speed from 1x to 3x.",
+          "Follow the highlighted word, or lock the phone and listen on the way to class.",
+        ],
+      },
+      {
+        h: "Why it sounds like a lecture, not a list of page numbers",
+        list: [
+          "References, footnotes and equations are skipped, and citation numbers like [19] are left out by default.",
+          "OCR repair cleans broken text before it is spoken, so scanned pages do not stumble over stray characters.",
+          "Reader mode reflows the page into clean text blocks, with inline figure crops and equations shown, and lets you set typeface, size and spacing.",
+          "A pronunciation dictionary fixes technical terms and names the voice gets wrong, for one book or all books.",
+          "Eight Kokoro neural voices run on the device, so a chapter plays in a lecture hall with no signal.",
+          "Word-exact resume: stop mid-paragraph, come back tomorrow, and it starts at that word.",
+        ],
+      },
+      {
+        h: "Turn listening into studying",
+        p: [
+          "Listening covers ground. Testing yourself is what makes it stay. Booklark can quiz you every few pages, with 1 to 5 questions checked against the textbook's own text. You can also run Quiz this chapter from the contents panel or Quiz this book from the reader menu.",
+          "Every missed question becomes a spaced-repetition card. A daily review brings cards back just before you would forget them, and each card links back to the highlighted source on the page. You can export all cards to Anki. Explain back lets you dictate an explanation in your own words and have it graded against a rubric.",
+        ],
+        list: [
+          "Pen tray with five tagged highlighters: Key, Method, Result, Question and Cite.",
+          "Lock Screen bookmark command: highlights the sentence being spoken as a key claim, without unlocking your phone.",
+          "Make card from any selection or highlight.",
+          "Notes on selections, exported as Markdown, or as one Obsidian note per book.",
+          "Define and Explain on any word or passage, and follow-up questions that cite the page.",
+          "Share an annotated PDF with your marks written as standard PDF annotations.",
+        ],
+      },
+      {
+        h: "A weekly reading routine",
+        steps: [
+          "Sunday: import the week's chapters and queue them with Up Next.",
+          "Commute or gym: listen at 1.2x to 1.5x with the phone locked. Use the Lock Screen bookmark when something sounds important.",
+          "Desk time: reopen in reader mode, review your marks and answer the chapter quiz.",
+          "Every day: a short review session brings back the questions you missed.",
+          "Before the exam: Quiz this book across the whole range.",
+        ],
+      },
+      {
+        h: "On iPhone, iPad and Mac",
+        p: [
+          "Your library syncs through your own iCloud Drive, so a chapter you start on the bus continues on your Mac. Handoff picks up at the same page and word. On iPad and Mac you can open a second document side by side, such as the textbook next to the lecture slides, and keyboard shortcuts work on Mac.",
+          "If the reading is research papers rather than a textbook, the section skim sheet jumps straight to Abstract, Methods, Results, Conclusion or Figures, and Explore searches arXiv, OpenAlex and Europe PMC.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download. The free plan includes 60 minutes of read-aloud a week, enough for a chapter or two. For a full course load, Booklark Plus is $9.99 a month and raises read-aloud to 1,200 minutes a week. It is the only plan.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can I listen to my textbooks on my phone?", "Yes, if you have the textbook as a PDF, a DRM-free ebook, or on paper you can scan. Booklark reads it aloud with word highlighting on iPhone, iPad and Mac."],
+      ["Will it read the footnotes and page numbers?", "Booklark skips references, footnotes and equations, and leaves out citation numbers like [19] by default, so the chapter reads like prose."],
+      ["Can it read a scanned course pack?", "Yes. Image-only pages go through on-device text recognition when you import the file, then read aloud like any other page."],
+      ["Can I listen to a rented e-textbook?", "Usually not in another app. Textbooks locked to a rental platform only open in that platform's app. Booklark needs PDF, DRM-free EPUB or similar files, or a scan of the pages."],
+      ["Does Booklark help me remember what I listened to?", "Yes. It can quiz you every few pages, turn missed questions into spaced-repetition cards, and export them to Anki."],
+      ["Is Booklark free for students?", "Booklark is free to download for everyone, with 60 minutes of read-aloud a week. Booklark Plus is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "read-articles-aloud-iphone",
+    title: "How to have articles read aloud on iPhone (Safari, Substack, Medium)",
+    h1: "How to have articles read aloud on iPhone",
+    description: "Listen to web articles, newsletters and long reads on iPhone: Safari's built-in Listen to Page, and Booklark for a saved, offline, highlighted queue of articles.",
+    kicker: "Guide",
+    lede: "Long reads pile up in open tabs and inboxes. Listening turns a commute or a walk into the time you finally get through them. Here is the free built-in way to have an article read aloud on iPhone, and how to build a proper listening queue when one article at a time is not enough.",
+    sections: [
+      {
+        h: "The free way: Listen to Page in Safari",
+        p: [
+          "Safari on iPhone can read a web page out loud. Open the article, tap the page menu button next to the address bar, and choose Listen to Page. Safari reads the article and shows playback controls. It arrived in iOS 17, and nothing needs to be installed.",
+          "Speak Screen also works in any app, including newsletter emails. Turn it on under Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen.",
+        ],
+        steps: [
+          "Open the article in Safari.",
+          "Tap the page menu button beside the address field.",
+          "Tap Listen to Page.",
+          "Use the same menu to pause or stop.",
+        ],
+      },
+      {
+        h: "Where it runs out",
+        p: [
+          "Listen to Page plays one page from one tab. There is no queue, so when the article ends you have to go back and pick the next one. It needs a connection to load the page, which rules out the subway. And the article is gone from your mind and your screen once the tab closes. There is no place to keep a highlight or a note.",
+          "That is fine for a single news story. For a reading list of essays, newsletters and long features, you want the articles saved, queued, playable offline and easy to mark up.",
+        ],
+      },
+      {
+        h: "Read articles aloud with Booklark",
+        p: [
+          "Booklark is a PDF and ebook reader for iPhone, iPad and Mac that also reads web articles aloud. It saves each article into your library as a clean, typeset document, so it reads like a book page rather than a web page full of menus.",
+        ],
+        steps: [
+          "Download Booklark from the App Store. It is free to download.",
+          "In Safari, Mail or any app, tap Share and choose Booklark. The link goes to Read later.",
+          "Or paste a URL. Booklark fetches X posts, Substack, Medium and ordinary web pages, and falls back to a reader service or the Wayback Machine when a page will not load.",
+          "Open the article and press Play. Each word lights up as it is spoken.",
+          "Lock the phone. Narration keeps going with Lock Screen controls, 30-second skip and AirPlay.",
+        ],
+      },
+      {
+        h: "Build a listening queue",
+        list: [
+          "Up Next: tap Play next in any item's menu, drag to reorder in the listen deck, then Play all to narrate across articles back to back.",
+          "End-of-document continue: when an article finishes, Booklark moves on to the next unread item on the same shelf, with a five-second countdown you can cancel.",
+          "Siri: say Read next article, Play my queue, or Read followed by a title.",
+          "Control Center: Add Clipboard Link saves a copied URL without opening the app.",
+          "Paste text: drop in text, Markdown or HTML from anywhere and it becomes a document you can listen to.",
+        ],
+      },
+      {
+        h: "Why it is nicer than reading in a tab",
+        list: [
+          "Offline playback: eight Kokoro neural voices ship inside the app and run on the device, so saved articles play underground or on a plane.",
+          "Speed from 1x to 3x, sentence skip and a scrubber with a time estimate, so you know how long an essay will take.",
+          "Highlights in five tagged colors, notes, and the Lock Screen bookmark command, which marks the sentence being spoken while your phone stays in your pocket.",
+          "Reader mode with 11 typefaces, adjustable spacing and 7 themes, plus a line focus ruler.",
+          "Highlights and notes export as Markdown or Obsidian notes, and they are indexed in Spotlight.",
+          "Word-exact resume: an article you stopped halfway picks up at the same word, even on your iPad or Mac.",
+          "Soundscapes under the voice, if you like a little background music or rain while you listen.",
+        ],
+      },
+      {
+        h: "Newsletters and paywalled sites",
+        p: [
+          "For a Substack or other newsletter, paste the post URL or share it from Mail. If a site's page will not come through, open the article where you can read it, select the text, and paste it into Booklark. It is typeset and read aloud the same way.",
+          "Long PDFs and reports work too. See our guide to reading a PDF aloud on iPhone for the details.",
+        ],
+      },
+      {
+        h: "Private when you want it",
+        p: [
+          "The voices run on your device, so the article text does not have to go to a speech server to be read. Confidential mode keeps text and audio local and blocks cloud sources entirely. Your library syncs through your own iCloud Drive.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Safari's Listen to Page is free. Booklark is free to download, and its free plan includes 60 minutes of read-aloud a week, which covers several long reads. Booklark Plus, the one optional plan, is $9.99 a month and raises read-aloud to 1,200 minutes a week.",
+        ],
+      },
+    ],
+    faq: [
+      ["How do I get my iPhone to read an article out loud?", "In Safari, open the article, tap the page menu button next to the address bar, and choose Listen to Page. For a saved queue of articles that plays offline, use a reader app such as Booklark."],
+      ["Can I listen to Substack and Medium posts?", "Yes. Booklark fetches Substack, Medium and X posts by URL, as well as ordinary web pages, and reads them aloud with word highlighting."],
+      ["Can I queue several articles?", "Yes. Use Play next and Play all in Booklark's Up Next, or let it move on to the next unread item on the shelf when an article ends."],
+      ["Do saved articles play offline?", "Yes. Once an article is saved, Booklark's bundled Kokoro voices run on the device, so it plays without a connection."],
+      ["Is Booklark free?", "It is free to download, with 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "naturalreader-alternative",
+    title: "NaturalReader alternatives for iPhone, iPad and Mac (2026)",
+    h1: "NaturalReader alternatives",
+    description: "A fair look at NaturalReader alternatives for Apple devices: Booklark, Voice Dream Reader, Speechify and Apple's free Speak Screen, compared on offline voices, formats, OCR and free plans.",
+    kicker: "Compare",
+    lede: "NaturalReader is a well-established text-to-speech tool, widely listed by university disability services, and it works across browsers and phones. If most of your reading happens on an iPhone, iPad or Mac and you want something built around books and PDFs, here are the alternatives, with competitor facts taken from each maker's own pages.",
+    sections: [
+      {
+        h: "What NaturalReader offers",
+        p: [
+          "According to NaturalReader's website (checked December 2026), it comes as a web app that runs in any browser, iOS and Android apps, and a Chrome extension that reads web pages from the toolbar. It turns text, PDFs, images, web pages and physical books into audio. The mobile app reads PDFs, Word documents, ePub and web pages, has an offline mode and an OCR camera scanner, and can export MP3. Its Immersive Reader has a focus mode with highlighted text and synchronized audio.",
+          "The site lists a free forever plan along with Personal, Commercial and EDU plans. EDU licenses cover groups or whole schools and add features such as a dyslexia font and a shared library for course documents. Check NaturalReader's site for current prices.",
+          "Its strength is reach. If you need the same tool on a Windows laptop, a Chromebook and a phone, or your school already provides a license, NaturalReader is a sensible choice.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "NaturalReader", "Voice Dream Reader", "Speak Screen (iOS)"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "Web, iOS, Android, Chrome extension", "iPhone, iPad, Apple Watch, Vision Pro", "Built into iPhone and iPad"],
+            ["Offline voices", "Yes, 8 Kokoro neural voices bundled", "Offline mode in mobile app", "Yes, all voices", "Yes, system voices"],
+            ["Word highlight", "Yes", "Focus mode with highlighted text", "Yes", "Customizable highlight"],
+            ["Formats", "PDF, EPUB, DOCX, ODT, FB2, DRM-free MOBI/AZW, CBZ, Markdown, HTML, web articles", "PDF, Word, ePub, web pages, images", "PDF, Word, PowerPoint, RTF, Google Docs, DRM-free EPUB, DAISY", "Whatever is on screen"],
+            ["Scanned pages (OCR)", "Yes, on device", "OCR camera scanner", "Yes, scanned PDFs and camera scanner", "No"],
+            ["Free option", "Free download, 60 min read-aloud a week", "Free forever plan", "Subscription required, free trial", "Free"],
+          ],
+        },
+        note: "Competitor details as stated on each maker's website or App Store page, December 2026. Check their pages for current plans and prices.",
+      },
+      {
+        h: "Booklark",
+        p: [
+          "Booklark is a PDF and ebook reader that reads aloud, made for iPhone, iPad and Mac. Eight Kokoro neural voices ship inside the app and run on the device, so the first play works offline with no setup. English is bundled. Spanish, French, Japanese and Mandarin voices download on first use, and larger on-device voice models are available in Voice settings.",
+          "Each word lights up as it is spoken, in page view or in reader mode. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a sleep timer, Lock Screen controls, AirPlay and word-exact resume across launches. Reader mode offers 11 typefaces, including OpenDyslexic and Atkinson Hyperlegible, spacing and margin controls, 7 themes and a line focus ruler, all on the free plan.",
+          "It is built for long documents. It skips references, footnotes and equations, runs on-device OCR on scanned PDFs, and scans paper into searchable PDFs with the camera. It can quiz you every few pages and turn missed questions into spaced-repetition cards that export to Anki. Articles come in by URL or the share sheet, and Up Next queues documents to play back to back.",
+          "Pricing: free to download, with 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month for 1,200 minutes a week. Booklark runs only on Apple devices, so it is not a fit if you also need Windows, Android or a Chrome extension.",
+        ],
+      },
+      {
+        h: "Voice Dream Reader",
+        p: [
+          "A long-running iOS reader with deep accessibility support. Its App Store listing says all voices work offline, the spoken word is highlighted, scanned PDFs can be recognized, and it is optimized for VoiceOver, Braille and switch control. It reads PDF, Word, PowerPoint, RTF, Google Docs, DRM-free EPUB, DAISY and Bookshare books. A subscription is required, with a free trial for new users. See our Voice Dream Reader alternatives page for more.",
+        ],
+      },
+      {
+        h: "Speechify",
+        p: [
+          "Speechify covers iPhone, iPad, Android, Mac, Windows, the web and browser extensions. Its pricing page lists a free plan with standard voices and a Premium plan with many more AI voices and languages. It competes with NaturalReader on reach across devices. Our Speechify alternatives page compares it in detail.",
+        ],
+      },
+      {
+        h: "Apple Speak Screen",
+        p: [
+          "Free and already on your iPhone or iPad. Turn it on under Settings > Accessibility > Read & Speak and swipe down with two fingers from the top of the screen. In Safari, Listen to Page in the page menu reads articles. Neither keeps a library or remembers your place, but for occasional use they cost nothing.",
+        ],
+      },
+      {
+        h: "How to choose",
+        list: [
+          "You work across Windows, Chromebook, Android and iPhone, or your school provides a license: NaturalReader.",
+          "You need DAISY, Bookshare or a Braille-focused workflow: Voice Dream Reader.",
+          "You want the widest choice of AI voices on every platform: Speechify.",
+          "You read PDFs, textbooks, ebooks and articles mainly on iPhone, iPad and Mac, and want offline neural voices, OCR and study tools with a free tier: try Booklark.",
+          "You only need a page read now and then: Speak Screen.",
+        ],
+        p: ["Most of these are free to try. Load the same chapter into two of them and listen to a page in each before deciding."],
+      },
+    ],
+    faq: [
+      ["What is a good NaturalReader alternative for iPhone?", "Booklark is built for iPhone, iPad and Mac, with offline neural voices, word highlighting, OCR and quizzes, and it is free to download. Voice Dream Reader and Apple's Speak Screen are other iOS options."],
+      ["Is there a free alternative to NaturalReader?", "Apple's Speak Screen and Safari's Listen to Page are free. Booklark is free to download, with 60 minutes of read-aloud a week."],
+      ["Does Booklark work on Windows or Chromebook?", "No. Booklark runs on iPhone, iPad, Mac and Apple Watch. NaturalReader and Speechify cover Windows and browsers."],
+      ["Does Booklark have a dyslexia font?", "Yes. OpenDyslexic and Atkinson Hyperlegible are among its 11 typefaces, on the free plan."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
 ];

@@ -19,7 +19,6 @@ export const featured: { name: string; href: string; img?: string }[] = [
   { name: "AppGeoList", href: "https://www.appgeolist.com" },
   { name: "AI Toolz Dir", href: "https://www.aitoolzdir.com" },
   { name: "DodoDirectory", href: "https://dododirectory.com", img: "https://dododirectory.com/badge-dark.png" },
-  { name: "ToolDirs", href: "https://tooldirs.com" },
-  { name: "ToolDisk", href: "https://tooldisk.com" },
   { name: "Postmake", href: "https://postmake.io" },
+  { name: "SaaS.fyi", href: "https://saas.fyi", img: "https://saas.fyi/assets/brand/badge.svg" },
 ];

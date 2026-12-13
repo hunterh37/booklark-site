@@ -19,7 +19,7 @@ const app = {
   ],
 };
 const jsonld = [app, { "@type": "FAQPage", mainEntity: g.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }];
-const store = `https://apps.apple.com/app/id6841687093?ref=seo-${g.slug}`;
+const store = `https://apps.apple.com/app/id6841687093?ref=${g.ref ?? `seo-${g.slug}`}`;
 const others = guides.filter((o) => o.slug !== g.slug);
 ---
 <Base title={g.title} description={g.description} jsonld={jsonld}>

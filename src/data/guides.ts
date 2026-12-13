@@ -1,7 +1,7 @@
 // SEO intent pages at /<slug>. Booklark claims come only from notes/FEATURES.md.
 // Competitor facts only as stated on their own public pages (checked 2026-12-13).
 export type Section = { h: string; p?: string[]; steps?: string[]; list?: string[]; table?: { head: string[]; rows: string[][] }; note?: string };
-export type Guide = { slug: string; title: string; h1: string; description: string; kicker: string; lede: string; sections: Section[]; faq: [string, string][] };
+export type Guide = { slug: string; title: string; h1: string; description: string; kicker: string; lede: string; sections: Section[]; faq: [string, string][]; ref?: string };
 
 export const guides: Guide[] = [
   {
@@ -837,6 +837,184 @@ export const guides: Guide[] = [
       ["Does Booklark work on Windows or Chromebook?", "No. Booklark runs on iPhone, iPad, Mac and Apple Watch. NaturalReader and Speechify cover Windows and browsers."],
       ["Does Booklark have a dyslexia font?", "Yes. OpenDyslexic and Atkinson Hyperlegible are among its 11 typefaces, on the free plan."],
       ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "text-to-speech-app-iphone",
+    title: "Text to speech apps for iPhone: an honest comparison (2026)",
+    h1: "Text to speech apps for iPhone",
+    description: "Looking for a text to speech app for iPhone? An honest comparison starting with Apple's free Speak Screen, plus Booklark for whole books and PDFs offline with word highlighting.",
+    kicker: "Compare",
+    lede: "Your iPhone already has a text to speech reader built in, and for a page here and there it may be all you need. If you want whole books, scanned pages and listening with the screen off, you need an app. Here is the honest lay of the land, free options first.",
+    ref: "om2-a-w210",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. Where a built-in tool does the job, I will say so. Where Booklark is the wrong fit, I will say that too.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "The short answer: try the free Speak Screen first. If you mostly listen to long documents on Apple devices and want to follow along in the text, that is what Booklark is built for. It is free to download, with one optional plan, Booklark Plus, at $9.99 a month.",
+        ],
+      },
+      {
+        h: "The free one you already have: Speak Screen",
+        p: [
+          "Every iPhone and iPad includes Speak Screen and Speak Selection under Settings > Accessibility > Read & Speak. Turn on Speak Screen, open a document or book, and swipe down with two fingers from the top of the screen. The device reads what is on screen, and you can customize how the spoken text is highlighted. Speak Selection does the same for a selected passage. In Safari, Listen to Page in the page menu button reads an article aloud.",
+          "This is genuinely good for its job: a form, a short handout, an article you want to hear once. It costs nothing and needs no download. Its limits show up on long reading. It reads only what is on screen, headers, page numbers and footnote markers included. It has no library, no queue and no memory of where you stopped in a 300-page book, and scanned pages that are really photographs have no text for it to read.",
+        ],
+        steps: [
+          "Open Settings > Accessibility > Read & Speak and turn on Speak Screen.",
+          "Open the page or document and swipe down with two fingers from the top edge.",
+          "Use the controller that appears to pause or change speed.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Speak Screen (built into iOS)"],
+          rows: [
+            ["Cost", "Free to download, 60 min of read-aloud a week. Booklark Plus $9.99 a month is the only plan", "Free"],
+            ["Works offline", "Yes, 8 Kokoro neural voices are bundled in the app", "Yes, system voices"],
+            ["Word-by-word highlight", "Yes, follows the voice in page view and reader mode", "Highlight style can be customized in Settings"],
+            ["Whole books and PDFs", "Yes, with your library, queue and exact resume", "Reads what is on screen, page by page"],
+            ["Scanned pages", "Yes, on-device text recognition and a camera scanner", "No"],
+            ["Screen off", "Narration continues in the background, with Lock Screen controls", "Tied to what is on screen"],
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "Built into iPhone and iPad"],
+          ],
+        },
+        note: "Apple's built-in features as described in Apple's iPhone User Guide. Booklark details from the app itself.",
+      },
+      {
+        h: "Booklark",
+        p: [
+          "Booklark is a PDF and ebook reader for iPhone, iPad and Mac that reads aloud. Eight Kokoro neural voices ship inside the app and run on the device, so playback works offline from the first play, in airplane mode included. English is bundled. Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language. Larger on-device voice models are available in Voice settings.",
+          "Each word lights up as it is spoken, in the original page view or in reader mode, which reflows a PDF into clean text blocks. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a sleep timer at 15, 30 or 60 minutes or the end of the chapter, a scrubber with a time estimate, Lock Screen and Now Playing controls, and AirPlay. Narration resumes at the exact word where it stopped, even across launches, and hands off between iPhone, iPad and Mac.",
+        ],
+        list: [
+          "Opens PDF, EPUB, DOCX, ODT, FB2, XHTML, DRM-free MOBI, AZW and AZW3, CBZ comics, Markdown and HTML, and web articles by URL or the share sheet.",
+          "On-device text recognition for scanned and image-only PDFs, plus a camera scanner that turns paper pages into searchable PDFs.",
+          "Skips references, footnotes and equations, and leaves out citation numbers like [19] by default, so papers and textbooks read like prose.",
+          "A pronunciation dictionary for names and terms the voice gets wrong, set for one book or all of them.",
+          "Reader mode with 11 typefaces, including Atkinson Hyperlegible and OpenDyslexic, adjustable size and spacing, 7 themes, and a line focus ruler.",
+          "Up Next queue: play several books or articles back to back, or continue to the next unread item when one ends.",
+          "Study tools if you want them: quizzes every few pages checked against the text, and missed questions become review cards you can export to Anki.",
+          "Confidential mode keeps text and audio on the device and blocks cloud sources. Your library syncs through your own iCloud Drive.",
+        ],
+      },
+      {
+        h: "Where Booklark is the wrong fit",
+        p: [
+          "Honesty cuts both ways. Booklark runs only on iPhone, iPad, Mac and Apple Watch. If you also read on Windows or Android, or want a browser extension, look at the cross-platform readers instead; our Speechify alternatives and NaturalReader alternatives pages compare those. Booklark's voice roster is eight bundled Kokoro voices plus downloadable models, not hundreds of synthetic voices. If voice variety matters more than offline playback and book handling, another app is a better buy.",
+        ],
+      },
+      {
+        h: "How to choose",
+        list: [
+          "You need a page or two read now and then: Speak Screen. It is free and already on your phone.",
+          "You listen to articles in Safari: Listen to Page handles one article at a time with nothing to install.",
+          "You read whole books, PDFs, textbooks and scanned pages on Apple devices, offline, and want to follow the words: try Booklark. It is free to download.",
+          "You need Windows, Android or a browser on the same service: choose a cross-platform reader.",
+        ],
+        steps: [
+          "Download Booklark free from the App Store.",
+          "Import a PDF, EPUB or article link from Files, AirDrop, Mail or the share sheet.",
+          "Press Play, pick a voice and a speed between 1x and 3x, and listen with the words highlighted or the phone locked.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Speak Screen and Listen to Page are part of iOS and free. Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is the best free text to speech app for iPhone?", "The one already installed: Speak Screen under Settings > Accessibility > Read & Speak. It reads what is on screen with a customizable highlight. Booklark is also free to download and is built for whole books and PDFs."],
+      ["Do I need an app to have my iPhone read text aloud?", "No. Speak Screen and Speak Selection are built into iOS, and Safari has Listen to Page for articles. An app earns its place with long documents, scanned pages, offline voices and remembering your place."],
+      ["Can a text to speech app work offline on iPhone?", "Yes. Booklark bundles eight Kokoro neural voices that run on the device, so playback works without a connection from the first play."],
+      ["Does Booklark highlight words as it reads?", "Yes. Each word lights up as it is spoken, in page view and in reader mode."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "read-aloud-app-word-highlight",
+    title: "Read aloud apps with word highlighting for iPhone, iPad and Mac",
+    h1: "Read aloud, with every word highlighted",
+    description: "Follow-along word highlighting turns listening into reading: how it works, what to look for in a read aloud app, and how Booklark highlights each word as it is spoken.",
+    kicker: "Guide",
+    lede: "Listening to text is easy. Keeping your place is the hard part. A read aloud app with word highlighting puts a moving light on the exact word being spoken, so your eyes and ears stay together. Here is what that buys you, and what to look for before you download anything.",
+    ref: "om2-a-w210",
+    sections: [
+      {
+        h: "Why highlight the word at all",
+        p: [
+          "When ears and eyes get the same word at the same moment, listening stops being passive. Students can follow a textbook and actually notice the sentence they would have skimmed past. Language learners hear each word while seeing how it is spelled and where a sentence breaks. Anyone whose attention drifts while reading solo gets a moving target that quietly pulls them back to the line.",
+          "None of that requires you to stare at the page the whole time. The highlight is there when you look, and gone from your mind when you walk, cook or ride the bus. That switch between following along and pure listening, in the same document, is the real feature.",
+        ],
+      },
+      {
+        h: "What to look for",
+        list: [
+          "Word-by-word highlighting, not just a block or paragraph tint, so your eyes have one place to land.",
+          "A highlight that stays in sync with the voice at any speed, including fast speeds where reading alone would lose the line.",
+          "Control over following: auto-scroll to the spoken paragraph, or the freedom to scroll yourself without losing the voice.",
+          "A way back: when you look up from listening, a marker or banner shows the last spoken word so you can pick the thread up.",
+          "The same highlight after a pause, a lock screen interlude, or opening the book days later.",
+          "Your own material highlighted too: PDFs, ebooks, articles and scanned pages, not only text you typed into the app.",
+        ],
+      },
+      {
+        h: "The free built-in version",
+        p: [
+          "Apple's Speak Screen, under Settings > Accessibility > Read & Speak, includes a highlight for spoken text whose style you can customize, and Safari's Listen to Page reads articles aloud from the page menu. Both are free and worth trying first to see whether following along suits you. They are tied to what is on screen, keep no library, and do not remember your place in a long book.",
+        ],
+      },
+      {
+        h: "How Booklark does follow-along",
+        p: [
+          "Full disclosure: I made Booklark. Booklark reads any book, PDF or article out loud and highlights every word as it goes. The highlight runs in the original page view and in reader mode, where a PDF is reflowed into clean text blocks you can resize and restyle.",
+        ],
+        list: [
+          "Follow voice toggle: while narrating, turn it off and the page stops auto-scrolling to the spoken paragraph, so you can look ahead or back freely while the voice continues.",
+          "Resume banner on open names where you left off, and a yellow marker sits on the last spoken word. Tap it to dismiss it.",
+          "Word-exact resume across launches: stop mid-sentence, come back days later, and the highlight and voice pick up at that word. Handoff carries the same word to your iPad or Mac.",
+          "Lock Screen bookmark: the Now Playing bookmark command highlights the sentence being spoken as a key claim, and in the app a pen sweeps the highlight across the lines, so a good sentence heard hands-free is marked where you heard it.",
+          "Speed from 1x to 3x with the highlight in sync, plus sentence skip, 30-second skip and a scrubber with a time estimate.",
+          "Picture in Picture sentence video shows the current sentence as a video overlay. It is a Booklark Plus feature.",
+        ],
+      },
+      {
+        h: "Follow along, then look away",
+        p: [
+          "A good follow-along setup covers both ends of the day. At your desk, reader mode with the highlight on, a comfortable typeface and spacing, and the line focus ruler dimming everything outside the current lines. On the move, phone locked, narration continuing in the background with Lock Screen controls, 30-second skip and AirPlay, and the highlight waiting for you when you unlock.",
+          "Eight Kokoro neural voices ship inside the app and run on the device, so follow-along highlighting works offline from the first play. Scanned PDFs go through on-device text recognition first, then highlight like any other page. References, footnotes and equations are skipped, and citation numbers like [19] are left out by default.",
+        ],
+      },
+      {
+        h: "A simple follow-along routine",
+        steps: [
+          "Import the book, chapter or article and open it in reader mode.",
+          "Press Play and follow the highlighted word for a page or two to settle into the voice and speed.",
+          "Raise the speed gradually. The highlight stays with the voice up to 3x.",
+          "Mark what matters as you go: five tagged highlighters, notes on any selection, or the Lock Screen bookmark for sentences worth keeping.",
+          "When you stop, stop anywhere. The resume banner and yellow marker bring you back to the last word next time.",
+          "If the material is for a class, turn on a quiz every few pages. Missed questions become review cards, so listening leaves something behind.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week, highlight included. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. It is the only plan.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is a read aloud app with word highlighting?", "An app that speaks text while lighting up each word as it is spoken, so you can listen and follow along at the same time, or look away and return to the exact word later."],
+      ["Does the iPhone have built-in word highlighting for speech?", "Speak Screen under Settings > Accessibility > Read & Speak lets you customize how spoken text is highlighted. It reads what is on screen and does not keep a library or remember your place in a book."],
+      ["Can I scroll myself while Booklark reads?", "Yes. The Follow voice toggle, available while narrating, stops auto-scroll to the spoken paragraph so the page can be scrolled freely."],
+      ["What happens to the highlight when I stop and come back?", "Booklark resumes at the exact word where narration stopped. A resume banner shows where you left off, and a yellow marker sits on the last spoken word until you dismiss it."],
+      ["Does Booklark highlight scanned pages?", "Yes. Image-only and scanned pages go through on-device text recognition, then read aloud with word highlighting like any other page."],
+      ["Is Booklark free?", "It is free to download, with 60 minutes of read-aloud a week. One optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
 ];

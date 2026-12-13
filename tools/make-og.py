@@ -1,4 +1,4 @@
-"""Regenerate Site/public/og.jpg (1200x630) from Site/public/icon-512.png. Run from repo root: python3 -I Site/tools/make-og.py"""
+"""Regenerate Site/public/og-card.jpg (1200x630) from Site/public/icon-512.png. Run from repo root: python3 -I Site/tools/make-og.py"""
 from PIL import Image, ImageDraw, ImageFont
 W,H=1200,630
 img=Image.new("RGB",(W,H),(0,0,0))
@@ -42,5 +42,5 @@ spaced(d,"IPHONE · IPAD · MAC",font(HN,20,index=10),X,H-62,DIM,gap=5)
 url="booklark.app"
 f=font(HN,22,index=10)
 d.text((W-72-d.textlength(url,font=f),H-64),url,font=f,fill=WHITE)
-img.save("Site/public/og.jpg",quality=92,optimize=True)
+img.save("Site/public/og-card.jpg",quality=92,optimize=True)
 print("saved")

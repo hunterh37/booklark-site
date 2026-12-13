@@ -1167,4 +1167,188 @@ export const guides: Guide[] = [
       ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
+  {
+    slug: "epub-to-speech-app",
+    title: "EPUB to speech app for iPhone, iPad and Mac: how to choose",
+    h1: "An EPUB to speech app, chosen honestly",
+    description: "Turning a DRM-free EPUB into speech on iPhone, iPad or Mac: what to check in an EPUB to speech app, the free built-in route first, and where Booklark fits and where it does not.",
+    kicker: "Compare",
+    lede: "Search for an EPUB-to-speech app and you get a pile of near-identical promises. The useful question is narrower: will this app open your file, voice it without a connection, keep the words in front of you, and remember your place? Here is how to test that, starting with what is already free on your device.",
+    ref: "om2-b-w213",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. Where a free built-in tool does the job, I will say so.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "The short answer: if your EPUB is DRM-free and you read mainly on Apple devices, Booklark is built for exactly that job — import the file, press Play, and listen offline while following the text. It is free to download, with one optional plan, Booklark Plus, at $9.99 a month. If your copy is locked by its store, no separate app can open it, and the store's own reader is the honest place to start.",
+        ],
+      },
+      {
+        h: "First, the file has to be openable",
+        p: [
+          "An EPUB to speech app needs the book's text. A DRM-free EPUB — from Project Gutenberg, Standard Ebooks, a Calibre library, or an indie release you can open elsewhere — carries its text with it. A store-locked copy does not: it only opens in that store's app, whatever any reader promises.",
+          "Booklark is plain about this. EPUBs are typeset into books at import and open in reader mode, and DRM files are rejected with a message instead of failing silently. DRM-free MOBI, AZW and AZW3 files typeset in the same way, with their images.",
+        ],
+      },
+      {
+        h: "The free route you already have",
+        p: [
+          "Before installing anything, try Apple's Speak Screen: Settings > Accessibility > Read & Speak, then open the book and swipe down with two fingers from the top of the screen. It reads what is on screen, for free, with a customizable highlight. For a chapter heard once, that may be enough.",
+          "Where it runs short is whole-book listening. It is tied to what is visible on screen, it has no library to keep your books in, and finding your exact place again after you stop is up to you. That is the gap a dedicated EPUB reader fills — if the gap applies to you.",
+        ],
+      },
+      {
+        h: "What to check in an EPUB to speech app",
+        list: [
+          "Import you control: file picker, dropping the file on Home, Cmd-O, the share sheet, or AirDrop — not only books bought inside the app.",
+          "Offline voices that run on the device, so a downloaded book plays on a plane, underground, or anywhere without signal.",
+          "Word-by-word highlighting that follows the voice, so you can switch between listening and reading the same line.",
+          "Speed control, sentence skip, a scrubber, and a sleep timer for listening in bed or on a commute.",
+          "Exact resume: stop mid-sentence, return days later, and narration picks up at that word rather than at a chapter head.",
+          "A way to get the book in the first place if you do not own the file: OPDS catalogs and other library sources inside the app.",
+          "An honest answer about DRM, instead of a silent failure on a protected file.",
+        ],
+      },
+      {
+        h: "How Booklark meets that list",
+        p: [
+          "Booklark imports PDF and EPUB through the file picker, a drop on Home, Cmd-O, or open-in-place; files shared to it open the import flow. EPUBs are typeset to PDF books at import, and EPUB and MOBI books open in reader mode, which reflows the text into clean blocks you can restyle.",
+        ],
+        list: [
+          "Eight Kokoro neural voices are bundled and run on the device, so playback works offline from the first play. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Each word lights up as it is spoken, in page view or reader mode. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a scrubber with a time estimate, and a sleep timer at 15, 30 or 60 minutes or the end of the chapter.",
+          "Narration resumes at the exact word where it stopped, across launches, and handoff carries the same page and word between iPhone, iPad and Mac.",
+          "Read it tonight renders a whole book to cached speech in the current voice and speed ahead of time; Up Next queues several books to play back to back.",
+          "OPDS catalogs — Gutenberg, Standard Ebooks, a Calibre content server, or any OPDS 1 or 2 feed — can be browsed, searched and downloaded straight into your library when you need the file first.",
+          "A pronunciation dictionary fixes character names and invented words, for one book or all of them, and reader settings cover 11 typefaces, spacing, 7 themes and a line focus ruler.",
+        ],
+      },
+      {
+        h: "Speak Screen or Booklark, side by side",
+        table: {
+          head: ["", "Booklark", "Speak Screen (built into iOS)"],
+          rows: [
+            ["Cost", "Free to download, 60 min of read-aloud a week. Booklark Plus $9.99 a month is the only plan", "Free"],
+            ["EPUB handling", "Imports DRM-free EPUBs into your library; DRM files rejected with a message", "Reads whatever book app shows on screen"],
+            ["Works offline", "Yes, 8 Kokoro neural voices are bundled in the app", "Yes, system voices"],
+            ["Word-by-word highlight", "Yes, follows the voice in reader mode", "Highlight style can be customized in Settings"],
+            ["Place memory", "Word-exact resume across launches and devices", "No library or book-length place memory"],
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "Built into iPhone and iPad"],
+          ],
+        },
+        note: "Apple's built-in feature as described in Apple's iPhone User Guide. Booklark details from the app itself.",
+      },
+      {
+        h: "Where Booklark is the wrong fit",
+        p: [
+          "Three honest limits. Booklark runs only on iPhone, iPad, Mac and Apple Watch, so it cannot replace an app you also use on Windows or Android. It will not open a DRM-locked purchase or strip its lock — if your EPUB lives inside a store's app, listen there. And the voice is a synthetic on-device voice, not a performed recording; if you want an actor's narration of a title you do not hold as a file, an audiobook catalogue fits better.",
+        ],
+      },
+      {
+        h: "Try it with one chapter first",
+        steps: [
+          "Download Booklark free from the App Store.",
+          "Import one DRM-free EPUB from Files, AirDrop, the share sheet, or an OPDS catalog such as Gutenberg or a Calibre server.",
+          "Open it in reader mode, press Play, pick a voice and a speed between 1x and 3x.",
+          "Lock the phone and listen; later, reopen the book and check that narration resumes at the word where you stopped.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is an EPUB to speech app?", "An app that opens an EPUB file and voices its text, so you can hear your own ebook file instead of buying a separate audiobook. Booklark imports DRM-free EPUBs and reads them aloud on the device, offline, with each word highlighted as spoken."],
+      ["Can any app convert a store-locked EPUB to speech?", "No separate app can open a DRM-locked copy; it only opens in its own store's app. Use that app's read-aloud there. DRM-free EPUBs, such as those from Gutenberg, Standard Ebooks or Calibre, open in Booklark."],
+      ["Does Booklark work offline with EPUBs?", "Yes. Eight Kokoro voices are bundled and run on the device, and a whole book can be rendered to cached speech in advance."],
+      ["What is the free way to hear an EPUB on iPhone?", "Speak Screen under Settings > Accessibility > Read & Speak reads what is on screen. Booklark is also free to download for whole-book listening with a library and exact resume."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "read-aloud-for-comprehension",
+    title: "Read aloud for comprehension: listen, quiz, review",
+    h1: "Read aloud for comprehension",
+    description: "Listening is not the same as understanding. How Booklark pairs read-aloud with chapter and book quizzes, FSRS word cards, Anki export and exact-word resume so a listened chapter sticks.",
+    kicker: "Study",
+    lede: "Hearing a chapter to the end feels like learning it. Often it is only exposure. Comprehension comes from checking what stuck, fixing what did not, and meeting it again later — all while the book is still in front of you. Here is a read-aloud routine built on those three steps.",
+    ref: "om2-b-w213",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. Nothing here promises a score, a grade, or a guaranteed result — only the mechanics below, which you can test on one chapter.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "The short answer: listen with the words lit on the page, let the app quiz you on that text, turn every miss into a review card, and resume at the exact word next sitting. Booklark is free to download, with one optional plan, Booklark Plus, at $9.99 a month.",
+        ],
+      },
+      {
+        h: "Why listening alone is not comprehension",
+        p: [
+          "A voice sets a steady pace, and that pace can carry you past a paragraph you only half-followed. The words were heard; the meaning may not have landed. Comprehension shows itself when you can answer a question about the passage, explain a term in your own words, or find the line that supports a claim.",
+          "So the useful question for a read-aloud app is not only how it sounds. It is whether anything happens after the sentence ends: a check, a card, a way back to the source. That is the part of this page worth testing.",
+        ],
+      },
+      {
+        h: "Step 1 — Listen while following the words",
+        p: [
+          "Booklark voices PDF, EPUB and article text with eight bundled Kokoro neural voices that run on the device, so listening works offline from the first play. Each word lights up as it is spoken, in page view or in reader mode, with speed from 1x to 3x. Following along keeps sound and print together; looking away is fine too, because the highlight is waiting when you look back.",
+          "Narration resumes at the exact word where it stopped, even across launches, and a resume banner on open names where you left off, with a marker on the last spoken word. A study session can end mid-paragraph and restart at that word on your iPad or Mac, where handoff carries the same place.",
+        ],
+      },
+      {
+        h: "Step 2 — Check yourself against the text",
+        list: [
+          "Quiz every N pages: set a run of 1 to 5 questions while you listen. Questions are checked against the document's own text, so an answer has to come from the page, not from a general impression.",
+          "Quiz this chapter, from the contents panel, or Quiz this book, from the reader menu: five questions drawn from up to six pages sampled across the range.",
+          "Preview at the start of a chapter asks two warm-up questions before the reading proper, so you listen with something to listen for.",
+          "Explain back lets you dictate an explanation in your own words and have it graded against a rubric.",
+          "Every question and card carries a source chip that zooms into the highlighted page, so a miss takes you back to the exact lines that answer it.",
+        ],
+      },
+      {
+        h: "Step 3 — Keep the misses, spaced",
+        p: [
+          "A missed quiz question becomes an FSRS flash card automatically, and a selection or highlight can become a free-recall card as well — front from the text, back from your note. The review session then works the cards due: pick, check the evidence, grade yourself, and a miss shakes its head and brings the card back around.",
+          "Cards can be suspended or deleted from the review menu, margin ticks mark pages that carry cards, and a daily review reminder can bring you back at a quiet hour you choose. When you are done in Booklark, Anki export sends all of the cards out, so the deck you built by listening is not trapped in the app.",
+        ],
+      },
+      {
+        h: "A comprehension routine, start to finish",
+        steps: [
+          "Import the chapter or book and open it in reader mode.",
+          "Answer the two preview questions, if the chapter offers them, so you know what to listen for.",
+          "Press Play and follow the highlighted word; mark key lines with the five tagged highlighters or a note as you go.",
+          "Let the every-N-pages quiz interrupt you, and use its source chip whenever an answer surprises you.",
+          "At the chapter end, run Quiz this chapter before moving on.",
+          "Review the cards the misses created — in the session, or later from the daily reminder — and export to Anki when the deck is ready.",
+          "Stop anywhere. Next sitting resumes at the exact word, on whichever Apple device you open.",
+        ],
+      },
+      {
+        h: "What this does not claim",
+        p: [
+          "Quizzes check answers against your document; they cannot tell you whether a whole course will go well, and spaced cards schedule reviews — they do not do the remembering for you. If a passage is badly scanned, run it through the on-device text recognition first; Booklark does that for image-only PDFs at import, and its camera scanner turns paper pages into searchable PDFs. And if you would rather listen with no checks at all, turn the quizzes off — the reader works without them.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Does listening to a book improve comprehension by itself?", "Listening plus checking is the stronger claim this page makes. Booklark pairs read-aloud with quizzes checked against your text, source chips back to the page, and missed questions turned into review cards. Whether that raises any particular result is something to test on your own material."],
+      ["How do the quizzes work in Booklark?", "You can be quizzed every N pages with 1 to 5 questions checked against the document text, or run Quiz this chapter or Quiz this book for five questions sampled across the range."],
+      ["What happens when I miss a question?", "The missed question becomes an FSRS flash card. Review sessions bring cards back for you to pick, evidence-check and grade, and every card keeps a source chip to the highlighted page."],
+      ["Can I use the cards in Anki?", "Yes. Booklark exports all of its cards to Anki. Cards can also be made directly from a selection or highlight."],
+      ["What if I stop mid-chapter?", "Narration resumes at the exact word where it stopped, across launches and between iPhone, iPad and Mac, with a resume banner showing where you left off."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
 ];

@@ -1351,4 +1351,191 @@ export const guides: Guide[] = [
       ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
+  {
+    slug: "pdf-listening-app-iphone",
+    title: "PDF listening app for iPhone: how to choose",
+    h1: "A PDF listening app for iPhone",
+    description: "Choosing a PDF listening app for iPhone: import your own PDF, hear it offline, follow the highlighted word, and resume at the exact spot. The free built-in route first, then what to check.",
+    kicker: "Compare",
+    lede: "Search for a PDF listening app for iPhone and the results blur together. The useful test is narrower: can it open the PDF you already have, voice it without a connection, light each word as it is spoken, and put you back at the exact word you left? Here is how to check, starting with the free reader already on your phone.",
+    ref: "om2-b-w214",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. Where the free built-in tool does the job, I will say so.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "The short answer: for a page or two, Apple's Speak Screen is free and already installed. For whole PDFs you listen to over days — coursework, manuals, reports — pick an app by the checklist below. Booklark is built for that case: import your own PDF, hear it offline, follow the word highlight, and resume at the exact spot. It is free to download, with one optional plan, Booklark Plus, at $9.99 a month.",
+        ],
+      },
+      {
+        h: "The free route you already have",
+        p: [
+          "Every iPhone includes Speak Screen under Settings > Accessibility > Read & Speak. Turn it on, open the PDF, and swipe down with two fingers from the top of the screen. It reads what is on screen, and the highlight style for spoken text can be customized. For a form or a short handout, that is genuinely enough, and it costs nothing.",
+          "Where it runs short is long PDFs. It reads only what is visible, page furniture and footnote markers included, it is tied to the screen being on, and it keeps no library or record of where you stopped in a 300-page document. A scanned PDF that is really a stack of page photos has no text for it to read at all.",
+        ],
+      },
+      {
+        h: "What to check in a PDF listening app for iPhone",
+        list: [
+          "Import you control: the file picker, the share sheet, AirDrop, or dropping the file in — your PDF goes into your library, not only files bought inside the app.",
+          "Offline voices that run on the device, so the PDF plays on a plane, underground, or anywhere without signal, from the first play.",
+          "Word-by-word highlighting that follows the voice, so you can switch between listening and reading the same line.",
+          "Exact resume: stop mid-sentence, come back days later, and narration picks up at that word rather than at a page or chapter head.",
+          "Screen-off playback with Lock Screen controls, so the phone can stay in your pocket while it reads.",
+          "Scanned pages handled: on-device text recognition for image-only PDFs before they are voiced.",
+          "Clean reading for documents: references, footnotes and equations skipped, citation numbers left out, so a paper reads like prose.",
+          "Listening controls for long sessions: speed, sentence and 30-second skip, a scrubber, and a sleep timer.",
+        ],
+      },
+      {
+        h: "How Booklark meets that list",
+        p: [
+          "Booklark imports PDF through the file picker, by dropping a file on Home, with Cmd-O, or by opening the file in place; files shared to it from Mail, Safari or other apps open the book import flow, and AirDrop works too. Page view keeps the original layout — pinch to zoom, position restored, rotation keeps your page — while reader mode reflows the PDF into clean text blocks. Opening a book first runs a preparing step that renders pages ahead of the voice and shows its progress.",
+        ],
+        list: [
+          "Eight Kokoro neural voices are bundled in the app and run on the device, so playback works offline from the first play. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Each word lights up as it is spoken, in page view or reader mode. Speed runs from 1x to 3x, with sentence skip, 30-second skip, a scrubber with a time estimate, and a sleep timer at 15, 30 or 60 minutes or the end of the chapter.",
+          "Narration continues in the background with the phone locked, with Now Playing and Lock Screen controls, remote commands, and AirPlay.",
+          "Word-exact resume picks up at the word where narration stopped, even across launches. A resume banner on open names where you left off, with a marker on the last spoken word, and handoff carries the same word between iPhone, iPad and Mac.",
+          "Image-only and scanned PDFs go through on-device text recognition, and OCR repair cleans the text before it is spoken. The camera scanner turns paper pages into searchable PDFs.",
+          "References, footnotes and equations are skipped, and citation numbers like [19] are left out by default. A pronunciation dictionary fixes names and terms the voice gets wrong, for one book or all of them.",
+        ],
+      },
+      {
+        h: "Speak Screen or Booklark, side by side",
+        table: {
+          head: ["", "Booklark", "Speak Screen (built into iOS)"],
+          rows: [
+            ["Cost", "Free to download, 60 min of read-aloud a week. Booklark Plus $9.99 a month is the only plan", "Free"],
+            ["Your PDFs", "Imports your own PDFs into a library, with a queue and exact resume", "Reads whatever PDF app shows on screen"],
+            ["Works offline", "Yes, 8 Kokoro neural voices are bundled in the app", "Yes, system voices"],
+            ["Word-by-word highlight", "Yes, follows the voice in page view and reader mode", "Highlight style can be customized in Settings"],
+            ["Scanned pages", "Yes, on-device text recognition and a camera scanner", "No"],
+            ["Screen off", "Narration continues in the background, with Lock Screen controls", "Tied to what is on screen"],
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "Built into iPhone and iPad"],
+          ],
+        },
+        note: "Apple's built-in feature as described in Apple's iPhone User Guide. Booklark details from the app itself.",
+      },
+      {
+        h: "Where Booklark is the wrong fit",
+        p: [
+          "Honesty cuts both ways. If you only need the occasional page read today, Speak Screen already on your iPhone does that without importing anything. Booklark runs only on iPhone, iPad, Mac and Apple Watch, so it cannot replace an app you also use on Windows or Android. And the voice is a synthetic on-device voice from a bundled set of eight, not a performed recording or a large cast of synthetic voices; if voice variety matters most, test another app on the same PDF.",
+        ],
+      },
+      {
+        h: "Try it with one PDF first",
+        steps: [
+          "Download Booklark free from the App Store.",
+          "Import one PDF from Files, AirDrop, Mail or the share sheet, and let the preparing step finish.",
+          "Press Play, pick a voice and a speed between 1x and 3x, and follow the highlighted word for a page or two.",
+          "Lock the phone and listen; then reopen the PDF and check that narration resumes at the word where you stopped.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is the best free PDF listening app for iPhone?", "Try the built-in Speak Screen first: Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen. Booklark is also free to download for whole PDFs, with a library, offline voices and exact-word resume."],
+      ["Can I listen to my own PDFs offline on iPhone?", "Yes. Booklark bundles eight Kokoro voices that run on the device, so imported PDFs play without a connection from the first play."],
+      ["Does Booklark highlight words as it reads a PDF?", "Yes. Each word lights up as it is spoken, in the original page view or in reader mode."],
+      ["What happens if I stop a PDF halfway through?", "Narration resumes at the exact word where it stopped, even across launches, and a banner shows where you left off."],
+      ["Can it read a scanned PDF?", "Yes. Image-only pages go through on-device text recognition at import, then read aloud with word highlighting like any other page."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "read-aloud-for-beginner-readers",
+    title: "Read aloud for beginner readers: follow-along highlighting",
+    h1: "Read aloud for beginner readers",
+    description: "A read-aloud reader for new readers, described by its features: follow-along word highlighting, larger text with Atkinson Hyperlegible and OpenDyslexic options, a focus ruler, and Lock Screen controls.",
+    kicker: "Guide",
+    lede: "For a new reader, a read-aloud app can put the voice and the print on the same word at the same moment. This page describes the features that make that possible — follow-along highlighting, type you can enlarge and restyle, and controls that work from the Lock Screen — and nothing more. It makes no claim about learning outcomes.",
+    ref: "om2-b-w214",
+    sections: [
+      {
+        h: "Full disclosure, and what this page is",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself on any book. It does not claim that listening changes reading ability, grades, or any other outcome — no app, including this one, should be taken on that promise here.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Booklark is free to download, with one optional plan, Booklark Plus, at $9.99 a month. The reading and display settings below work on the free plan; narration is part of the 60 read-aloud minutes a week on that plan.",
+        ],
+      },
+      {
+        h: "What a follow-along setup includes",
+        list: [
+          "A voice that reads the book aloud while the current word is lit on the page, so sound and print arrive together.",
+          "Speed you set yourself, from the normal reading speed upward, plus a way to jump by sentence.",
+          "Text you can make larger and restyle: size, spacing, typeface and background, set with a live preview.",
+          "A way to cut the rest of the page down to a few lines, so there is less to look at.",
+          "Controls that work with the screen locked, so the book can keep playing while hands are busy.",
+          "A remembered place: stop anywhere, and the same word is waiting next time.",
+        ],
+      },
+      {
+        h: "Follow along in Booklark",
+        p: [
+          "Booklark voices your own books, PDFs and articles with eight Kokoro voices that run on the device, offline from the first play. Each word lights up as it is spoken, in the original page view or in reader mode, which reflows a PDF or ebook into clean text blocks. Speed runs from 1x to 3x, with sentence skip, a 30-second skip, and a scrubber that shows where you are in the book.",
+          "The Follow voice toggle stops the page auto-scrolling to the spoken paragraph while narration continues, so the page can be scrolled by hand — ahead to a picture, back to a sentence — without losing the voice.",
+        ],
+      },
+      {
+        h: "Make the text larger and easier to look at",
+        p: [
+          "Reader settings cover 11 bundled typefaces — including Atkinson Hyperlegible and OpenDyslexic — plus text size, bold, letter spacing, line spacing, margins, line width and alignment, and 7 color themes, with the preview pinned on screen while you adjust. In practical terms: the letters can be made big, the lines can be spaced out, and the background can be switched to whatever is comfortable, then left that way for the next book.",
+          "A line focus ruler dims the page outside a band of one to five lines and can be dragged to where the reading is. There is less page competing for attention, and the band VoiceOver can adjust too. On the typefaces themselves, the honest note from our dyslexia guide applies here as well: they are options to try, and this page claims no effect from any font.",
+        ],
+      },
+      {
+        h: "Controls that do not need the page",
+        list: [
+          "Lock Screen and Now Playing controls keep narration going with the device locked, including background audio and AirPlay. Lock Screen speed control runs from 1x to 3x, with next and previous track skip by chapter.",
+          "A sleep timer at 15, 30 or 60 minutes or the end of the chapter stops a bedtime listen without anyone reaching for the phone.",
+          "Word-exact resume: narration picks up at the word where it stopped, even across launches. A resume banner on open names the place, and a marker sits on the last spoken word until it is dismissed.",
+          "The listen deck and its sheets carry Dynamic Type support and VoiceOver labels, so the controls themselves can be scaled and spoken.",
+          "Sentence skip and the scrubber move to a chosen sentence or moment without restarting the book.",
+        ],
+      },
+      {
+        h: "Words that need a second look",
+        p: [
+          "Selecting a word offers Define, which shows its meaning without leaving the book. If the voice keeps saying a name or word differently than your household does, the pronunciation dictionary stores how it should be said — for one book, or for all of them — and applies it before the voice speaks. Picture in Picture sentence video, a Booklark Plus feature, can show the current sentence as an overlay while you listen.",
+        ],
+      },
+      {
+        h: "Getting books onto the page",
+        steps: [
+          "Import a PDF, EPUB or article from Files, AirDrop or the share sheet; on Mac, drop it on Home or press Cmd-O.",
+          "For a paper book, scan the pages with the camera. Booklark straightens them, runs on-device text recognition, and saves a searchable PDF you can press Play on.",
+          "Open it in reader mode, enlarge the text and pick a typeface with the pinned preview.",
+          "Press Play, follow the highlighted word, and stop anywhere — the place is kept at the word.",
+        ],
+      },
+      {
+        h: "What this page does not claim",
+        p: [
+          "This page describes features only. It makes no claim that following along teaches reading, raises a level, or produces any particular result, and nothing here is a substitute for a teacher, a reading program, or professional assessment. What an app can honestly offer is the setup above — a voice, a lit word, larger type, and a kept place — in your own books. Whether and how you use it is your call, and the free built-in Speak Screen under Settings > Accessibility > Read & Speak is a reasonable place to try follow-along listening before installing anything.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Does Booklark teach beginner readers to read?", "No claim of that kind is made here. Booklark is a read-aloud reader: it voices your books on the device and lights each word as it is spoken, with resizable text and Lock Screen controls. This page describes those features only."],
+      ["Can the text be made bigger?", "Yes. Reader settings adjust size, bold, spacing, margins and width across 11 typefaces, with a live preview pinned while you change them."],
+      ["Which typefaces are included?", "Atkinson Hyperlegible and OpenDyslexic are bundled among 11 typefaces, alongside 7 color themes. They are options to try; no effect is claimed for any font."],
+      ["Can a beginner reader control playback from the Lock Screen?", "Yes. Narration continues with the screen locked, with Now Playing controls, speed from 1x to 3x, chapter skip, and a sleep timer."],
+      ["What if we stop in the middle of a page?", "Narration resumes at the exact word where it stopped, and a banner on open shows where you left off."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
 ];

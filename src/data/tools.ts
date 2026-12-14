@@ -104,4 +104,26 @@ export const tools: Tool[] = [
       ["How are words counted?", "Text from each chapter in reading order, with markup removed, split on spaces. Front matter such as the copyright page is included."],
     ],
   },
+  {
+    slug: "dyslexia-font-tester",
+    title: "Dyslexia font tester with a reading ruler: OpenDyslexic, Atkinson Hyperlegible, spacing",
+    h1: "Dyslexia font tester with a reading ruler",
+    description: "Paste any text and compare OpenDyslexic, Atkinson Hyperlegible and common fonts side by side, change letter, word and line spacing, add a line focus ruler and hear it read aloud. Free, in your browser.",
+    lede: "Paste a page you find hard to read. Swap the typeface, open up the spacing, change the page colour, and slide a focus ruler down the lines. Then copy the link to share your exact settings with a student, a parent or a teacher.",
+    appH: "The same settings, on every book and PDF you own",
+    appP: "This page styles what you paste. Booklark brings these reading settings to your whole library on iPhone, iPad and Mac, and reads it aloud with each word highlighted.",
+    appList: [
+      "11 typefaces in reader mode, including bundled Atkinson Hyperlegible and OpenDyslexic.",
+      "Size, bold, line spacing, letter tracking, margins, width, alignment and 7 page themes.",
+      "Line focus ruler that dims the page outside 1 to 5 lines, draggable and adjustable with VoiceOver.",
+      "Read aloud with word-by-word highlight, for PDFs, EPUBs, scanned pages and articles.",
+    ],
+    faq: [
+      ["Does a dyslexia font make reading easier?", "Research has not found that any single font, OpenDyslexic included, improves reading for dyslexic readers as a group. Some readers still prefer one, and extra letter and line spacing helps some readers. Test with your own text and keep what feels easier."],
+      ["What is a reading ruler or line focus?", "A band that keeps one or a few lines bright and dims the rest of the page, so your eyes do not slip to the wrong line. Drag it, or use the arrow keys after clicking the page."],
+      ["Can I share my settings?", "Yes. Copy link saves the font, size, spacing, colours and ruler in the address, so whoever opens it sees the same page. Your text is not included in the link."],
+      ["Are the fonts free?", "OpenDyslexic and Atkinson Hyperlegible are free fonts under the SIL Open Font License and load from this site."],
+      ["Is my text uploaded?", "No. Everything happens in your browser, including read aloud, which uses your device's voices."],
+    ],
+  },
 ];

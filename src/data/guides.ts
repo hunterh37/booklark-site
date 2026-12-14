@@ -2276,4 +2276,534 @@ export const guides: Guide[] = [
       ["Is Booklark free for scanned pages?", "It is free to download, and scanning, importing and reading cost nothing. The free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan, is $9.99 a month and raises that to 1,200 minutes a week."],
     ],
   },
+  {
+    slug: "elevenreader-alternative",
+    title: "ElevenReader alternative for iPhone, iPad and Mac (2026)",
+    h1: "ElevenReader alternative for iPhone, iPad and Mac",
+    description: "An honest ElevenReader alternative: Booklark reads PDFs, ebooks and articles aloud with offline neural voices on iPhone, iPad and Mac. Voices, offline use, formats and price compared.",
+    kicker: "Compare",
+    lede: "ElevenReader, from ElevenLabs, has one of the largest voice libraries of any reading app. If you would rather have voices that run on your own device from the first play, a reader built around long PDFs and textbooks, or a native Mac app, Booklark is worth a look. Competitor facts below come from ElevenReader's own App Store and pricing pages.",
+    sections: [
+      {
+        h: "What ElevenReader offers",
+        p: [
+          "According to ElevenReader's App Store listing and pricing pages (checked December 2026), it runs on iPhone, iPad, Android and the web. It reads books, PDFs, ePubs, documents and article links aloud with 1,000+ AI voices in 30+ languages, including celebrity and licensed voices, and you can design your own narrator. Text highlighting follows the narration, speed runs from 0.25x to 4x, and there is a sleep timer, a pronunciation dictionary, bookmarks and notes, CarPlay and Home Screen widgets. It can also read from Kindle, Google Play Books and Wattpad.",
+          "There is a free tier with limits. Paid plans are listed as Plus at $10 a month and Ultra at $11 a month, with hour packs sold as add-ons. Offline listening is part of Ultra, with an hours-based cap. The listing says there is no audio export.",
+          "If voice variety is what you care about most, ElevenReader is hard to beat.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "ElevenReader"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Android, web"],
+            ["Voices", "8 Kokoro neural voices bundled; Spanish, French, Japanese, Mandarin on first use; larger on-device models optional", "1,000+ AI voices, 30+ languages, celebrity voices, voice design"],
+            ["Offline", "Yes, voices run on the device from the first play", "Ultra plan, hours-based cap"],
+            ["Word highlight", "Yes", "Yes"],
+            ["Formats", "PDF, EPUB, DOCX, ODT, FB2, DRM-free MOBI/AZW, CBZ, Markdown, HTML, web articles", "Books, PDFs, ePubs, docs, article links; Kindle, Google Play Books, Wattpad"],
+            ["Scanned pages (OCR)", "Yes, on device", "Not stated"],
+            ["Study tools", "Quizzes, flash cards, Anki export", "Not stated"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free tier with limits; Plus $10 a month, Ultra $11 a month"],
+          ],
+        },
+        note: "ElevenReader details as stated on its App Store listing and pricing pages, December 2026. Check its pages for current plans and prices.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark ships eight Kokoro neural voices inside the app. They run on your iPhone, iPad or Mac, so read-aloud works in airplane mode on the free plan with no download step. Larger on-device voice models are available in Voice settings, and a pronunciation dictionary lets you respell a word for one book or all of them.",
+          "It is built for long documents. It skips references, footnotes and equations, runs on-device text recognition on scanned PDFs, and scans paper pages with the camera into searchable PDFs. Each word lights up as it is spoken, speed runs from 1x to 3x, and narration resumes at the exact word across launches. It can quiz you every few pages and turn missed questions into review cards that export to Anki.",
+          "Booklark also has a native Mac app, so the same library and reading position follow you from iPhone to iPad to Mac.",
+        ],
+      },
+      {
+        h: "Who should stay with ElevenReader",
+        list: [
+          "You want the widest choice of voices, celebrity narrators or a custom voice you design.",
+          "You listen in many languages beyond the five Booklark offers.",
+          "You use Android or want to listen to Kindle, Google Play Books or Wattpad titles.",
+          "You listen in the car with CarPlay.",
+        ],
+        p: ["If you mostly read PDFs, textbooks and DRM-free ebooks on Apple devices and want offline voices on a free tier, try Booklark alongside it and compare the same chapter in both."],
+      },
+    ],
+    faq: [
+      ["Is there a free ElevenReader alternative?", "Booklark is free to download, with 60 minutes of offline read-aloud a week. ElevenReader also lists a free tier with limits."],
+      ["Does Booklark work offline like ElevenReader?", "Yes. Booklark's voices run on the device from the first play on every plan. ElevenReader lists offline listening as part of its Ultra plan, with an hours-based cap."],
+      ["Does Booklark have as many voices as ElevenReader?", "No. Booklark bundles eight English Kokoro voices, with Spanish, French, Japanese and Mandarin voices on first use. ElevenReader lists 1,000+ voices in 30+ languages."],
+      ["Is Booklark on Android?", "No. Booklark runs on iPhone, iPad, Mac and Apple Watch."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month for 1,200 minutes of read-aloud a week."],
+    ],
+    ref: "seo-elevenreader-alternative",
+  },
+  {
+    slug: "readwise-reader-alternative",
+    title: "Readwise Reader alternative for iPhone, iPad and Mac (2026)",
+    h1: "Readwise Reader alternative for listening",
+    description: "A fair Readwise Reader alternative for people who mostly listen: Booklark reads articles, PDFs and ebooks aloud with offline voices, highlights, review cards and Obsidian export.",
+    kicker: "Compare",
+    lede: "Readwise Reader is a powerful read-later app and highlight hub. If what you mostly do is listen to articles, PDFs and books, and you want offline voices, word highlighting and a free tier, Booklark may suit you better. Competitor facts come from Readwise's own App Store listing and pages.",
+    sections: [
+      {
+        h: "What Readwise Reader offers",
+        p: [
+          "According to Readwise Reader's App Store listing and pages (checked December 2026), Reader saves web articles, newsletters, RSS feeds, Twitter threads, PDFs and EPUBs, and imports from Pocket, Instapaper, Feedly and Inoreader. It has synced highlights, Ghostreader AI for summaries, definitions and chat with a document, full-text search, offline reading, reading themes and footnote popups. Highlights export to Obsidian, Notion, Roam, Evernote and Logseq, and Readwise adds spaced-repetition review.",
+          "Text-to-speech uses 16 English lifelike voices, with a sleep timer. Reader runs on iPhone, iPad, Android, the web, desktop and browser extensions.",
+          "Reader is not sold alone. It comes with Readwise Full, listed at $12.99 a month, with a 30-day free trial and no permanent free tier.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Readwise Reader"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Android, web, desktop, browser extensions"],
+            ["Saves", "Web articles by URL or share sheet, PDFs, EPUB, DOCX, MOBI and more", "Articles, newsletters, RSS, Twitter threads, PDFs, EPUBs"],
+            ["Read aloud", "8 offline Kokoro voices, word highlight, 1x to 3x, Up Next queue", "16 English lifelike voices, sleep timer"],
+            ["Scanned pages (OCR)", "Yes, on device", "Not stated"],
+            ["Highlight export", "Markdown notes, Obsidian zip, annotated PDF", "Obsidian, Notion, Roam, Evernote, Logseq"],
+            ["Review", "Quizzes, FSRS flash cards, daily highlight resurfacing, Anki export", "Spaced repetition via Readwise"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Readwise Full $12.99 a month; 30-day trial, no free tier"],
+          ],
+        },
+        note: "Readwise details as stated on its App Store listing and pages, December 2026. Check its pages for current plans and prices.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark is a reader that reads aloud first. Eight Kokoro neural voices run on the device, so articles and books play offline from the first play. Each word lights up as it is spoken. Up Next queues articles and documents to play back to back, and Siri can play your queue or read the next article.",
+          "Save an article by URL or from the share sheet, or import PDFs, EPUBs, Word documents and DRM-free MOBI files. Scanned PDFs go through on-device text recognition. Highlights and notes export as Markdown, or as a zip of one Obsidian note per book, and you can import Kindle My Clippings.txt.",
+          "For remembering what you read, Booklark resurfaces five past highlights a day, quizzes you every few pages, and turns missed questions into FSRS review cards that export to Anki.",
+        ],
+      },
+      {
+        h: "Who should stay with Readwise Reader",
+        list: [
+          "You read newsletters and RSS feeds in the same app as your articles.",
+          "You send highlights to Notion, Roam, Evernote or Logseq.",
+          "You use Android, Windows or a browser extension as well as Apple devices.",
+          "You want AI chat and summaries inside every document you save.",
+        ],
+        p: ["If you mostly listen, on Apple devices, and want offline voices with a free tier, Booklark is the one to try."],
+      },
+    ],
+    faq: [
+      ["Is there a free alternative to Readwise Reader?", "Booklark is free to download, with 60 minutes of read-aloud a week. Readwise lists a 30-day trial and no permanent free tier."],
+      ["Can Booklark save web articles?", "Yes. Paste a URL or use the share sheet, and the article goes to Read later. Booklark does not read RSS feeds or newsletters."],
+      ["Can I export Booklark highlights to Obsidian?", "Yes. Bulk export creates a zip with one Obsidian note per book. Notes also export as Markdown."],
+      ["Does Booklark read articles aloud offline?", "Yes. Its voices run on the device, so saved articles play without a connection."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-readwise-reader-alternative",
+  },
+  {
+    slug: "instapaper-alternative",
+    title: "Instapaper alternative for listening to articles (2026)",
+    h1: "Instapaper alternative for listening to articles",
+    description: "An honest Instapaper alternative for people who listen: Booklark reads saved articles, PDFs and ebooks aloud with offline neural voices and word highlighting on iPhone, iPad and Mac.",
+    kicker: "Compare",
+    lede: "Instapaper is a clean, long-running read-later app, and it is inexpensive. If you mostly listen to what you save, and want offline voices, word highlighting and the same app for PDFs and books, Booklark is an alternative worth trying. Competitor facts come from Instapaper's App Store listing and published pricing.",
+    sections: [
+      {
+        h: "What Instapaper offers",
+        p: [
+          "According to Instapaper's App Store listing and published pricing (checked December 2026), it saves articles with one tap from other apps and shows them in a clean offline text view with font, theme and spacing controls. It has highlights and notes, folders, sorting by popularity, date or length, PDF support, a Home Screen widget, and scheduled delivery to Kindle. Text-to-speech gained AI voices in December 2025, with more voices and languages added in October 2026.",
+          "There is a free tier. Premium is listed at $5.99 a month and adds unlimited notes, a text-to-speech playlist, full-text search and a permanent archive. Instapaper runs on iPhone, iPad, Android and the web.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Instapaper"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Android, web"],
+            ["Save articles", "URL or share sheet to Read later", "One-tap save from other apps"],
+            ["Read aloud", "8 offline Kokoro neural voices, word highlight, 1x to 3x", "Text-to-speech with AI voices"],
+            ["Play a queue", "Up Next, Play all, free", "TTS playlist in Premium"],
+            ["Books and PDFs", "PDF, EPUB, DOCX, DRM-free MOBI and more, OCR on scanned pages", "PDF support"],
+            ["Kindle delivery", "No", "Yes, scheduled"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free tier; Premium $5.99 a month"],
+          ],
+        },
+        note: "Instapaper details as stated on its App Store listing and published pricing, December 2026. Check its pages for current plans and prices.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark reads aloud with eight Kokoro neural voices that run on the device, so saved articles play in airplane mode. Each word lights up as it is spoken, and narration keeps going with the screen locked, with Lock Screen controls, a sleep timer and 30-second skip.",
+          "Up Next lines up articles and documents to play back to back, and at the end of one item Booklark can continue with the next unread item on the same shelf. Siri can play your queue or read your next article.",
+          "The same library holds PDFs, textbooks and DRM-free ebooks. Scanned PDFs are recognized on the device, and reader mode offers 11 typefaces, including OpenDyslexic and Atkinson Hyperlegible, on the free plan.",
+        ],
+      },
+      {
+        h: "Who should stay with Instapaper",
+        list: [
+          "You mainly read rather than listen, and want the simplest read-later app.",
+          "You send articles to a Kindle on a schedule.",
+          "You use Android or read in a web browser.",
+          "You want the lowest monthly price for a read-later service.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is a good Instapaper alternative for listening?", "Booklark reads saved articles aloud with offline neural voices and word highlighting, and queues them with Up Next. It is free to download."],
+      ["Can Booklark save articles from Safari?", "Yes. Use the share sheet or paste a URL, and the article goes to Read later."],
+      ["Does Booklark send articles to Kindle?", "No. Instapaper lists scheduled Kindle delivery."],
+      ["Is Booklark on Android?", "No. Booklark runs on iPhone, iPad, Mac and Apple Watch."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-instapaper-alternative",
+  },
+  {
+    slug: "matter-alternative",
+    title: "Matter alternative for iPhone, iPad and Mac (2026)",
+    h1: "Matter alternative for listening",
+    description: "A fair Matter alternative: Booklark reads articles, PDFs and ebooks aloud with offline neural voices, word highlighting and a free tier on iPhone, iPad and Mac.",
+    kicker: "Compare",
+    lede: "Matter is a polished read-later app with newsletters, feeds and listening built in. If your listening also covers PDFs, textbooks and ebooks, or you want voices that run offline on the free plan, Booklark is an alternative. Competitor facts come from Matter's App Store listing.",
+    sections: [
+      {
+        h: "What Matter offers",
+        p: [
+          "According to Matter's App Store listing (checked December 2026), its free tier includes an uncapped read-later library. It parses articles for easy reading, syncs newsletters including through a Gmail connection, follows writers and RSS feeds, has topic feeds, unlimited tags, full-text search, themes and fonts, unlimited highlights and notes, Send to Kindle, Quote Shots for sharing passages, and resume across devices.",
+          "HD text-to-speech and the AI Co-Reader are part of Premium. The listing shows several paid tiers, including Pro, Premium and Patron. Matter runs on iPhone and iPad (iOS 26 and later), Mac with Apple silicon, Vision Pro and the web.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Matter"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Mac (M1 and later), Vision Pro, web"],
+            ["Articles", "URL or share sheet to Read later", "Read-later library, newsletters, RSS, writer follows"],
+            ["Read aloud", "8 offline Kokoro voices on every plan, word highlight", "HD text-to-speech in Premium"],
+            ["Books and PDFs", "PDF, EPUB, DOCX, DRM-free MOBI and more, OCR on scanned pages", "Not listed"],
+            ["Sharing passages", "Quote reel videos and share cards", "Quote Shots"],
+            ["Study tools", "Quizzes, flash cards, Anki export", "AI Co-Reader in Premium"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free tier; several paid tiers"],
+          ],
+        },
+        note: "Matter details as stated on its App Store listing, December 2026. Check its pages for current plans and prices.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Read-aloud is on the free plan. Eight Kokoro neural voices run on the device, so articles and books play offline from the first play, with each word lit as it is spoken. Speed runs from 1x to 3x, with a sleep timer, Lock Screen controls and word-exact resume.",
+          "Booklark is a full reader for long documents too: PDFs, textbooks and DRM-free ebooks, with on-device text recognition for scanned pages and skipping of references, footnotes and equations.",
+          "A highlight can be shared as a six-second quote video or a poster card, and highlights come back as a daily swipe deck you can turn into review cards.",
+        ],
+      },
+      {
+        h: "Who should stay with Matter",
+        list: [
+          "You read newsletters and follow writers and RSS feeds in one place.",
+          "You want an uncapped free read-later library and mostly read rather than listen.",
+          "You use the web or Vision Pro as part of your reading.",
+          "You send articles to a Kindle.",
+        ],
+      },
+    ],
+    faq: [
+      ["Is there a Matter alternative with free text-to-speech?", "Booklark's read-aloud is on the free plan, with 60 minutes a week and offline voices. Matter lists HD text-to-speech in Premium."],
+      ["Can Booklark read newsletters?", "Booklark does not sync newsletters or RSS feeds. You can save any article by URL or the share sheet."],
+      ["Does Booklark run on Mac?", "Yes. Booklark runs on iPhone, iPad, Mac and Apple Watch."],
+      ["Can Booklark read PDFs and books aloud too?", "Yes. It reads PDF, EPUB, DOCX, DRM-free MOBI and more, and recognizes text on scanned pages on the device."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-matter-alternative",
+  },
+  {
+    slug: "pdf-expert-alternative",
+    title: "PDF Expert alternative for reading PDFs aloud (2026)",
+    h1: "PDF Expert alternative for reading and listening",
+    description: "An honest PDF Expert alternative for people who read more than they edit: Booklark reads PDFs aloud offline, with free on-device OCR, highlights and notes, on iPhone, iPad and Mac.",
+    kicker: "Compare",
+    lede: "PDF Expert is one of the most complete PDF editors on Apple devices. If you mostly read PDFs rather than edit them, and you want them read aloud, Booklark is a different kind of tool that may fit better. Competitor facts come from PDF Expert's App Store listing.",
+    sections: [
+      {
+        h: "What PDF Expert offers",
+        p: [
+          "According to PDF Expert's App Store listing (checked December 2026), Readdle's app reads large PDFs, and lets you highlight, underline, add sticky notes and draw with Apple Pencil. It edits text and images, fills forms and signs, merges, splits and reorders pages, redacts, password-protects, and converts to Word, Excel, PowerPoint and images. OCR is a Premium feature. It also has whole-PDF translation, AI chat and summary, and sync through Readdle Docs, iCloud, Dropbox, Google Drive and OneDrive.",
+          "It is a free download with in-app purchases, including Premium listed at $49.99. It runs on iPhone, iPad, Mac and Vision Pro, and holds a 4.67 rating from more than 216,000 ratings on the US App Store.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "PDF Expert"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Mac, Vision Pro"],
+            ["Read aloud", "Yes, 8 offline Kokoro voices, word highlight", "Not listed"],
+            ["OCR on scanned PDFs", "Yes, on device, free plan", "Premium"],
+            ["Annotate", "Highlights, underline, notes, pen marks; annotated PDF export", "Highlights, notes, Apple Pencil, shapes, stamps"],
+            ["Edit, sign, merge, redact", "No", "Yes"],
+            ["Other formats", "EPUB, DOCX, DRM-free MOBI, web articles and more", "Converts PDF to Word, Excel, PowerPoint, images"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free download; Premium $49.99 in-app purchase"],
+          ],
+        },
+        note: "PDF Expert details as stated on its App Store listing, December 2026. Check its listing for current plans and prices.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark is a PDF reader that reads aloud. Eight Kokoro neural voices run on the device, so a PDF plays offline from the first play. Each word lights up as it is spoken, references, footnotes and equations are skipped, and reader mode reflows a PDF into text with 11 typefaces, 7 themes and a line focus ruler.",
+          "Image-only and scanned PDFs go through on-device text recognition on the free plan, and the camera scanner turns paper pages into searchable PDFs. You can highlight with five tagged highlighters, add notes, and share a copy of the PDF with your marks written as standard annotations.",
+          "For study, it quizzes you every few pages, jumps to Abstract, Methods, Results and Conclusion in papers, and turns missed questions into review cards that export to Anki.",
+        ],
+      },
+      {
+        h: "Who should stay with PDF Expert",
+        list: [
+          "You edit text in PDFs, fill forms or sign documents.",
+          "You merge, split, redact or password-protect files.",
+          "You convert PDFs to Word, Excel or PowerPoint.",
+          "You sync PDFs with Dropbox, Google Drive or OneDrive.",
+        ],
+        p: ["Many people keep both: an editor for the paperwork, and Booklark for the reading and listening."],
+      },
+    ],
+    faq: [
+      ["Is there a PDF Expert alternative that reads PDFs aloud?", "Booklark reads PDFs aloud with offline neural voices and word highlighting on iPhone, iPad and Mac. It is free to download."],
+      ["Can Booklark edit or sign PDFs?", "No. Booklark is for reading, listening and marking up. PDF Expert lists editing, form filling and signing."],
+      ["Is OCR free in Booklark?", "Yes. On-device text recognition for scanned and image-only PDFs works on the free plan. PDF Expert lists OCR in Premium."],
+      ["Can I export my highlights from Booklark?", "Yes. You can share a copy of the PDF with your marks as standard annotations, export notes as Markdown, or export an Obsidian zip."],
+      ["How much does Booklark cost?", "It is free to download. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-pdf-expert-alternative",
+  },
+  {
+    slug: "notebooklm-alternative",
+    title: "NotebookLM alternative for audio overviews on iPhone, iPad and Mac (2026)",
+    h1: "NotebookLM alternative for turning documents into podcasts",
+    description: "A fair NotebookLM alternative: Booklark turns a PDF or book into a 2 or 3 host podcast with page cites, and also reads the full text aloud offline, on iPhone, iPad and Mac.",
+    kicker: "Compare",
+    lede: "NotebookLM, now listed on the App Store as Gemini Notebook, made AI audio overviews popular. If you want podcast-style episodes of a paper or book next to a reader that can also read the full text aloud, offline, Booklark offers paper to podcast inside the same app. Competitor facts come from NotebookLM's App Store listing and Google's help pages.",
+    sections: [
+      {
+        h: "What NotebookLM offers",
+        p: [
+          "According to its App Store listing and Google's help pages (checked December 2026), NotebookLM chats with your uploaded sources and cites them. It makes Audio Overviews (podcast-style discussions), Video Overviews, flashcards, quizzes, mind maps, study guides, briefing documents and FAQs. Sources can be PDFs, Google Docs and Slides, web pages and YouTube videos, and you can join an audio discussion interactively. Notebooks can be shared.",
+          "It is a free download with usage limits by tier, and paid Google AI plans as in-app purchases. It runs on iPhone, iPad, Android and the web, and holds a 4.86 rating from more than 66,000 ratings on the US App Store.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "NotebookLM"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Android, web"],
+            ["Podcast from a document", "2 or 3 hosts; Deep dive, Brief, Critique, Debate; 4, 9 or 16 minutes", "Audio Overviews, interactive audio"],
+            ["Cites the source", "Each line links to the page it draws on", "Chat answers cite sources"],
+            ["Full text read aloud", "Yes, word by word, 8 offline Kokoro voices", "Not listed"],
+            ["Plays offline", "Finished episodes and read-aloud play offline", "Not stated"],
+            ["Study tools", "Quizzes, FSRS flash cards, Anki export", "Flashcards, quizzes, mind maps, study guides"],
+            ["Sources", "One document per episode: PDF, EPUB, DOCX, articles and more", "Many sources per notebook, including YouTube"],
+          ],
+        },
+        note: "NotebookLM details as stated on its App Store listing and Google's help pages, December 2026.",
+      },
+      {
+        h: "How paper to podcast works in Booklark",
+        p: [
+          "Open a document and make a podcast. Pick 2 or 3 hosts, each with a personality (Host, Expert, Skeptic, Newcomer, Storyteller, Professor or Wit) and a voice you can preview. Choose a format, Deep dive, Brief, Critique or Debate, a length of about 4, 9 or 16 minutes, and an optional focus line.",
+          "The script is written by a cloud AI model, and Booklark asks your permission first, naming what is sent and who receives it. The voices are Booklark's on-device Kokoro voices, so a finished episode plays offline. The transcript follows the spoken word, each line carries a chip for the page it draws on, and a spoken number that the document does not print is marked on its line.",
+          "When the episode ends, the same app reads the actual text aloud with word highlighting, quizzes you every few pages and keeps your highlights and review cards.",
+        ],
+      },
+      {
+        h: "Who should stay with NotebookLM",
+        list: [
+          "You want one discussion across many sources at once, including YouTube and Google Docs.",
+          "You want Video Overviews, mind maps or briefing documents.",
+          "You want to join the audio discussion and ask the hosts questions.",
+          "You use Android or work mostly in a browser.",
+        ],
+      },
+    ],
+    faq: [
+      ["What is a NotebookLM alternative for audio overviews on iPhone?", "Booklark's paper to podcast turns a document into a 2 or 3 host episode with page cites, and the same app reads the full text aloud offline."],
+      ["Do Booklark podcasts play offline?", "Yes. Once an episode is voiced, it plays without a connection. Writing the script needs a connection and your permission."],
+      ["Does Booklark send my document to an AI service?", "Only for podcasts and stories, and only after you allow it. The prompt names what is sent and who receives it, and Confidential mode blocks it."],
+      ["Can Booklark combine many sources into one podcast?", "No. Each episode is made from one document. NotebookLM works across many sources in a notebook."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-notebooklm-alternative",
+  },
+  {
+    slug: "kindle-read-aloud-alternative",
+    title: "Kindle read-aloud alternative for iPhone, iPad and Mac (2026)",
+    h1: "Kindle read-aloud alternative",
+    description: "An honest look at reading books aloud outside the Kindle app: what Booklark can and cannot open, offline voices for DRM-free ebooks and PDFs, and Kindle highlight import.",
+    kicker: "Compare",
+    lede: "Kindle is the biggest ebook store, and its app pairs Kindle books with Audible narration. If you want your own DRM-free ebooks, PDFs and documents read aloud with natural voices, Booklark can do that. One thing first: Booklark cannot open books bought in the Kindle store. Competitor facts come from Amazon's App Store listing and pages.",
+    sections: [
+      {
+        h: "What the Kindle app offers",
+        p: [
+          "According to the Kindle App Store listing and Amazon's pages (checked December 2026), the app is free and books are bought separately. It lets you switch between reading and listening when you own a Kindle book and its Audible audiobook. It offers Kindle+ borrowing, free classics, highlights, notes and bookmarks that sync, reading goals and streaks, a reading ruler, offline downloads, and your own documents and PDFs. Ask this Book answers questions about a book without spoilers (US, English), and Recaps help you pick up a series.",
+          "It runs on iPhone, iPad, Mac, Vision Pro, Android and Kindle devices, and holds a 4.9 rating from about 5.9 million ratings on the US App Store.",
+        ],
+      },
+      {
+        h: "What Booklark can and cannot read",
+        list: [
+          "Can: DRM-free EPUB, MOBI, AZW, AZW3 and PRC files, PDFs, Word documents, ODT, FB2, Markdown, HTML and web articles.",
+          "Can: public-domain books from Project Gutenberg, Standard Ebooks and other open catalogs, downloaded inside the app.",
+          "Can: your Kindle highlights, by importing Kindle's My Clippings.txt file. They are matched by title and located in the book.",
+          "Cannot: Kindle store purchases or any DRM-protected file. Booklark rejects DRM files with a message.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Kindle app"],
+          rows: [
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, iPad, Mac, Vision Pro, Android, Kindle devices"],
+            ["Listening", "Any imported text, 8 offline Kokoro neural voices, word highlight", "Switch between Kindle book and Audible audiobook"],
+            ["Kindle store books", "No (DRM)", "Yes"],
+            ["Your own files", "PDF, EPUB, DRM-free MOBI/AZW, DOCX and more; OCR on scanned pages", "Own documents and PDFs"],
+            ["Study tools", "Quizzes, flash cards, Anki export", "Ask this Book, Recaps"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free app; books and audiobooks bought separately"],
+          ],
+        },
+        note: "Kindle details as stated on its App Store listing and Amazon's pages, December 2026.",
+      },
+      {
+        h: "Who should stay with Kindle",
+        list: [
+          "Your library is Kindle store books, and you want them read aloud with Audible narration.",
+          "You borrow through Kindle+ or Prime Reading.",
+          "You read on a Kindle device or Android.",
+          "You want Ask this Book and Recaps for fiction series.",
+        ],
+        p: ["If your Kindle books are what you want to hear, the ElevenReader App Store listing says it supports reading from Kindle. Booklark is for the books and documents you hold as files."],
+      },
+    ],
+    faq: [
+      ["Can Booklark read my Kindle books aloud?", "No. Kindle store books are DRM-protected, and Booklark rejects DRM files. It reads DRM-free ebooks, PDFs and documents."],
+      ["Can I bring my Kindle highlights into Booklark?", "Yes. Import Kindle's My Clippings.txt and Booklark matches highlights by title and locates them in the book."],
+      ["Does Booklark read MOBI and AZW files?", "Yes, when they are DRM-free. MOBI, AZW, AZW3 and PRC are typeset as books with their images."],
+      ["Does Booklark read aloud offline?", "Yes. Eight Kokoro neural voices ship inside the app and run on the device."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-kindle-read-aloud-alternative",
+  },
+  {
+    slug: "apple-books-read-aloud-alternative",
+    title: "Apple Books read-aloud alternative for iPhone, iPad and Mac (2026)",
+    h1: "Apple Books read-aloud alternative",
+    description: "Want your EPUBs and PDFs read aloud? How Apple Books and Speak Screen compare with Booklark's offline neural voices, word highlighting, sleep timer and OCR.",
+    kicker: "Compare",
+    lede: "Apple Books is free, well made and already on your iPhone. For reading aloud it relies on audiobooks and the system's Speak Screen. If you want your own EPUBs and PDFs narrated like an audiobook, with natural voices and the spoken word highlighted, Booklark is built for that. Competitor facts come from Apple's App Store listing for Books.",
+    sections: [
+      {
+        h: "What Apple Books offers",
+        p: [
+          "According to its App Store listing (checked December 2026), Apple Books is free, with books and audiobooks bought per title and Family Sharing for up to five people. It imports DRM-free PDF and EPUB files, has themes, fonts, line and letter spacing, vertical scrolling, reading goals with streaks, and highlights, notes and bookmarks synced with iCloud. Audiobooks play in CarPlay and on Apple Watch. Since 2023, some titles are AI-narrated audiobooks, by publisher opt-in.",
+          "For books without an audiobook, reading aloud comes from the system: Spoken Content and Speak Screen. Turn on Speak Screen under Settings > Accessibility > Read & Speak, then swipe down with two fingers from the top of the screen.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Apple Books"],
+          rows: [
+            ["Read your own EPUB and PDF aloud", "Built in, 8 offline Kokoro neural voices", "Through Speak Screen"],
+            ["Word highlight", "Yes, in page view and reader mode", "Speak Screen highlight"],
+            ["Sleep timer, speed, skip", "Sleep timer, 1x to 3x, sentence and 30-second skip", "Not listed for your own files"],
+            ["Resume", "Exact word, across launches and devices", "Highlights, notes, bookmarks sync with iCloud"],
+            ["Scanned pages (OCR)", "Yes, on device", "Not listed"],
+            ["Store", "Free public-domain catalogs (Gutenberg, Standard Ebooks)", "Book Store and Audiobook Store"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free app; titles bought separately"],
+          ],
+        },
+        note: "Apple Books details as stated on its App Store listing, December 2026.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark narrates the document itself, like an audiobook. Eight Kokoro neural voices run on the device, with Spanish, French, Japanese and Mandarin voices on first use. Narration keeps playing with the screen locked or the reader closed, with Lock Screen controls, a sleep timer of 15, 30 or 60 minutes or the end of the chapter, and resume at the exact word.",
+          "It reads more than EPUB and PDF: DOCX, ODT, FB2, DRM-free MOBI and AZW, Markdown, HTML and web articles. Scanned PDFs are recognized on the device, and references, footnotes and equations are skipped. A pronunciation dictionary fixes names a voice gets wrong.",
+          "Reader mode offers 11 typefaces including OpenDyslexic and Atkinson Hyperlegible, 7 themes and a line focus ruler, all on the free plan.",
+        ],
+      },
+      {
+        h: "Who should stay with Apple Books",
+        list: [
+          "You buy books and audiobooks and want them in one Apple app.",
+          "You share purchases with your family.",
+          "You listen to audiobooks in CarPlay.",
+          "You only need a page read now and then, and Speak Screen is enough.",
+        ],
+        p: ["Booklark and Apple Books can sit side by side: open the same DRM-free EPUB in both and use whichever fits the moment."],
+      },
+    ],
+    faq: [
+      ["Can Apple Books read my EPUB aloud?", "Apple Books relies on the system's Speak Screen for books without an audiobook. Booklark narrates EPUBs and PDFs with offline neural voices, a sleep timer and word highlighting."],
+      ["Can Booklark open books bought in Apple Books?", "Only DRM-free files. Booklark rejects DRM-protected books with a message."],
+      ["Does Booklark work offline?", "Yes. Its voices run on the device from the first play."],
+      ["Does Booklark run on Mac?", "Yes. Booklark runs on iPhone, iPad, Mac and Apple Watch."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-apple-books-read-aloud-alternative",
+  },
+  {
+    slug: "blinkist-alternative",
+    title: "Blinkist alternative for listening to whole books (2026)",
+    h1: "Blinkist alternative for whole books",
+    description: "An honest Blinkist alternative for people who want the full book, not a summary: Booklark reads your ebooks, PDFs and free classics aloud offline, with quizzes to help you remember.",
+    kicker: "Compare",
+    lede: "Blinkist is popular for 15-minute book summaries in audio and text. If you would rather hear the whole book, or turn your own documents into short audio briefs, Booklark takes a different approach. Competitor facts come from Blinkist's App Store listing and published pricing guides.",
+    sections: [
+      {
+        h: "What Blinkist offers",
+        p: [
+          "According to Blinkist's App Store listing and published pricing guides (checked December 2026), Blinkist offers 15-minute book summaries, called Blinks, each in audio and text, with curated playlists by topic, highlights, offline downloads, sending to Kindle and sync across devices. The free plan includes one summary a day. A Pro plan adds Blinkist AI, which summarizes web pages, podcasts, videos, your own PDFs and YouTube links.",
+          "It runs on iPhone, Android and the web, and holds a 4.8 rating from about 143,000 ratings on the US App Store. Published prices vary by source, so check Blinkist's site for current plans.",
+        ],
+      },
+      {
+        h: "Side by side",
+        table: {
+          head: ["", "Booklark", "Blinkist"],
+          rows: [
+            ["What you hear", "The full text of your book or document, word by word", "15-minute summaries of books"],
+            ["Short audio version", "Paper to podcast: Brief, about 4 minutes, from your own document", "Blinks; Pro summarizes your own PDFs"],
+            ["Library", "Your files plus free public-domain catalogs", "Curated summary catalog"],
+            ["Offline", "Yes, voices run on the device", "Offline download"],
+            ["Remembering", "Quizzes, FSRS flash cards, daily highlights, Anki export", "Highlights, takeaways"],
+            ["Platforms", "iPhone, iPad, Mac, Apple Watch", "iPhone, Android, web"],
+            ["Price", "Free download, 60 min read-aloud a week; Booklark Plus $9.99 a month", "Free: one summary a day; paid plans vary"],
+          ],
+        },
+        note: "Blinkist details as stated on its App Store listing and published pricing guides, December 2026.",
+      },
+      {
+        h: "Where Booklark is different",
+        p: [
+          "Booklark does not summarize the books in a catalog. It reads your own books aloud in full: DRM-free EPUB and MOBI, PDFs and documents, plus public-domain books from Project Gutenberg, Standard Ebooks and other open catalogs that you can download inside the app. Eight Kokoro neural voices run on the device, at 1x to 3x speed, so a whole book can fit a commute.",
+          "When you want the short version of something you own, paper to podcast turns a document into a 2 or 3 host episode. The Brief format runs about 4 minutes, and each line links to the page it draws on. The script is written by a cloud AI model, with your permission first.",
+          "To make it stick, Booklark can quiz you every few pages, turn missed questions into review cards, and resurface five past highlights a day.",
+        ],
+      },
+      {
+        h: "Who should stay with Blinkist",
+        list: [
+          "You want the key ideas of many books you do not own.",
+          "You like curated playlists and a daily free pick.",
+          "You use Android or the web.",
+          "Fifteen minutes per book is the time you have.",
+        ],
+      },
+    ],
+    faq: [
+      ["Is Booklark a book summary app?", "No. Booklark reads full books and documents aloud. Its paper to podcast feature can make a short episode about a document you have imported."],
+      ["Can Booklark read books I already own?", "Yes, if they are DRM-free files such as EPUB, MOBI or PDF. DRM-protected books are rejected with a message."],
+      ["Where can I get free books for Booklark?", "Booklark can browse and download public-domain books from Project Gutenberg, Standard Ebooks and other open catalogs."],
+      ["Does Booklark work offline?", "Yes. Read-aloud uses voices that run on the device."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+    ref: "seo-blinkist-alternative",
+  },
 ];

@@ -1,0 +1,107 @@
+// Free browser tools at /tools/<slug>, one small job each. Booklark claims only from notes/FEATURES.md.
+export type Tool = { slug: string; title: string; h1: string; description: string; lede: string; appH: string; appP: string; appList: string[]; faq: [string, string][] };
+
+export const tools: Tool[] = [
+  {
+    slug: "text-to-speech",
+    title: "Free text to speech online, with word highlighting",
+    h1: "Free text to speech with word highlighting",
+    description: "Paste any text and hear it read aloud in your browser, with each word highlighted as it is spoken. Free, no sign-up, nothing uploaded.",
+    lede: "Paste text, pick a voice and speed, press Play. Each word lights up as it is spoken. It uses the voices already on your device, so it is free and nothing leaves your browser.",
+    appH: "For whole books and PDFs, use Booklark",
+    appP: "This page reads what you paste. Booklark reads whole PDFs, EPUBs, scanned pages and articles on iPhone, iPad and Mac, and keeps going with the screen locked.",
+    appList: [
+      "Eight Kokoro neural voices bundled in the app, running on the device, so playback works offline.",
+      "Word-by-word highlight in page view or reader mode.",
+      "Skips references, footnotes and equations; OCR repair cleans broken text before it is spoken.",
+      "Speed from 1x to 3x, sleep timer, and word-exact resume across launches.",
+    ],
+    faq: [
+      ["Is this text to speech tool free?", "Yes. It uses the speech voices built into your browser and operating system, so there is no account, no limit and no upload."],
+      ["Why do the voices sound different on my phone and laptop?", "The tool uses whatever voices your device provides. Safari on iPhone and Mac uses Apple's voices; Chrome on Windows uses Microsoft and Google voices."],
+      ["Can it read a PDF or an EPUB?", "Paste the text here. To listen to a whole PDF or EPUB with the highlight following along, Booklark imports the file directly on iPhone, iPad and Mac."],
+      ["Does the highlight work in every browser?", "Most browsers report each spoken word, which drives the highlight. If yours does not, the audio still plays."],
+    ],
+  },
+  {
+    slug: "audiobook-length-calculator",
+    title: "Audiobook length calculator: how long to listen to a book or PDF",
+    h1: "Audiobook length calculator",
+    description: "Turn a word count or page count into listening time at 1x to 3x speed, next to silent reading time. Works for books, PDFs and papers.",
+    lede: "How long would this book take as an audiobook? Enter words or pages and see listening time at every common speed, next to the time it takes to read silently.",
+    appH: "Booklark shows this for every book you import",
+    appP: "Booklark turns your own PDFs and ebooks into audiobooks on iPhone, iPad and Mac, and the scrubber shows a time estimate as you listen.",
+    appList: [
+      "Speed from 1x to 3x without the chipmunk pitch.",
+      "Sleep timer at 15, 30 or 60 minutes or the end of the chapter.",
+      "Narration keeps playing with the screen locked, with Lock Screen controls and 30-second skip.",
+      "Word-exact resume: close the app and pick up at the same word days later.",
+    ],
+    faq: [
+      ["How many words a minute is an audiobook?", "Narrated audiobooks commonly run at about 150 to 160 words a minute at 1x. This calculator uses 155 by default; you can change it."],
+      ["How many words are on a page?", "About 250 to 300 for a typical paperback and 450 to 550 for a dense single-spaced PDF or academic paper. Pick a page type or enter your own."],
+      ["How fast do people read silently?", "A 2019 meta-analysis by Marc Brysbaert put average silent reading for English non-fiction at about 238 words a minute, which is the default here."],
+      ["Is listening at 2x still useful?", "Many listeners settle between 1.25x and 2x once they are used to a voice. Try faster speeds on familiar material first."],
+    ],
+  },
+  {
+    slug: "remove-citations",
+    title: "Remove citations and reference numbers from text, free",
+    h1: "Remove citations from text",
+    description: "Strip [12], [3–5], superscript numbers and (Author, 2020) citations from pasted text so it reads cleanly aloud or in notes. Free, runs in your browser.",
+    lede: "Paste a paragraph from a paper. This removes bracketed reference numbers, superscripts and author-year citations, so the text reads like prose, out loud or in your notes.",
+    appH: "Booklark skips citations while it reads aloud",
+    appP: "Booklark reads research papers aloud on iPhone, iPad and Mac and leaves citation numbers out by default, so a paper sounds like prose. References, footnotes and equations are skipped too.",
+    appList: [
+      "Import papers from Files, the share sheet, or search arXiv, OpenAlex and Europe PMC inside the app.",
+      "Section skim: jump to Abstract, Methods, Results, Conclusion or Figures.",
+      "Word-by-word highlight, speed up to 3x, works offline.",
+      "Five tag highlighters and notes, with Markdown export.",
+    ],
+    faq: [
+      ["Which citation styles does it remove?", "Numeric styles like [1], [1, 4] and [2–6], Unicode superscript numbers, and author-year styles like (Smith, 2020), (Smith et al., 2020; Lee 2019) and (Smith 2020a). Turn each one on or off."],
+      ["Will it delete numbers I need?", "Bracketed numbers and parenthetical author-year groups only. Plain numbers in sentences, such as 42 participants, stay."],
+      ["Why remove citations before listening?", "A text-to-speech voice reads every bracket out loud, which breaks up the sentence. Removing them makes a paper much easier to follow by ear."],
+    ],
+  },
+  {
+    slug: "fix-pdf-text",
+    title: "Fix copied PDF text: remove line breaks and hyphens, free",
+    h1: "Fix text copied from a PDF",
+    description: "Paste text copied from a PDF and get clean paragraphs: joins broken lines, rejoins hyphenated words, drops page numbers and repeated headers. Free, in your browser.",
+    lede: "Text copied out of a PDF comes with a hard line break on every line, words split by hyphens, and page numbers in the middle of sentences. Paste it here and get clean paragraphs back.",
+    appH: "Booklark's reader mode does this for the whole PDF",
+    appP: "Booklark's reader mode reflows a PDF into clean text blocks you can resize, with figures and equations kept inline, and reads it aloud on iPhone, iPad and Mac.",
+    appList: [
+      "Reader mode: 11 typefaces including Atkinson Hyperlegible and OpenDyslexic, 7 themes, adjustable spacing and width.",
+      "OCR on image-only PDFs, and OCR repair before speech.",
+      "Line focus ruler that dims everything outside 1 to 5 lines.",
+      "Read aloud with each word highlighted, offline.",
+    ],
+    faq: [
+      ["Why does PDF text have line breaks everywhere?", "A PDF stores where each line sits on the page, not where paragraphs begin and end. Copying it keeps every line break."],
+      ["How does it know where a paragraph ends?", "A blank line, or a line that ends with a full stop well short of the usual line length, is treated as the end of a paragraph."],
+      ["What counts as a repeated header?", "A short line that appears three or more times, such as a running title or journal name. You can turn this off."],
+    ],
+  },
+  {
+    slug: "epub-word-count",
+    title: "EPUB word count and listening time, free",
+    h1: "EPUB word count and listening time",
+    description: "Open an EPUB to count its words per chapter and see how long it takes to listen to or read. Runs in your browser; the file is never uploaded.",
+    lede: "Choose an EPUB and get its word count, chapter by chapter, with listening time at 1x to 2x and silent reading time. The file is opened in your browser and never uploaded.",
+    appH: "Listen to the EPUB itself with Booklark",
+    appP: "Booklark imports DRM-free EPUBs on iPhone, iPad and Mac and reads them aloud with each word highlighted, offline.",
+    appList: [
+      "EPUB, PDF, DRM-free MOBI and AZW3, DOCX, FB2 and more.",
+      "Browse Project Gutenberg, Standard Ebooks or your Calibre server from inside the app.",
+      "Sleep timer, speed 1x to 3x, and narration that keeps playing with the screen locked.",
+      "Quizzes every few pages, and review cards you can export to Anki.",
+    ],
+    faq: [
+      ["Does this work with Kindle books?", "It works with DRM-free EPUB files, such as those from Project Gutenberg, Standard Ebooks and many independent publishers. DRM-protected files cannot be opened."],
+      ["Is my file uploaded?", "No. The EPUB is unzipped and counted inside your browser."],
+      ["How are words counted?", "Text from each chapter in reading order, with markup removed, split on spaces. Front matter such as the copyright page is included."],
+    ],
+  },
+];

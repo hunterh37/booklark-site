@@ -1,0 +1,58 @@
+---
+// Free single-job tool pages at /tools/<slug>. Everything runs in the browser; nothing is uploaded.
+// Booklark claims only from notes/FEATURES.md.
+import Base from "./Base.astro";
+import { tools } from "../data/tools";
+interface Props { slug: string }
+const { slug } = Astro.props;
+const t = tools.find((x) => x.slug === slug)!;
+const store = `https://apps.apple.com/app/id6841687093?ref=tool-${slug}`;
+const others = tools.filter((o) => o.slug !== slug);
+const jsonld = [
+  { "@type": "WebApplication", name: t.h1, url: new URL(`/tools/${slug}`, Astro.site).href, applicationCategory: "UtilitiesApplication", operatingSystem: "Any (runs in the browser)", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, publisher: { "@id": `${Astro.site}#org` } },
+  { "@type": "FAQPage", mainEntity: t.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+];
+---
+<Base title={t.title} description={t.description} jsonld={jsonld}>
+  <article class="wrap tl">
+    <p class="caps">Free tool</p>
+    <h1 class="display">{t.h1}</h1>
+    <p class="lede">{t.lede}</p>
+    <div class="box"><slot /></div>
+    <p class="priv">Runs in your browser. Nothing you paste or open is uploaded.</p>
+    <section class="app">
+      <h2 class="display">{t.appH}</h2>
+      <p>{t.appP}</p>
+      <ul>{t.appList.map((x) => <li>{x}</li>)}</ul>
+      <a class="pill" href={store}>Download on the App Store</a>
+      <p class="price">Free to download. One optional plan, Booklark Plus, $9.99 a month.</p>
+    </section>
+    <h2 class="display">Questions</h2>
+    {t.faq.map(([q, a]) => <details open><summary>{q}</summary><p>{a}</p></details>)}
+    <nav class="more"><a href="/tools">All free tools</a>{others.map((o) => <a href={`/tools/${o.slug}`}>{o.h1}</a>)}<a href="/guides">Guides</a></nav>
+  </article>
+</Base>
+<style is:global>
+.tl{max-width:820px;padding-top:150px;padding-bottom:120px}
+.tl h1{font-size:clamp(34px,4.5vw,56px);margin:14px 0 20px}
+.tl .lede{font-size:19px;color:var(--soft);max-width:36em;margin-bottom:36px}
+.tl .box{border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px}
+.tl .priv{font-size:13px;color:var(--dim);margin:10px 0 0}
+.tl h2{font-size:clamp(26px,3.2vw,40px);margin:64px 0 18px}
+.tl .app p,.tl details p{color:var(--soft);max-width:38em}
+.tl .app ul{color:var(--soft);padding-left:1.2em;display:grid;gap:8px;margin:18px 0 28px}
+.tl .price{font-size:14px;color:var(--dim);margin-top:12px}
+.tl details{border-top:1px solid #1c1c1c;padding:18px 0}.tl summary{cursor:pointer;font-weight:600}.tl details p{margin-top:10px}
+.tl .more{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:72px;font-size:15px}.tl .more a{color:var(--soft)}
+.tl textarea,.tl input,.tl select{width:100%;background:#0b0b0b;color:inherit;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px}
+.tl textarea{min-height:200px;resize:vertical;line-height:1.5}
+.tl label{display:grid;gap:6px;font-size:14px;color:var(--dim)}
+.tl .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tl .row>label{flex:1;min-width:150px}
+.tl button{height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:#141414;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.tl button.go{background:var(--light);color:#000;border-color:transparent}
+.tl .out{background:#0b0b0b;border:1px solid var(--line);border-radius:12px;padding:14px;min-height:80px;white-space:pre-wrap;line-height:1.6;max-height:420px;overflow:auto}
+.tl .stat{font-size:14px;color:var(--dim)}
+.tl table{width:100%;border-collapse:collapse;font-size:15px}.tl th,.tl td{text-align:left;padding:10px 8px;border-top:1px solid var(--line)}
+.tl mark{background:#e9c46a;color:#000;border-radius:3px}
+</style>

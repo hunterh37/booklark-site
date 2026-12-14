@@ -1,0 +1,62 @@
+---
+import Tool from "../../layouts/Tool.astro";
+---
+<Tool slug="epub-word-count">
+  <label>EPUB file<input id="f" type="file" accept=".epub,application/epub+zip" /></label>
+  <p class="stat" id="sum">Choose a DRM-free EPUB.</p>
+  <div id="res"></div>
+</Tool>
+<script>
+  // Minimal ZIP reader: central directory + DecompressionStream("deflate-raw").
+  async function unzip(buf: ArrayBuffer) {
+    const v = new DataView(buf), u8 = new Uint8Array(buf), dec = new TextDecoder();
+    let e = buf.byteLength - 22; while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
+    if (e < 0) throw new Error("Not a zip file");
+    const count = v.getUint16(e + 10, true); let p = v.getUint32(e + 16, true);
+    const files = new Map<string, () => Promise<string>>();
+    for (let i = 0; i < count; i++) {
+      const method = v.getUint16(p + 10, true), size = v.getUint32(p + 20, true);
+      const nl = v.getUint16(p + 28, true), xl = v.getUint16(p + 30, true), cl = v.getUint16(p + 32, true), off = v.getUint32(p + 42, true);
+      const name = dec.decode(u8.subarray(p + 46, p + 46 + nl));
+      files.set(name, async () => {
+        const start = off + 30 + v.getUint16(off + 26, true) + v.getUint16(off + 28, true);
+        const raw = u8.subarray(start, start + size);
+        if (method === 0) return dec.decode(raw);
+        const s = new Blob([raw]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+        return dec.decode(await new Response(s).arrayBuffer());
+      });
+      p += 46 + nl + xl + cl;
+    }
+    return files;
+  }
+  const fmt = (min: number) => { const h = Math.floor(min / 60), m = Math.round(min % 60); return h ? `${h} h ${m} min` : `${m} min`; };
+  const xml = (s: string, t: DOMParserSupportedType = "application/xml") => new DOMParser().parseFromString(s, t);
+  document.getElementById("f")!.addEventListener("change", async (ev) => {
+    const file = (ev.target as HTMLInputElement).files?.[0]; if (!file) return;
+    const sum = document.getElementById("sum")!, res = document.getElementById("res")!;
+    sum.textContent = "Reading…"; res.innerHTML = "";
+    try {
+      const z = await unzip(await file.arrayBuffer());
+      const container = xml(await z.get("META-INF/container.xml")!());
+      const opfPath = container.querySelector("rootfile")!.getAttribute("full-path")!;
+      const base = opfPath.includes("/") ? opfPath.slice(0, opfPath.lastIndexOf("/") + 1) : "";
+      const opf = xml(await z.get(opfPath)!());
+      const title = opf.getElementsByTagNameNS("*", "title")[0]?.textContent ?? file.name;
+      const man = new Map([...opf.getElementsByTagNameNS("*", "item")].map((i) => [i.getAttribute("id"), i.getAttribute("href")]));
+      const rows: [string, number][] = []; let total = 0;
+      for (const ref of opf.getElementsByTagNameNS("*", "itemref")) {
+        const href = man.get(ref.getAttribute("idref")); if (!href) continue;
+        const path = decodeURIComponent(base + href.split("#")[0]); const get = z.get(path); if (!get) continue;
+        const doc = xml(await get(), "text/html");
+        const text = doc.body?.textContent ?? "";
+        const words = (text.match(/\S+/g) ?? []).length; if (!words) continue;
+        const name = doc.querySelector("h1,h2,h3,title")?.textContent?.trim().slice(0, 70) || href;
+        rows.push([name, words]); total += words;
+      }
+      if (!total) throw new Error(z.has("META-INF/encryption.xml") ? "it looks DRM-protected" : "no chapter text found");
+      sum.textContent = `${title}: ${total.toLocaleString()} words. Listening at 1x: ${fmt(total / 155)}, 1.5x: ${fmt(total / 232)}, 2x: ${fmt(total / 310)}. Silent reading: ${fmt(total / 238)}.`;
+      const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]!);
+      res.innerHTML = `<table><thead><tr><th>Section</th><th>Words</th><th>Listen at 1x</th></tr></thead><tbody>${rows.map(([n, w]) => `<tr><td>${esc(n)}</td><td>${w.toLocaleString()}</td><td>${fmt(w / 155)}</td></tr>`).join("")}</tbody></table>`;
+    } catch (err) { sum.textContent = `Could not read this file: ${(err as Error).message}. DRM-free EPUBs only.`; }
+  });
+</script>

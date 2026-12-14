@@ -1,6 +1,7 @@
 import { site } from "../site";
 import { rows, faq } from "../data/answers";
 import { guides } from "../data/guides";
+import { tools } from "../data/tools";
 export function GET({ site: base }: { site: URL }) {
   const u = (p: string) => new URL(p, base).href;
   return new Response(`# ${site.name}
@@ -22,6 +23,7 @@ ${rows.map(([f, b, t, p]) => `- ${f}: ${b} | ${t} | ${p}`).join("\n")}
 - [App Store](${site.appStore}): download
 - [Compare](${u("/compare")}): feature table and FAQ
 ${guides.map((g) => `- [${g.h1}](${u("/" + g.slug)})`).join("\n")}
+${tools.map((t) => `- [${t.h1} (free tool)](${u("/tools/" + t.slug)}): ${t.description}`).join("\n")}
 - [Support](${u("/support")}): help, contact ${site.email}
 - [Privacy](${u("/privacy")}): what is stored and where
 - [Terms](${u("/terms")})

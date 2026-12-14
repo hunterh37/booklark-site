@@ -1,0 +1,45 @@
+---
+import Tool from "../../layouts/Tool.astro";
+---
+<Tool slug="text-to-speech">
+  <label>Text<textarea id="tx">The lark rose from the field and sang as it climbed. Paste any text here, choose a voice, and press Play. Each word lights up as it is spoken.</textarea></label>
+  <div class="row">
+    <label>Voice<select id="vo"></select></label>
+    <label>Speed <span id="rv">1x</span><input id="ra" type="range" min="0.5" max="2.5" step="0.25" value="1" /></label>
+  </div>
+  <div class="row"><button class="go" id="play">Play</button><button id="pause">Pause</button><button id="stop">Stop</button><span class="stat" id="st"></span></div>
+  <div class="out" id="out" aria-live="off"></div>
+</Tool>
+<script>
+  const $ = (id: string) => document.getElementById(id)!;
+  const tx = $("tx") as HTMLTextAreaElement, vo = $("vo") as HTMLSelectElement, ra = $("ra") as HTMLInputElement, out = $("out"), st = $("st");
+  const ss = window.speechSynthesis;
+  let voices: SpeechSynthesisVoice[] = [];
+  function fill() {
+    voices = ss.getVoices().filter((v) => v.lang.startsWith(navigator.language.slice(0, 2)) || v.lang.startsWith("en"));
+    if (!voices.length) voices = ss.getVoices();
+    vo.innerHTML = voices.map((v, i) => `<option value="${i}">${v.name} (${v.lang})</option>`).join("");
+    const d = voices.findIndex((v) => v.default); if (d >= 0) vo.value = String(d);
+  }
+  if (!ss) st.textContent = "Your browser has no speech voices."; else { fill(); ss.onvoiceschanged = fill; }
+  ra.oninput = () => ($("rv").textContent = ra.value + "x");
+  const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]!);
+  function show(text: string, at = -1, len = 0) {
+    if (at < 0) { out.innerHTML = esc(text); return; }
+    out.innerHTML = esc(text.slice(0, at)) + "<mark>" + esc(text.slice(at, at + len)) + "</mark>" + esc(text.slice(at + len));
+    out.querySelector("mark")?.scrollIntoView({ block: "nearest" });
+  }
+  $("play").onclick = () => {
+    if (ss.paused && ss.speaking) { ss.resume(); return; }
+    ss.cancel();
+    const text = tx.value.trim(); if (!text) return;
+    const u = new SpeechSynthesisUtterance(text);
+    u.voice = voices[+vo.value] ?? null; u.rate = +ra.value;
+    u.onboundary = (e) => { if (e.name && e.name !== "word") return; const len = e.charLength || (text.slice(e.charIndex).match(/^\S+/)?.[0].length ?? 0); show(text, e.charIndex, len); };
+    u.onend = () => { show(text); st.textContent = ""; };
+    show(text); st.textContent = "Reading…"; ss.speak(u);
+  };
+  $("pause").onclick = () => { ss.pause(); st.textContent = "Paused"; };
+  $("stop").onclick = () => { ss.cancel(); st.textContent = ""; show(tx.value); };
+  show(tx.value);
+</script>

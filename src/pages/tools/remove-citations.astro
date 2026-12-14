@@ -1,0 +1,34 @@
+---
+import Tool from "../../layouts/Tool.astro";
+---
+<Tool slug="remove-citations">
+  <label>Paste text<textarea id="in">Sleep improves memory consolidation [12], especially for declarative tasks [3–5, 9]. Earlier work (Walker et al., 2002; Stickgold 2005a) found similar effects¹².</textarea></label>
+  <div class="row">
+    <label><span><input type="checkbox" id="num" checked style="width:auto" /> Numbers in brackets [1], [2–4]</span></label>
+    <label><span><input type="checkbox" id="sup" checked style="width:auto" /> Superscripts ¹²</span></label>
+    <label><span><input type="checkbox" id="ay" checked style="width:auto" /> Author-year (Smith, 2020)</span></label>
+  </div>
+  <div class="row"><button class="go" id="go">Remove citations</button><button id="cp">Copy result</button><span class="stat" id="st"></span></div>
+  <div class="out" id="out"></div>
+</Tool>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const NUM = /\s?\[(?:\d+(?:\s*[–—-]\s*\d+)?)(?:\s*[,;]\s*\d+(?:\s*[–—-]\s*\d+)?)*\]/g;
+  const SUP = /[⁰¹²³⁴⁵⁶⁷⁸⁹]+(?:[,⁻–-][⁰¹²³⁴⁵⁶⁷⁸⁹]+)*/g;
+  const NAME = "[A-Z][A-Za-z'’\\-]+(?:\\s+(?:and|&)\\s+[A-Z][A-Za-z'’\\-]+)?(?:\\s+et al\\.?)?";
+  const ONE = `(?:e\\.g\\.,?\\s*|see\\s+)?${NAME},?\\s+(?:\\d{4}[a-z]?|n\\.d\\.)(?:,\\s*(?:p|pp)\\.\\s*\\d+(?:[–-]\\d+)?)?`;
+  const AY = new RegExp(`\\s?\\((?:${ONE})(?:\\s*;\\s*${ONE})*\\)`, "g");
+  function run() {
+    let t = $("in").value, n = 0;
+    const cut = (re: RegExp) => { t = t.replace(re, () => { n++; return ""; }); };
+    if ($("num").checked) cut(NUM);
+    if ($("sup").checked) cut(SUP);
+    if ($("ay").checked) cut(AY);
+    t = t.replace(/ +([.,;:!?])/g, "$1").replace(/ {2,}/g, " ");
+    document.getElementById("out")!.textContent = t;
+    document.getElementById("st")!.textContent = `${n} citation${n === 1 ? "" : "s"} removed`;
+  }
+  document.getElementById("go")!.onclick = run;
+  document.getElementById("cp")!.onclick = () => navigator.clipboard.writeText(document.getElementById("out")!.textContent ?? "");
+  run();
+</script>

@@ -1,0 +1,30 @@
+---
+import Tool from "../../layouts/Tool.astro";
+---
+<Tool slug="audiobook-length-calculator">
+  <div class="row">
+    <label>Count<input id="n" type="number" min="1" value="300" inputmode="numeric" /></label>
+    <label>Unit<select id="u"><option value="pages" selected>pages</option><option value="words">words</option></select></label>
+    <label id="ptl">Page type<select id="pt"><option value="275" selected>Paperback (275 words)</option><option value="350">Hardcover / large page (350)</option><option value="500">PDF or paper, single-spaced (500)</option><option value="250">Double-spaced (250)</option></select></label>
+  </div>
+  <div class="row">
+    <label>Narration words a minute at 1x<input id="w" type="number" min="60" max="300" value="155" /></label>
+    <label>Silent reading words a minute<input id="r" type="number" min="60" max="800" value="238" /></label>
+  </div>
+  <p class="stat" id="sum"></p>
+  <table><thead><tr><th>Speed</th><th>Listening time</th></tr></thead><tbody id="tb"></tbody></table>
+</Tool>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const fmt = (min: number) => { const h = Math.floor(min / 60), m = Math.round(min % 60); return h ? `${h} h ${m} min` : `${m} min`; };
+  function calc() {
+    const pages = $("u").value === "pages";
+    ($("ptl") as HTMLElement).style.display = pages ? "" : "none";
+    const words = +$("n").value * (pages ? +$("pt").value : 1);
+    const w = +$("w").value || 155, r = +$("r").value || 238;
+    document.getElementById("sum")!.textContent = `${Math.round(words).toLocaleString()} words. Silent reading: ${fmt(words / r)}.`;
+    document.getElementById("tb")!.innerHTML = [1, 1.25, 1.5, 1.75, 2, 2.5, 3].map((s) => `<tr><td>${s}x</td><td>${fmt(words / (w * s))}</td></tr>`).join("");
+  }
+  for (const id of ["n", "u", "pt", "w", "r"]) $(id).addEventListener("input", calc);
+  calc();
+</script>

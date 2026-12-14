@@ -1,10 +1,17 @@
 ---
 import { site } from "../site";
 import { featured } from "../data/featured";
+const slug = Astro.url.pathname.split("/").filter(Boolean).join("-") || "home";
+const store = `https://apps.apple.com/app/id6841687093?ref=foot-${slug}`;
 ---
+<aside class="wrap buy" aria-label="Get Booklark">
+  <img src="/icon-180.png" alt="" width="56" height="56" loading="lazy" />
+  <div><strong>Booklark for iPhone, iPad and Mac</strong><span>Free to download, 60 read-aloud minutes a week. Booklark Plus: $9.99 a month, one plan.</span></div>
+  <a class="pill" href={store}>Download on the App Store</a>
+</aside>
 <footer class="wrap">
   <span>© {new Date().getFullYear()} <a href={site.companyUrl} title="Dicyanin Labs, app studio">{site.company}</a></span>
-  <nav><a href="/compare">Compare</a><a href="/listen">Listen to papers</a><a href="/guides">Guides</a><a href="/blog">Blog</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+  <nav><a href="/compare">Compare</a><a href="/listen">Listen to papers</a><a href="/guides">Guides</a><a href="/tools">Free tools</a><a href="/blog">Blog</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
   <div class="feat">
     <span>Featured on</span>
     {featured.map((f) => f.img
@@ -26,6 +33,9 @@ import { featured } from "../data/featured";
   </div>
 </footer>
 <style>
+.buy{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:36px;padding-bottom:36px;border-top:1px solid #161616}
+.buy img{border-radius:13px;flex:none}
+.buy div{flex:1;min-width:220px;display:grid;gap:4px}.buy span{color:var(--dim);font-size:14px}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:40px;padding-bottom:48px;color:var(--dim);font-size:13px;border-top:1px solid #161616}
 nav{display:flex;gap:22px;flex-wrap:wrap}a{text-decoration:none}a:hover{color:var(--light)}
 .feat{flex-basis:100%;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:12px}

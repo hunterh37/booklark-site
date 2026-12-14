@@ -1,0 +1,51 @@
+---
+import Tool from "../../layouts/Tool.astro";
+---
+<Tool slug="fix-pdf-text">
+  <label>Paste text copied from a PDF<textarea id="in">Journal of Reading Studies
+The results suggest that listen-
+ing while reading improves compre-
+hension for most participants.
+12
+Journal of Reading Studies
+A second experiment tested the
+effect at higher speeds.
+Journal of Reading Studies</textarea></label>
+  <div class="row">
+    <label><span><input type="checkbox" id="hy" checked style="width:auto" /> Rejoin hyphenated words</span></label>
+    <label><span><input type="checkbox" id="pn" checked style="width:auto" /> Drop page numbers</span></label>
+    <label><span><input type="checkbox" id="hd" checked style="width:auto" /> Drop repeated headers</span></label>
+  </div>
+  <div class="row"><button class="go" id="go">Fix text</button><button id="cp">Copy result</button><span class="stat" id="st"></span></div>
+  <div class="out" id="out"></div>
+</Tool>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  function run() {
+    let lines = $("in").value.replace(/\r/g, "").split("\n").map((l) => l.replace(/\s+$/, ""));
+    const before = lines.length;
+    if ($("pn").checked) lines = lines.filter((l) => !/^\s*(?:page\s*)?\d{1,4}(?:\s*(?:of|\/)\s*\d{1,4})?\s*$/i.test(l));
+    if ($("hd").checked) {
+      const c = new Map<string, number>();
+      for (const l of lines) { const k = l.trim(); if (k && k.length < 80) c.set(k, (c.get(k) ?? 0) + 1); }
+      lines = lines.filter((l) => (c.get(l.trim()) ?? 0) < 3);
+    }
+    const full = Math.max(40, ...lines.map((l) => l.length)) * 0.8;
+    const paras: string[] = []; let cur = "";
+    for (const l of lines) {
+      const t = l.trim();
+      if (!t) { if (cur) paras.push(cur); cur = ""; continue; }
+      if (!cur) cur = t;
+      else if ($("hy").checked && /[a-z]-$/.test(cur) && /^[a-z]/.test(t)) cur = cur.slice(0, -1) + t;
+      else cur += " " + t;
+      if (/[.!?:"”]$/.test(t) && l.length < full) { paras.push(cur); cur = ""; }
+    }
+    if (cur) paras.push(cur);
+    const out = paras.join("\n\n");
+    document.getElementById("out")!.textContent = out;
+    document.getElementById("st")!.textContent = `${before} lines → ${paras.length} paragraph${paras.length === 1 ? "" : "s"}`;
+  }
+  document.getElementById("go")!.onclick = run;
+  document.getElementById("cp")!.onclick = () => navigator.clipboard.writeText(document.getElementById("out")!.textContent ?? "");
+  run();
+</script>

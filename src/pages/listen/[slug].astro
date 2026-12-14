@@ -12,7 +12,7 @@ const jsonld = [
 ];
 const long = `${p.q} ${p.steps[0]} Word highlight, offline voices, quizzes. iPhone, iPad and Mac.`;
 const desc = long.length <= 160 ? long : `${p.q} Word highlight, offline voices and quizzes on iPhone, iPad and Mac.`;
-const ref = p.maker ? `?ref=seo-${p.slug}` : "";
+const ref = p.maker ? (p.slug === "bleak-house" ? "?ref=w191-seo-bleak-house" : `?ref=seo-${p.slug}`) : "";
 const others = (p.maker ? [...listen].reverse() : listen).filter((o) => o.slug !== p.slug).slice(0, 6);
 ---
 <Base title={p.h1} description={desc} jsonld={jsonld}>

@@ -2181,4 +2181,99 @@ export const guides: Guide[] = [
       ["Is Booklark free on Mac?", "It is free to download, with 60 minutes of read-aloud a week. Booklark Plus, the one optional plan, is $9.99 a month and raises that to 1,200 minutes a week."],
     ],
   },
+  {
+    slug: "hear-scanned-pages-aloud",
+    title: "How to hear scanned pages aloud: choosing an app",
+    h1: "How to hear scanned pages aloud",
+    description: "Photograph a paper page and hear it read aloud offline: scan with the camera, on-device OCR to a searchable PDF, then listening with every word highlighted. Includes the free Live Text select-test and the honest limits.",
+    kicker: "Guide",
+    lede: "A paper page has no audio in it, and a photograph of one has no text in it either. To hear it, an app has to do two jobs: recognize the letters on the device, then speak them. Here are the routes people actually have for that job, how to test whether recognition will work on your page before you commit to anything, and where scanning stops and listening starts.",
+    ref: "om2-b-w219",
+    sections: [
+      {
+        h: "Full disclosure",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself in the app, and it says plainly where the limits are.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+        ],
+      },
+      {
+        h: "The choice, in plain terms",
+        table: {
+          head: ["Route", "What it does with a scanned page", "Where it stops"],
+          rows: [
+            ["iPhone Live Text and Speak Screen", "Free and already on the device: recognize text in a photo, then speak what is on screen", "One page or passage at a time, with no library, queue or memory of where you stopped"],
+            ["A scanner that ends at a searchable PDF", "Straightens the photographed pages and saves a searchable file", "You still need something else to read that file aloud, page furniture and all"],
+            ["Booklark: scan, recognize, then listen", "Camera scanner rectifies the pages and runs on-device OCR to a searchable PDF in your library, then reads it aloud offline with word highlighting", "Read-aloud time is metered, and OCR quality depends on how the page was scanned"],
+          ],
+        },
+        p: [
+          "For a single photographed page, the built-in route is a fair test and costs nothing. The app earns its place when the pages keep coming: a chapter scanned in one go, kept in a library, heard with the screen off, and resumed at the exact word where you stopped.",
+        ],
+      },
+      {
+        h: "Try the Live Text select-test first",
+        p: [
+          "Before choosing any app, test the page itself. Open your photo of the page in Photos and long-press a word. If a single word selects, the on-device text recognition reads that page well, and OCR in an app will work from the same recognition. If nothing selects, or the whole page selects as one block, the photo is the problem: shoot it again flatter, in even light, with the page filling the frame. That test costs nothing and tells you more about your page than any app description can.",
+          "The same test works after scanning. A scanned page in Booklark supports Live Text selection, so you can highlight a word on it, add a note, search the document, and use Define or Explain, just as on a born-digital PDF.",
+        ],
+      },
+      {
+        h: "Hear scanned pages aloud with Booklark",
+        steps: [
+          "Download Booklark from the App Store. It is free to download, and scanning and text recognition work on the free plan.",
+          "Scan the paper pages with the camera scanner. It finds the page edges, straightens them, runs OCR on the device, and saves a searchable PDF to your library. Pages you already photographed import the same way image-only PDFs do.",
+          "Wait through the preparing step while OCR and the voice load. Progress shows as it works.",
+          "Press Play, pick a voice and a speed anywhere from 1x to 3x, and follow the highlighted word or just listen. Narration keeps playing with the screen locked.",
+          "Stop when you need to. It resumes at the exact word where it stopped.",
+        ],
+        p: [
+          "If you already have a scanned PDF file rather than paper to photograph, that is a different starting point: our guide to reading a scanned PDF aloud covers importing that file. This page is about choosing the route from paper page to listening.",
+        ],
+      },
+      {
+        h: "Heard aloud offline",
+        p: [
+          "Recognition on scanned pages runs on your device, and the eight bundled Kokoro voices run on your device too, so the first play works offline with no connection. OCR repair cleans the recognized text before it is spoken, and references, footnotes and equations are skipped, so a scanned article reads as prose rather than page furniture.",
+          "Your library syncs through your own iCloud Drive, so a page scanned on iPhone or iPad is in the same library on your other devices, with the same highlights and notes.",
+        ],
+      },
+      {
+        h: "Honest limits",
+        list: [
+          "OCR quality varies. Even light, a flat page and a full-frame photo help; shadows across the gutter, small print, handwriting and decorative type all raise the error rate. If the select-test fails on a word, the spoken text will fail there too.",
+          "The voice reads the recognized text as it stands, errors included. When a name or term is misread or mispronounced again and again, rescan the page, or fix the pronunciation in the pronunciation dictionary.",
+          "DRM files are rejected with a message rather than opened. A page you scan yourself becomes your own searchable PDF; a DRM-protected ebook file still will not open in Booklark.",
+          "Read-aloud time is metered on the free plan, as set out below. Scanning and importing are not the metered part.",
+        ],
+      },
+      {
+        h: "Free versus Plus, exactly",
+        table: {
+          head: ["", "Free download", "Booklark Plus, $9.99 a month"],
+          rows: [
+            ["Scanning paper pages and OCR to a searchable PDF", "Free", "Same app"],
+            ["Importing scanned or image-only PDFs and photos of pages", "Free", "Same app"],
+            ["Read-aloud time", "60 minutes a week", "1,200 minutes a week, shown as Unlimited"],
+            ["Offline voices", "8 bundled Kokoro voices run on the device, offline from the first play", "Same bundled voices, more weekly minutes"],
+          ],
+        },
+        note: "Booklark Plus is the one optional plan at $9.99 a month. There are no other plans. The weekly allowance resets each week. Details from the app itself.",
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Scanning paper pages, importing scanned PDFs and reading cost nothing. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can I hear a photographed paper page read aloud?", "Yes. Scan the pages with the camera scanner in Booklark, which straightens them, runs OCR on the device and saves a searchable PDF, then press Play and follow the highlighted word. Pages already photographed import as image-only files and get the same recognition."],
+      ["How do I know OCR will work on my page?", "Use the Live Text select-test: open the photo in Photos and long-press a word. If one word selects, recognition reads that page well. If nothing selects, reshoot flatter and in even light before scanning."],
+      ["Does it work offline?", "Yes. Text recognition on scanned pages runs on the device, and the eight bundled Kokoro voices run on the device, so scanned pages read aloud without a connection."],
+      ["What happens when OCR misreads a word?", "The voice speaks the recognized text as it stands, so errors are heard as written. Rescan in better light for a cleaner page, and use the pronunciation dictionary for names and terms the voice keeps getting wrong."],
+      ["Can Booklark open a DRM ebook and read it aloud?", "No. DRM files are rejected with a message rather than opened. Scanning paper pages yourself creates a searchable PDF in your library, which is a different thing from opening a DRM file."],
+      ["Is Booklark free for scanned pages?", "It is free to download, and scanning, importing and reading cost nothing. The free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan, is $9.99 a month and raises that to 1,200 minutes a week."],
+    ],
+  },
 ];

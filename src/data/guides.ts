@@ -2073,4 +2073,112 @@ export const guides: Guide[] = [
       ["How is this different from Safari Listen to Page?", "Listen to Page plays one loaded tab over a connection. Saving to Booklark keeps the article in your library, queues several to play back to back, and plays offline with word highlighting and resume."],
     ],
   },
+  {
+    slug: "read-pdf-aloud-on-mac",
+    title: "How to read a PDF aloud on Mac, with word highlighting",
+    h1: "How to read a PDF aloud on Mac",
+    description: "Press Play on a PDF on Mac and hear it read aloud with each word highlighted: drop the file or press Cmd-O, use keyboard shortcuts, and pick up at the same word on iPhone or iPad.",
+    kicker: "Guide",
+    lede: "A Mac already has accessibility features that speak text, and for a paragraph or two they may be enough. For a whole PDF you want to listen to at your desk, with the words lit as they are spoken and your place kept when you walk away, there is a Mac reader app for it built for longer documents. This page is about that setup, including the Mac keyboard shortcuts and the honest limits of the Mac build.",
+    ref: "om2-b-w218",
+    sections: [
+      {
+        h: "Full disclosure",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself in the app, and it says plainly where the Mac build differs from the iPhone and iPad build.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+        ],
+      },
+      {
+        h: "The built-in Mac options, honestly",
+        p: [
+          "macOS includes accessibility features under System Settings > Accessibility, including Spoken Content for speaking selected text and VoiceOver for reading the screen. They are free, already on your Mac, and a fair first test of whether listening to a page suits you. Their limit for this job is the same as on iPhone: they speak what is on screen, page by page, without a library, a queue, or a memory of the exact word where you stopped in a long document. For a short passage that is enough. For a paper, a chapter or a whole report, most people want the document itself in a reader that keeps their place.",
+        ],
+      },
+      {
+        h: "Read a PDF aloud on Mac with Booklark",
+        steps: [
+          "Download Booklark from the App Store. It is free to download. The same app and the same bundle run on iPhone, iPad and Mac.",
+          "Import the PDF on your Mac by dropping it on Home, pressing Cmd-O in the file picker, or opening it in place. Files also arrive by AirDrop and the share sheet.",
+          "Open the PDF and press Play. Pick a voice and a speed anywhere from 1x to 3x.",
+          "Follow the highlighted word while you work, or look away and just listen. Press Cmd-Shift-R for reader mode, which reflows the PDF into clean text blocks.",
+          "Stop when you need to. Narration resumes at the exact word where it stopped, on this Mac or handed off to your iPhone or iPad.",
+        ],
+        p: [
+          "For the iPhone step-by-step, including the free Speak Screen route, see our guide to reading a PDF aloud on iPhone. This page covers the Mac setup and the shortcuts that come with it.",
+        ],
+      },
+      {
+        h: "Mac shortcuts and a second document",
+        list: [
+          "Cmd-O opens the import picker, and dropping a file on Home imports it.",
+          "Cmd-Shift-R switches to reader mode, where the PDF is reflowed into resizeable text you can restyle.",
+          "Cmd-F searches the document, and Cmd-N, Cmd-M and Cmd-T are reader shortcuts on the Mac build.",
+          "Side by side: open a second document next to the first on Mac, for example a paper next to its source material.",
+          "The Mac Catalyst build has keyboard shortcuts, and it does not have head gestures, Live Activity or MLX. Those are iPhone features, stated here so the Mac scope is exact.",
+        ],
+      },
+      {
+        h: "One library, Mac and iPhone together",
+        p: [
+          "Booklark is one app bundle across iPhone, iPad and Mac, and your library syncs through your own iCloud Drive, with nearby peer sync over MultipeerConnectivity as well. A PDF you import on your Mac is in the same library on your phone, with the same highlights and notes.",
+          "Handoff carries the same page and word between devices, and word-exact resume works across launches: stop mid-sentence at your desk, open the book on your iPhone later, and narration picks up at that word. A resume banner on open names where you left off, and a marker sits on the last spoken word.",
+        ],
+      },
+      {
+        h: "What else opens, and how the voice sounds",
+        list: [
+          "PDF and EPUB import on Mac the same way, dropping files on Home or pressing Cmd-O. EPUBs are typeset into books at import and open in reader mode.",
+          "DOCX, ODT, FB2 and XHTML typeset as articles. DRM-free MOBI, AZW and AZW3 open as books. CBZ comics open as page images. Markdown and HTML import too, and web articles come in by URL.",
+          "Paste text, Markdown or HTML into a sheet and it is typeset into a document you can listen to.",
+          "Eight Kokoro neural voices ship inside the app and run on the device, so the first play works offline. English is bundled. Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "References, footnotes and equations are skipped, and citation numbers like [19] are left out by default, so a paper reads like prose at your desk.",
+          "A pronunciation dictionary fixes names and terms the voice gets wrong, set for one book or all of them.",
+        ],
+      },
+      {
+        h: "Scanned PDFs on Mac",
+        p: [
+          "An image-only PDF has no text inside, so no voice can read it until text recognition runs. Booklark runs OCR on image-only PDFs on the device, and Live Text selection then works on scanned pages, so you can highlight, search and listen to them like any other PDF. For the full how-to, see our guide to reading a scanned PDF aloud.",
+          "Scanning paper with the camera is an iPhone and iPad step: the VisionKit scanner straightens pages and saves a searchable PDF on that device. That scan then syncs through your iCloud library to your Mac, where it reads aloud the same way. This page does not claim a camera scan on the Mac itself.",
+        ],
+      },
+      {
+        h: "Where the Mac build is the wrong fit",
+        p: [
+          "Booklark runs only on iPhone, iPad, Mac and Apple Watch, with one bundle and one library. If you also read on Windows or Android, a cross-platform reader fits better. The Mac Catalyst build has no head gestures, no Live Activity and no MLX, as noted above. DRM files are rejected with a message rather than opened, so check that your copy is a DRM-free file before relying on it.",
+        ],
+      },
+      {
+        h: "Free versus Plus, exactly",
+        table: {
+          head: ["", "Free download", "Booklark Plus, $9.99 a month"],
+          rows: [
+            ["Download, import and reading on Mac", "Free: import PDFs and other files, read, highlight and take notes", "Same app"],
+            ["Read-aloud time", "60 minutes a week", "1,200 minutes a week, shown as Unlimited"],
+            ["Offline voices", "8 bundled Kokoro voices run on the device, offline from the first play", "Same bundled voices, more weekly minutes"],
+            ["Picture in Picture sentence video", "Not included", "Included"],
+            ["Live Activity and Dynamic Island with Ask", "Not included; also not part of the Mac Catalyst build", "Included on iPhone"],
+            ["Hands-free Hey lark and AirPods gestures", "Not included", "Included on iPhone"],
+            ["Reading list, streak and review widgets", "Not included", "Included. The Daily Goal widget is free."],
+          ],
+        },
+        note: "Booklark Plus is the one optional plan at $9.99 a month. There are no other plans. The weekly allowance resets each week. Details from the app itself.",
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Importing, reading and scanning on iPhone or iPad cost nothing. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week and adds the Plus features in the table above. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can my Mac read a PDF aloud?", "Yes. Import the PDF by dropping it on Home or pressing Cmd-O, press Play, and each word lights up as it is spoken. Cmd-Shift-R switches to reader mode for reflowed text."],
+      ["Is Booklark on Mac the same app as on iPhone?", "Yes. It is one app bundle, org.dicyaninlabs.vellum, across iPhone, iPad and Mac Catalyst, with one library synced through your own iCloud Drive."],
+      ["Will my place carry from Mac to iPhone?", "Yes. Narration resumes at the exact word where it stopped, and handoff carries the same page and word between Mac, iPhone and iPad."],
+      ["What is different on the Mac build?", "The Mac Catalyst build has keyboard shortcuts such as Cmd-O, Cmd-Shift-R and Cmd-F, plus a second document side by side. It has no head gestures, no Live Activity and no MLX."],
+      ["Can it read a scanned PDF on Mac?", "Image-only PDFs go through on-device text recognition, then read aloud with word highlighting. Scanning paper with the camera is done on iPhone or iPad, and the searchable PDF syncs to your Mac library."],
+      ["Is Booklark free on Mac?", "It is free to download, with 60 minutes of read-aloud a week. Booklark Plus, the one optional plan, is $9.99 a month and raises that to 1,200 minutes a week."],
+    ],
+  },
 ];

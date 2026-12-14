@@ -1538,4 +1538,198 @@ export const guides: Guide[] = [
       ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
+  {
+    slug: "text-to-speech-for-college-students",
+    title: "Text to speech for college students: course packs, textbooks and quizzes",
+    h1: "Text to speech for college students",
+    description: "Text to speech for college reading: import course-pack and textbook PDFs, OCR scanned pages on device, listen offline with word highlighting, quiz by chapter or book, and export FSRS cards to Anki.",
+    kicker: "Study",
+    lede: "College reading arrives as PDFs, scanned course packs and printed textbooks, often with no audio edition. This page shows a semester workflow in one reader app: bring the file or scan the pages, listen with the words lit as they are spoken, quiz yourself by chapter or by book, and send missed questions to review cards you can export to Anki.",
+    ref: "om2-b-w215",
+    sections: [
+      {
+        h: "Full disclosure, and the short answer",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check in the app itself, and it makes no promise about grades or exam results.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Booklark is free to download, with one optional plan, Booklark Plus, at $9.99 a month. The features below are the college workflow: OCR for scanned pages, chapter and book quizzes, FSRS review cards, Anki export, and offline listening.",
+        ],
+      },
+      {
+        h: "Bring the reading you were assigned",
+        p: [
+          "Booklark imports PDF and EPUB through the file picker, by dropping a file on Home, with Cmd-O, or by opening a file in place. Files shared from Mail, Safari or another app open the same import flow, and AirDrop works too. DOCX, ODT, FB2, XHTML, Markdown and HTML open as typeset documents, and DRM-free MOBI, AZW and AZW3 files open as books; DRM files are rejected with a message.",
+        ],
+        steps: [
+          "Import the chapter PDF, course pack or ebook file you already have.",
+          "Or scan paper pages with the camera scanner, which rectifies the pages and saves a searchable PDF.",
+          "Open the document and press Play. Pick a voice and a speed from 1x to 3x.",
+          "Lock the phone, or follow the highlighted word on screen — narration continues either way.",
+        ],
+      },
+      {
+        h: "Scanned course packs get text first",
+        p: [
+          "A scanned course pack is usually page images, not text. Booklark runs OCR on image-only PDFs on the device, so scanned pages become selectable, searchable text that can then be read aloud. Live Text selection works on scanned pages too, and OCR repair cleans the text before it is spoken.",
+          "References, footnotes and equations are skipped during narration, and citation numbers like [19] can be left out, so a dense chapter is voiced as prose rather than page furniture.",
+        ],
+        list: [
+          "Camera scanner (VisionKit) rectifies pages and OCRs them to a searchable PDF in your library.",
+          "Image-only PDFs are recognised on the device at import, before the voice reaches them.",
+          "Selections on scanned pages support the same reading tools as born-digital PDFs: highlights, notes, Define and Explain.",
+        ],
+      },
+      {
+        h: "Listen offline, follow or pocket the phone",
+        list: [
+          "Eight Kokoro voices are bundled in the app and run on the device, so playback works offline from the first play — in a lecture hall, on a bus, or in airplane mode.",
+          "Each word lights up as it is spoken, in page view or in reader mode, which reflows the PDF into clean text blocks.",
+          "Speed runs from 1x to 3x, with sentence skip, a 30-second skip, and a scrubber with a time estimate.",
+          "With the screen locked, narration continues in the background with Now Playing and Lock Screen controls, remote commands and AirPlay. Lock Screen speed control runs from 1x to 3x, with next and previous track skip by chapter.",
+          "A sleep timer at 15, 30 or 60 minutes, or the end of the chapter, stops a late listen at a natural break.",
+          "Word-exact resume: stop anywhere and narration picks up at that word, even across launches, with a banner on open naming where you left off.",
+          "On iPad and Mac, a second document can open side by side — the textbook next to the lecture slides, for example.",
+        ],
+      },
+      {
+        h: "Quiz the chapter, then quiz the book",
+        p: [
+          "Listening is the input. Booklark also checks the input against the text itself. Quiz every N pages runs 1 to 5 questions paced through the document, with answers checked against the PDF text. Quiz this chapter sits in the contents panel, and Quiz this book in the reader menu asks 5 questions sampled from up to 6 pages across the whole range.",
+          "That distinction matters in a course: a chapter quiz follows tonight's reading, while a book quiz samples the full assigned range before an exam. Both run from the same document you already imported, scanned pages included, because the recognised text is the text being quizzed.",
+        ],
+      },
+      {
+        h: "Missed questions become review cards",
+        p: [
+          "A missed quiz question becomes an FSRS flash card. A review session picks cards back up for grading, each card carries a source chip that opens the highlighted page it came from, and a daily review reminder can prompt the session (it stops after three ignored reminders).",
+          "You can also make a card directly from a selection or a highlight: the front comes from the text, the back from your note. When the deck is ready to leave the app, Anki export sends all cards out. Highlights and notes export as Markdown as well, and a pronunciation dictionary stores how technical terms and names should be said, for one book or all of them.",
+        ],
+        steps: [
+          "Listen to the chapter, following the highlight or with the phone locked.",
+          "Run Quiz this chapter, or let the every-N-pages quiz interrupt as you go.",
+          "Miss a question and it joins the FSRS deck automatically.",
+          "Review the deck in a short session; open the source page from the card's chip when you need the context.",
+          "Export all cards to Anki when you want them in your usual study deck.",
+        ],
+      },
+      {
+        h: "A semester routine",
+        steps: [
+          "At the start of a unit: import the PDFs, or scan the printed course pack into searchable PDFs.",
+          "On the move: listen offline at your chosen speed, locking the phone, with the chapter skip on the Lock Screen when you change sections.",
+          "At your desk: reopen at the exact word, read your highlights and notes, and run the chapter quiz beside the slides on iPad or Mac.",
+          "Daily: clear the review session of missed-question cards.",
+          "Before the exam: run Quiz this book across the whole document, then export the cards to Anki if that is where you revise.",
+        ],
+      },
+      {
+        h: "Where Booklark is the wrong fit",
+        p: [
+          "Booklark runs on iPhone, iPad, Mac and Apple Watch only, so it does not replace a reader you also use on Windows or Android. It opens DRM-free files; a textbook locked to a rental platform stays in that platform's app. The voice is one of the bundled on-device Kokoro voices plus downloadable models, not a performed audiobook recording. And narration on the free plan is metered in weekly minutes, described under Cost below.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can Booklark read a scanned course pack?", "Yes. Image-only PDFs go through on-device OCR at import, and paper pages can be scanned with the camera into searchable PDFs. The recognised text is then read aloud with word highlighting."],
+      ["How do the chapter and book quizzes work?", "Quiz every N pages asks 1 to 5 questions checked against the document text. Quiz this chapter runs from the contents panel, and Quiz this book asks 5 questions sampled from up to 6 pages across the whole book."],
+      ["What happens to a question I miss?", "It becomes an FSRS flash card. Review sessions bring cards back for grading, each card's source chip opens the highlighted page, and all cards can be exported to Anki."],
+      ["Can I make my own cards from the reading?", "Yes. Making a card from a selection or highlight uses the text as the front and your note as the back."],
+      ["Does it work offline?", "Yes. Eight Kokoro voices are bundled and run on the device, and OCR on scanned pages runs on the device too."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "read-aloud-app-for-seniors",
+    title: "Read aloud app for seniors: large type and Lock Screen controls",
+    h1: "A read aloud app, set up the way you like it",
+    description: "A read aloud reader described by its features: adjustable text size and 11 typefaces, Dynamic Type and VoiceOver labels on the listening controls, Lock Screen chapter and speed controls, sleep timer, and exact-word resume. Bring your own books and files.",
+    kicker: "Guide",
+    lede: "This page describes a read aloud app by its features — type you can make larger and restyle, controls that work from the Lock Screen, a voice that runs on the device, and a remembered place at the exact word. It makes no claim about health, vision, memory, or any other outcome. The settings below are there to be adjusted until the page and the controls suit the person holding the device.",
+    ref: "om2-b-w215",
+    sections: [
+      {
+        h: "Full disclosure, and what this page is",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself in the app, on your own books. It makes no claim that any feature improves eyesight, hearing, memory or health, and nothing here replaces care or advice from a professional.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Booklark is free to download, with one optional plan, Booklark Plus, at $9.99 a month. The type settings, importing and scanning below work on the free plan; narration is part of the 60 read-aloud minutes a week on that plan.",
+        ],
+      },
+      {
+        h: "Make the type larger, and leave it that way",
+        p: [
+          "Reader settings cover 11 bundled typefaces — including Atkinson Hyperlegible and OpenDyslexic — with text size, bold, letter spacing, line spacing, tracking, margins, line width and alignment, and 7 color themes. The preview stays pinned on screen while you adjust, so changes are visible as you make them, and the settings carry to the next book.",
+        ],
+        list: [
+          "Text size you set yourself, with a live preview pinned while you change it.",
+          "Bold, letter spacing, line spacing, margins and line width as separate controls, not one preset.",
+          "7 color themes for light and dark reading conditions.",
+          "11 typefaces to choose from, including Atkinson Hyperlegible and OpenDyslexic. They are options to try; no effect is claimed for any font.",
+          "A line focus ruler that dims the page outside a band of one to five lines, dragged to where the reading is. VoiceOver can adjust it.",
+          "In reader mode a PDF is reflowed into clean text blocks, which can then be resized and restyled.",
+        ],
+      },
+      {
+        h: "Controls for listening, including on the Lock Screen",
+        list: [
+          "Lock Screen speed control runs from 1x to 3x, with next and previous track skip by chapter — change speed or chapter without unlocking the phone.",
+          "Now Playing and remote commands cover the basics from the Lock Screen and connected devices: play and pause, a 30-second skip, and a scrub bar.",
+          "Speed in the app also runs from 1x to 3x, with sentence skip and a scrubber that shows where you are in the book.",
+          "A sleep timer at 15, 30 or 60 minutes, or the end of the chapter, stops a bedtime listen without reaching for the phone.",
+          "Background audio keeps narration playing with the screen locked; AirPlay can route it to another speaker.",
+          "The listen deck and its sheets carry Dynamic Type support and VoiceOver labels, so the controls themselves can be scaled up and spoken by VoiceOver.",
+        ],
+      },
+      {
+        h: "Picking up at the exact word",
+        p: [
+          "Narration resumes at the exact word where it stopped, even across launches. A resume banner on open names where you left off, and a marker sits on the last spoken word until it is dismissed. Handoff carries the same page and word between iPhone, iPad and Mac, so a book started in one place can be continued in another at the same spot.",
+          "Each word lights up as it is spoken, in the original page view or in reader mode. The Follow voice toggle turns off auto-scroll to the spoken paragraph, so the page can be scrolled by hand while the voice keeps going.",
+        ],
+      },
+      {
+        h: "The voice runs on the device",
+        p: [
+          "Eight Kokoro voices are bundled in the app and run on the device, so the first play works without a connection — no Wi-Fi needed at home, on a trip, or anywhere else. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use. Tone, pitch and pause settings are in Voice settings, and a pronunciation dictionary stores how a name or word should be said, for one book or all of them.",
+        ],
+      },
+      {
+        h: "Bring your own books and files",
+        steps: [
+          "Import a PDF or EPUB from the file picker, by dropping it on Home, with Cmd-O on Mac, or by opening it in place.",
+          "Files shared from Mail, Safari or another app open the import flow; AirDrop works too. The share extension sends links and text to Read later, and shared files open the book import.",
+          "Paste text, Markdown or HTML into a sheet and it is typeset into a document you can listen to.",
+          "For a paper book, scan the pages with the camera. The scanner rectifies them, runs on-device text recognition, and saves a searchable PDF you can press Play on.",
+          "DOCX, ODT, FB2, XHTML, DRM-free MOBI and AZW files open as documents or books; DRM files are rejected with a message.",
+          "Open the book, set the type size and spacing with the pinned preview, press Play, and lock the device if you like.",
+        ],
+      },
+      {
+        h: "What this page does not claim",
+        p: [
+          "This page describes features only. It makes no claim about eyesight, hearing, memory, comfort or any health outcome, and no font, theme or setting is presented as doing more than changing how the page looks and sounds. Apple's built-in Speak Screen, under Settings > Accessibility > Read & Speak, is a free way to try read-aloud listening before installing anything; Booklark is for when you want your own books in a library, offline voices, and a remembered place in a long book.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can the text be made larger?", "Yes. Reader settings adjust size, bold, spacing, margins and width across 11 typefaces, with a live preview pinned while you change them. The listen deck also supports Dynamic Type."],
+      ["What Lock Screen controls are there?", "Speed from 1x to 3x and next or previous track skip by chapter on the Lock Screen, plus Now Playing controls with a 30-second skip and scrub bar, a sleep timer, and background audio with the screen locked."],
+      ["Does it work with VoiceOver?", "The listen deck and its sheets carry VoiceOver labels, and VoiceOver can adjust the line focus ruler."],
+      ["What if I stop in the middle of a page?", "Narration resumes at the exact word where it stopped, even across launches, and a banner on open shows where you left off."],
+      ["Can I bring my own books?", "Yes. Import PDF, EPUB and other files from Files, AirDrop, the share sheet or by dropping them on Home, paste text to typeset, or scan paper pages with the camera into a searchable PDF."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
 ];

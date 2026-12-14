@@ -1898,4 +1898,179 @@ export const guides: Guide[] = [
       ["Which devices does it run on?", "iPhone, iPad, Mac and Apple Watch."],
     ],
   },
+  {
+    slug: "epub-audiobook-app-ios",
+    title: "EPUB audiobook app for iPhone and iPad: your own EPUBs, offline, word by word",
+    h1: "An EPUB audiobook app for iOS",
+    description: "Hear EPUBs you already own read aloud on iPhone and iPad: on-device voices that work offline, word-by-word highlighting and exact-word resume. Free versus Booklark Plus, stated plainly.",
+    kicker: "Guide",
+    lede: "An EPUB audiobook app for iOS does one job: it turns an EPUB file you already have into something you listen to. This page is about that job — playing your own EPUBs offline with the words lit as they are spoken and your place kept to the exact word — and it states the metering plainly: what the free plan covers, and what the one optional plan adds.",
+    ref: "om2-b-w217",
+    sections: [
+      {
+        h: "Full disclosure, and an honest word about free",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. If you want a performed recording from an audiobook catalogue, that is a different purchase and this page will say where it fits better.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Plainly on cost: Booklark is free to download, and importing and reading are free. Read-aloud time is metered. The free plan includes 60 minutes a week; Booklark Plus, the one optional plan at $9.99 a month, raises that to 1,200 minutes a week. There is no unlimited free listening, and this page does not claim otherwise. The table below states exactly what is free and what Plus adds.",
+        ],
+      },
+      {
+        h: "What an EPUB audiobook app has to do",
+        list: [
+          "Open your EPUB file. Booklark typesets EPUBs into books at import, and EPUB books open in reader mode as clean, restyleable text.",
+          "Need a DRM-free file. A read-aloud app needs the text itself, so store-locked DRM files are rejected with a message rather than failing silently. Public-domain and DRM-free copies you exported yourself are the ordinary case.",
+          "Voice the book on the device. Eight Kokoro neural voices ship inside the app and run on the device, so the first play works offline — in airplane mode included. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Keep the words in front of you while they are spoken, and keep your place to the exact word when you stop.",
+        ],
+      },
+      {
+        h: "Free versus Plus, exactly",
+        table: {
+          head: ["", "Free download", "Booklark Plus, $9.99 a month"],
+          rows: [
+            ["Download, import and reading", "Free: import EPUBs and other files, read, scan paper pages, highlight and take notes", "Same app"],
+            ["Read-aloud time", "60 minutes a week", "1,200 minutes a week, shown as Unlimited"],
+            ["Offline voices", "8 bundled Kokoro voices run on the device, offline from the first play", "Same bundled voices, more weekly minutes"],
+            ["Picture in Picture sentence video", "Not included", "Included"],
+            ["Live Activity and Dynamic Island with Ask", "Not included", "Included"],
+            ["Hands-free Hey lark and AirPods gestures", "Not included", "Included"],
+            ["Reading list, streak and review widgets", "Not included", "Included. The Daily Goal widget is free."],
+          ],
+        },
+        note: "Booklark Plus is the one optional plan at $9.99 a month. There are no other plans. The weekly allowance resets each week. Details from the app itself.",
+      },
+      {
+        h: "Listening offline, screen off",
+        list: [
+          "Narration continues in the background with the phone locked, with Lock Screen speed control from 1x to 3x and next or previous track skip by chapter.",
+          "Now Playing and remote commands cover play and pause, a 30-second skip and a scrub bar; AirPlay can route the audio to another speaker.",
+          "Read it tonight renders a whole book to cached speech in the current voice and speed, in the background while charging. It plays the book aloud inside the app; it does not hand you a separate audio file to keep.",
+          "Cached speech size is shown per item and can be deleted per item or all at once.",
+          "A sleep timer at 15, 30 or 60 minutes, or the end of the chapter, stops playback without reaching for the phone.",
+        ],
+      },
+      {
+        h: "Follow the words, keep your place",
+        list: [
+          "Each word lights up as it is spoken, in page view or in reader mode. The Follow voice toggle stops auto-scroll while narrating, so you can scroll by hand and the voice continues.",
+          "Word-exact resume across launches: stop mid-sentence, come back days later, and narration picks up at that word. A resume banner on open names where you left off, and a marker sits on the last spoken word.",
+          "Handoff carries the same page and word between iPhone, iPad and Mac, and narration keeps playing after the reader closes, with a Home Listening card to play, pause and reopen at the spoken word.",
+          "Speed runs from 1x to 3x, with sentence skip and a scrubber that estimates time remaining.",
+          "A pronunciation dictionary stores how character names and invented words should be said, for one book or all of them.",
+        ],
+      },
+      {
+        h: "Getting your EPUBs in",
+        steps: [
+          "Download Booklark from the App Store. It is free to download.",
+          "Import the EPUB from the file picker, AirDrop or the share sheet. On Mac, drop it on Home or press Cmd-O.",
+          "Or browse OPDS catalogs — Project Gutenberg, Standard Ebooks, your own Calibre content server, or any OPDS 1 or 2 feed — search, download, and the book lands in your library.",
+          "Open the book and press Play. Pick a bundled voice and a speed, then lock the phone if you like.",
+        ],
+        p: [
+          "PDF, DOCX, ODT, FB2, XHTML, DRM-free MOBI and AZW files, Markdown and HTML open too, and web articles come in by URL. DRM files are rejected with a message.",
+        ],
+      },
+      {
+        h: "Where this is the wrong fit",
+        p: [
+          "A synthetic on-device voice is not a performed recording, and the bundled roster is eight Kokoro voices plus downloadable models. If a cast performance of a bestseller is what you want, an audiobook catalogue fits better. Booklark runs only on iPhone, iPad, Mac and Apple Watch, and it does not strip a DRM lock from a file — check that your copy is DRM-free before relying on it.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download. The free plan includes 60 minutes of read-aloud a week, and importing and reading are free. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week and adds the Plus features in the table above. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["Can I listen to my own EPUBs on iPhone offline?", "Yes, with a DRM-free EPUB. Eight Kokoro voices are bundled in the app and run on the device, so playback works offline from the first play, with the phone locked."],
+      ["Does it highlight words as it reads?", "Yes. Each word lights up as it is spoken, in page view and in reader mode, and a Follow voice toggle lets you scroll by hand while the voice continues."],
+      ["Where does it resume when I stop?", "At the exact word where narration stopped, even across launches, with a resume banner on open. Handoff carries the same word to iPad or Mac."],
+      ["Is Booklark free?", "It is free to download, with 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises that to 1,200 minutes a week. It is not unlimited free listening."],
+      ["Will it open a DRM-locked EPUB?", "No. DRM files are rejected with a message. Use a DRM-free copy of the book."],
+      ["Does it make an audio file I can keep?", "No. Read it tonight renders a whole book to cached speech inside the app, in the current voice and speed. It does not export a separate audio file."],
+    ],
+  },
+  {
+    slug: "listen-to-articles-offline-iphone",
+    title: "Listen to articles offline on iPhone: save by URL, play from a queue",
+    h1: "Listen to articles offline on iPhone",
+    description: "Save articles by URL or the share sheet, then listen offline on iPhone from an Up Next queue: on-device voices, cached speech, exact-word resume, no connection needed underground.",
+    kicker: "Guide",
+    lede: "The usual way to hear an article on iPhone needs the page loaded and the tab kept open. This page is about the other setup: save the article first, by URL or the share sheet, then listen offline from a queue — on the subway, on a plane, with the phone locked. For the built-in one-article-at-a-time route, see our guide to having articles read aloud on iPhone.",
+    ref: "om2-b-w217",
+    sections: [
+      {
+        h: "Full disclosure, and what offline means here",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself in the app. Safari Listen to Page is a free built-in way to hear one loaded article; the setup below is for a saved list you play without a connection.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Saving an article needs a connection once. Listening does not: the voices run on the device, so a saved article plays underground or in airplane mode.",
+        ],
+      },
+      {
+        h: "Why the loaded-tab route runs out",
+        p: [
+          "Safari Listen to Page reads the article in the open tab. There is no queue, the page has to load over a connection, and closing the tab closes the article. That is fine for one news story at your desk. It does not survive a tunnel, and it leaves nowhere to keep a highlight or a note.",
+          "The offline setup separates the two moments: fetch and save while you have signal, then listen later from your library, in order, with your place kept.",
+        ],
+      },
+      {
+        h: "Save articles before you lose signal",
+        steps: [
+          "Download Booklark from the App Store. It is free to download.",
+          "In Safari, Mail or any app, tap Share and choose Booklark. The link goes to Read later, and shared files open the book import flow.",
+          "Or paste a URL. Booklark fetches X posts, Substack, Medium and ordinary web pages, falling back to a reader service or the Wayback Machine when a page will not load directly.",
+          "From Control Center, Add Clipboard Link saves a copied URL without opening the app.",
+          "Text pasted in — plain text, Markdown or HTML — is typeset into a document you can listen to the same way.",
+        ],
+      },
+      {
+        h: "Offline playback, phone locked",
+        list: [
+          "Eight Kokoro neural voices are bundled in the app and run on the device, so saved articles play with no Wi-Fi or mobile data. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Cached speech size is shown per item, and cached audio can be deleted per item or all at once.",
+          "Narration continues in the background with the phone locked, with Lock Screen speed control from 1x to 3x and next or previous track skip by chapter.",
+          "Now Playing and remote commands cover play and pause, a 30-second skip and a scrub bar; AirPlay can route the audio elsewhere.",
+          "Speed in the app runs from 1x to 3x, with sentence skip and a scrubber that estimates how long an essay will take.",
+          "A sleep timer at 15, 30 or 60 minutes, or the end of the document, stops playback hands-free.",
+        ],
+      },
+      {
+        h: "The Up Next queue",
+        list: [
+          "Play next from any item menu adds an article to Up Next; drag to reorder in the listen deck, then Play all narrates across the queued items back to back.",
+          "End of document can continue with the next unread item on the same shelf, with a five-second countdown you can cancel.",
+          "Siri playback: say Read next article, Play my queue, or Read followed by a title to start narration.",
+          "Each word lights up as it is spoken when you look at the screen, and a pronunciation dictionary fixes names the voice gets wrong.",
+        ],
+      },
+      {
+        h: "Your place, kept to the word",
+        list: [
+          "Word-exact resume across launches: an article stopped halfway picks up at the same word, with a resume banner on open naming where you left off.",
+          "Handoff carries the same page and word between iPhone, iPad and Mac.",
+          "Highlights come in five tagged colors with notes, and highlights and notes export as Markdown. The Lock Screen bookmark command marks the sentence being spoken while the phone stays in your pocket.",
+          "Confidential mode keeps text and audio on the device and blocks cloud sources. Your library syncs through your own iCloud Drive.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Safari Listen to Page is part of iOS and free for one loaded page at a time. Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week, which covers several long reads; saving articles and reading them cost nothing. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans. For the step-by-step for the built-in route and for Substack and Medium by URL, see our guide to having articles read aloud on iPhone.",
+        ],
+      },
+    ],
+    faq: [
+      ["How do I listen to articles offline on iPhone?", "Save them first: share the link to Booklark, paste the URL, or use Control Center Add Clipboard Link. The bundled Kokoro voices run on the device, so saved articles play offline with the phone locked."],
+      ["Can I queue several articles?", "Yes. Up Next takes items with Play next, reorders by dragging in the listen deck, and Play all narrates across them. A finished article can continue with the next unread item on the same shelf."],
+      ["Does it work on Substack and Medium?", "Yes. Booklark fetches Substack, Medium and X posts by URL, as well as ordinary web pages, falling back to a reader service or the Wayback Machine when a page will not load directly."],
+      ["Where does it resume if I stop underground?", "At the exact word where narration stopped, even across launches, with a resume banner on open. Handoff carries the same word to iPad or Mac."],
+      ["Is Booklark free?", "It is free to download, with 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises that to 1,200 minutes a week."],
+      ["How is this different from Safari Listen to Page?", "Listen to Page plays one loaded tab over a connection. Saving to Booklark keeps the article in your library, queues several to play back to back, and plays offline with word highlighting and resume."],
+    ],
+  },
 ];

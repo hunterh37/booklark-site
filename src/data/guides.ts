@@ -1732,4 +1732,170 @@ export const guides: Guide[] = [
       ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
     ],
   },
+  {
+    slug: "read-aloud-for-commuters",
+    title: "Read aloud for commuters: Lock Screen controls, offline listening, exact-word resume",
+    h1: "Read aloud for commuters",
+    description: "Listening to your own books and PDFs on the way to work: Lock Screen speed and chapter controls, offline on-device voices, word-exact resume, and importing your own files. Features only.",
+    kicker: "Guide",
+    lede: "A commute is listening time with your hands busy and your phone in your pocket. This page describes the controls that setup needs — changing speed and chapter from the Lock Screen, playing offline, and resuming at the exact word — applied to books and files you import yourself. It describes features only and makes no claim about outcomes.",
+    ref: "om2-b-w216",
+    sections: [
+      {
+        h: "Full disclosure, and what this page is",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. It describes features you can check yourself in the app, on your own books. It makes no claim that listening on a commute improves memory, learning or habits.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "Booklark is free to download, with one optional plan, Booklark Plus, at $9.99 a month. Importing and reading cost nothing; narration uses the free plan allowance of 60 read-aloud minutes a week.",
+        ],
+      },
+      {
+        h: "Phone locked, controls on the Lock Screen",
+        list: [
+          "Lock Screen speed control runs from 1x to 3x, so speed can be changed without unlocking the phone.",
+          "Next and previous track skip by chapter on the Lock Screen — move between chapters hands-free on the train or bus.",
+          "Now Playing and remote commands cover play and pause, a 30-second skip and a scrub bar from the Lock Screen and connected devices.",
+          "Background audio keeps narration playing after the reader closes and with the phone locked.",
+          "AirPlay can route the audio to another speaker.",
+          "In the app, speed also runs from 1x to 3x, with sentence skip and a scrubber that shows an estimate of time remaining.",
+        ],
+      },
+      {
+        h: "Offline listening",
+        p: [
+          "Eight Kokoro neural voices are bundled in the app and run on the device, so the first play works without a connection — no Wi-Fi or mobile data is used for the voice. English is bundled; Spanish, French, Japanese and Mandarin voices download on first use, and the voice follows the page language.",
+          "Read it tonight renders a whole book to cached speech in the current voice and speed before a trip, in the background while charging. Cached speech size is shown per item, and it can be deleted per item or all at once.",
+        ],
+      },
+      {
+        h: "Picking up at the exact word",
+        p: [
+          "Narration resumes at the exact word where it stopped, even across launches. A resume banner on open names where you left off, and a marker sits on the last spoken word until it is dismissed.",
+          "Narration also keeps playing after the reader is closed; the Home Listening card plays or pauses it and reopens the book at the spoken word. Handoff carries the same page and word between iPhone, iPad and Mac.",
+        ],
+      },
+      {
+        h: "Bring your own imports",
+        steps: [
+          "Download Booklark from the App Store. It is free to download.",
+          "Import a PDF or EPUB from the file picker, AirDrop, the share sheet, or by dropping it on Home. On Mac, Cmd-O also works.",
+          "The share extension sends links and text to Read later, and shared files open the book import flow.",
+          "Paste text, Markdown or HTML into a sheet and it is typeset into a document you can listen to.",
+          "For paper, scan pages with the camera: the scanner rectifies them, runs on-device text recognition, and saves a searchable PDF.",
+          "Open the book, press Play, choose a speed, and lock the phone.",
+        ],
+        p: [
+          "DOCX, ODT, FB2, XHTML, DRM-free MOBI and AZW files open as documents or books, and web articles come in by URL. DRM files are rejected with a message. Each word lights up as it is spoken when you look at the screen, in page view or in reader mode.",
+        ],
+      },
+      {
+        h: "Queueing the trip",
+        list: [
+          "Up Next: Play next from a book menu, drag to reorder in the listen deck, then Play all to narrate across items.",
+          "End of document can continue with the next unread item on the same shelf.",
+          "A sleep timer at 15, 30 or 60 minutes, or the end of the chapter, stops playback without reaching for the phone.",
+          "A pronunciation dictionary stores how names and terms should be said, for one book or all of them.",
+        ],
+      },
+      {
+        h: "What this page does not claim",
+        p: [
+          "This page describes features only. It makes no claim that commute listening makes anyone read more, remember more, or learn faster. Apple's built-in Speak Screen, under Settings > Accessibility > Read & Speak, is a free way to try read-aloud listening before installing anything; Booklark is for when you want your own files in a library, Lock Screen chapter and speed controls, offline voices, and a remembered place at the exact word.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download, and the free plan includes 60 minutes of read-aloud a week. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week. There are no other plans.",
+        ],
+      },
+    ],
+    faq: [
+      ["What Lock Screen controls does it have?", "Speed from 1x to 3x and next or previous track skip by chapter on the Lock Screen, plus Now Playing controls with a 30-second skip and scrub bar, and background audio with the phone locked."],
+      ["Can I listen without a connection?", "Yes. Eight Kokoro voices are bundled and run on the device, and Read it tonight can render a whole book to cached speech in advance."],
+      ["Where does it resume after I stop?", "At the exact word where narration stopped, even across launches, with a resume banner on open naming where you left off."],
+      ["Can I use books and PDFs I already have?", "Yes. Import PDF, EPUB and other files from Files, AirDrop, the share sheet or by dropping them on Home, paste text to typeset it, or scan paper pages into a searchable PDF. DRM files are rejected with a message."],
+      ["Can I queue several books for one trip?", "Yes. Up Next plays items back to back with Play all, and a finished document can continue with the next unread item on the same shelf."],
+      ["How much does Booklark cost?", "It is free to download, with 60 minutes of read-aloud a week. The one optional plan, Booklark Plus, is $9.99 a month."],
+    ],
+  },
+  {
+    slug: "listen-to-books-you-own",
+    title: "Listen to books you own on iPhone: free download, one optional plan",
+    h1: "Listen to books you own, on iPhone",
+    description: "Hear PDFs and ebooks you already own read aloud on iPhone, offline, with word highlighting. Free download and what is free versus Booklark Plus at $9.99 a month, stated plainly.",
+    kicker: "Guide",
+    lede: "An audiobook app tied to a subscription catalogue only plays what the catalogue carries. The books you already own as files are a different library: this page is about listening to those on iPhone, and it states the pricing plainly — what is free, what the one optional plan adds, and where a catalogue service would still fit better.",
+    ref: "om2-b-w216",
+    sections: [
+      {
+        h: "Full disclosure, and an honest word about subscriptions",
+        p: [
+          "I made Booklark, so this page is written by a maker, not a neutral magazine. If you want a performed recording of a title you do not own as a file, a subscription audiobook library is a reasonable place to look. This page covers the opposite case: files you already have.",
+          "Booklark reads any book, PDF or article out loud and highlights every word as it goes.",
+          "On the word subscription, plainly: Booklark is free to download, and importing, reading and scanning cost nothing. Read-aloud itself is metered — the free plan includes 60 minutes a week, and Booklark Plus at $9.99 a month raises that to 1,200 minutes a week. So a claim of no subscription ever required would not be honest for daily listening, and this page does not make it. What is true is narrower: no separate audiobook-library subscription is involved in listening to your own files. There is no catalogue membership to buy access to books you already hold.",
+        ],
+      },
+      {
+        h: "Free versus Plus, exactly",
+        table: {
+          head: ["", "Free download", "Booklark Plus, $9.99 a month"],
+          rows: [
+            ["Download and reading", "Free: import, read, scan paper pages, highlight and take notes", "Same app, no separate catalogue subscription"],
+            ["Read-aloud time", "60 minutes a week", "1,200 minutes a week, shown as Unlimited"],
+            ["Voices and offline listening", "8 bundled Kokoro voices run on the device, offline from the first play", "Same bundled voices, more weekly minutes"],
+            ["Picture in Picture sentence video", "Not included", "Included"],
+            ["Live Activity and Dynamic Island with Ask", "Not included", "Included"],
+            ["Hands-free Hey lark and AirPods gestures", "Not included", "Included"],
+            ["Reading list, streak and review widgets", "Not included", "Included. The Daily Goal widget is free."],
+          ],
+        },
+        note: "Booklark Plus is the one optional plan at $9.99 a month. There are no other plans. Details from the app itself.",
+      },
+      {
+        h: "Your files become the listening library",
+        list: [
+          "Import PDF and EPUB from the file picker, AirDrop, the share sheet, or by dropping a file on Home; on Mac, Cmd-O works too.",
+          "DOCX, ODT, FB2 and XHTML typeset as articles; DRM-free MOBI, AZW and AZW3 open as books; CBZ comics open as page images; Markdown and HTML import as well.",
+          "Web articles come in by URL, and text shared from another app goes to Read later through the share extension.",
+          "Paste text, Markdown or HTML and it is typeset into a document you can listen to.",
+          "Paper pages scan with the camera into searchable PDFs, and scanned or image-only PDFs go through on-device text recognition.",
+          "OPDS catalogs — Gutenberg, Standard Ebooks, a Calibre content server, or any OPDS 1 or 2 feed — can be browsed, searched and downloaded into your library.",
+        ],
+        p: [
+          "The honest limit: DRM files are rejected with a message. Booklark does not strip a lock from a file, so check that your copy is a DRM-free file before relying on it.",
+        ],
+      },
+      {
+        h: "Listening to your own files",
+        list: [
+          "Each word lights up as it is spoken, in page view or in reader mode, with a Follow voice toggle to scroll by hand while the voice continues.",
+          "Speed runs from 1x to 3x, with sentence skip, a 30-second skip, a scrubber with a time estimate, and Lock Screen speed and chapter controls.",
+          "A sleep timer at 15, 30 or 60 minutes or the end of the chapter, and a pronunciation dictionary for names the voice gets wrong.",
+          "Word-exact resume across launches, with a resume banner on open and handoff carrying the same word between iPhone, iPad and Mac.",
+          "Read it tonight renders a whole book to cached speech in the current voice and speed. It reads the file aloud in the app; it does not hand you a separate audio file to keep.",
+        ],
+      },
+      {
+        h: "Where this is the wrong fit",
+        p: [
+          "A synthetic on-device voice is not a performed recording, and the roster is eight bundled Kokoro voices plus downloadable models. If a cast performance of a bestseller is what you want, and you do not hold the text as a file, a subscription audiobook library fits better. Booklark also runs only on iPhone, iPad, Mac and Apple Watch.",
+        ],
+      },
+      {
+        h: "Cost",
+        p: [
+          "Booklark is free to download. The free plan includes 60 minutes of read-aloud a week, and importing, reading and scanning are free. Booklark Plus, the one optional plan at $9.99 a month, raises read-aloud to 1,200 minutes a week and adds the Plus features in the table above. There are no other plans, and no separate audiobook-library subscription is involved either way.",
+        ],
+      },
+    ],
+    faq: [
+      ["Do I need a subscription to listen to my own books?", "No subscription is required to download the app or import and read your files. Read-aloud on the free plan is metered at 60 minutes a week; Booklark Plus at $9.99 a month raises it to 1,200 minutes a week. No separate audiobook-library subscription is involved."],
+      ["What does Booklark Plus add?", "More read-aloud time — 1,200 minutes a week instead of 60 — plus Picture in Picture sentence video, Live Activity, hands-free Hey lark, AirPods gestures and the reading list, streak and review widgets."],
+      ["Can it listen to PDFs I already own?", "Yes. Import PDFs you hold as files, and they read aloud offline with each word highlighted as it is spoken. Scanned PDFs go through on-device text recognition first."],
+      ["Will it open a DRM-locked ebook?", "No. DRM-free MOBI, AZW and AZW3 files open, and DRM files are rejected with a message."],
+      ["Does it work offline on iPhone?", "Yes. Eight Kokoro voices are bundled in the app and run on the device, so narration works offline from the first play."],
+      ["Which devices does it run on?", "iPhone, iPad, Mac and Apple Watch."],
+    ],
+  },
 ];
